@@ -1,0 +1,4811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nest operates gaming communities for game studios, builds player engagement and turns community conversations into structured player intelligence." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#05050a" />
+  <link rel="canonical" href="https://nestgrowth.org/" />
+  <link rel="icon" type="image/svg+xml" href="assets/logos/galaxy-gradient.webp" sizes="any" />
+<meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nest" />
+  <meta property="og:url" content="https://nestgrowth.org/" />
+  <meta property="og:title" content="Nest — Make Your Game Community Matter" />
+  <meta property="og:description" content="Community operations and player intelligence for game studios. Keep players engaged and turn conversations into useful studio insight." />
+  <meta property="og:image" content="https://nestgrowth.org/assets/social/nest-home-og.jpg" />
+  <meta property="og:image:secure_url" content="https://nestgrowth.org/assets/social/nest-home-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nest — community operations and player intelligence for game studios." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nest — Make Your Game Community Matter" />
+  <meta name="twitter:description" content="Community operations and player intelligence for game studios." />
+  <meta name="twitter:image" content="https://nestgrowth.org/assets/social/nest-home-og.jpg" />
+  <meta name="twitter:image:alt" content="Nest — community operations and player intelligence for game studios." />
+  <title>Nest | Game Community Operations &amp; Player Intelligence</title>
+
+  <!-- Homepage identity and site entity for search engines and AI discovery. -->
+    <script type="application/ld+json" id="nest-homepage-schema">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nestgrowth.org/#organization",
+      "name": "Nest",
+      "url": "https://nestgrowth.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://nestgrowth.org/#logo",
+        "url": "https://nestgrowth.org/assets/logos/nest-lockup-white.webp",
+        "contentUrl": "https://nestgrowth.org/assets/logos/nest-lockup-white.webp",
+        "width": 2000,
+        "height": 2000
+      },
+      "image": "https://nestgrowth.org/assets/social/nest-home-og.jpg",
+      "slogan": "Make your game community matter.",
+      "description": "Nest operates gaming communities for game studios, builds player engagement and turns community conversations into structured player intelligence.",
+      "knowsAbout": [
+        "Gaming community operations",
+        "Discord community management for game studios",
+        "Player intelligence and feedback analysis",
+        "Community engagement campaigns",
+        "Game update and launch community support"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nestgrowth.org/#website",
+      "url": "https://nestgrowth.org/",
+      "name": "Nest",
+      "publisher": {
+        "@id": "https://nestgrowth.org/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nestgrowth.org/#homepage",
+      "url": "https://nestgrowth.org/",
+      "name": "Nest | Game Community Operations & Player Intelligence",
+      "description": "Nest operates gaming communities for game studios, builds player engagement and turns community conversations into structured player intelligence.",
+      "isPartOf": {
+        "@id": "https://nestgrowth.org/#website"
+      },
+      "about": {
+        "@id": "https://nestgrowth.org/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://nestgrowth.org/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://nestgrowth.org/assets/social/nest-home-og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+
+  <style>
+    :root {
+      --bg: #05050a;
+      --bg-soft: #080812;
+      --bg-deep: #030306;
+      --text: #f7f7fb;
+      --muted: #a8a8bb;
+      --line: rgba(255, 255, 255, 0.10);
+      --line-strong: rgba(255, 255, 255, 0.16);
+      --accent-1: #9b7cff;
+      --accent-2: #58b6ff;
+      --accent-3: #d98bff;
+      --max-width: 1240px;
+      --radius: 24px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 13% 8%, rgba(120, 74, 255, 0.18), transparent 30%),
+        radial-gradient(circle at 84% 12%, rgba(50, 158, 255, 0.13), transparent 27%),
+        radial-gradient(circle at 50% 38%, rgba(211, 111, 255, 0.07), transparent 34%),
+        linear-gradient(180deg, #05050a 0%, #05050b 45%, #040408 88%, #030306 100%);
+      color: var(--text);
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient Fixed Starfield */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.55;
+      background-image:
+        radial-gradient(circle at 12% 19%, rgba(255,255,255,.85) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 78% 24%, rgba(255,255,255,.65) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 55% 71%, rgba(255,255,255,.48) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 91% 66%, rgba(255,255,255,.72) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 27% 84%, rgba(255,255,255,.44) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 64% 43%, rgba(255,255,255,.30) 0 1px, transparent 1.6px);
+      background-size: 360px 360px, 420px 420px, 500px 500px, 620px 620px, 540px 540px, 460px 460px;
+      z-index: 0;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at center, transparent 42%, rgba(0,0,0,.32) 100%);
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    main [id] { scroll-margin-top: 104px; }
+
+    .container-nest {
+      width: min(var(--max-width), calc(100% - 40px));
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .section {
+      padding: 120px 0;
+      position: relative;
+    }
+
+    /* Transparent sticky navigation with a barely-there atmospheric haze */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      isolation: isolate;
+      width: 100%;
+      padding: 0;
+      /* No dark band: the page background remains visually continuous. */
+      background: transparent;
+      border: 0;
+      backdrop-filter: blur(9px) saturate(0.94);
+      -webkit-backdrop-filter: blur(9px) saturate(0.94);
+      transition: background 0.3s ease;
+    }
+
+    /* A broad, diffused atmospheric transition — no border or hard edge. */
+    .nav-wrap::after {
+      content: "";
+      position: absolute;
+      left: -5%;
+      right: -5%;
+      bottom: -58px;
+      height: 108px;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(
+          ellipse 76% 72% at 50% 0%,
+          rgba(157, 145, 194, 0.075) 0%,
+          rgba(105, 116, 157, 0.040) 40%,
+          rgba(70, 82, 119, 0.018) 64%,
+          transparent 84%
+        );
+      filter: blur(27px);
+      opacity: 0.62;
+    }
+
+    .nav-wrap > .container-nest {
+      position: relative;
+      z-index: 2;
+      width: min(1500px, calc(100% - 64px));
+    }
+
+    .nav {
+      min-height: 68px;
+      height: 68px;
+      border: 0;
+      background: transparent;
+      border-radius: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex: 0 0 auto;
+      line-height: 0;
+    }
+
+    .brand-logo-lockup {
+      width: clamp(90px, 7vw, 105px);
+      max-width: 124px;
+      max-height: 46px;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      overflow: visible;
+      filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.035));
+    }
+
+    .nav-links {
+      display: flex;
+      gap: clamp(18px, 1.7vw, 26px);
+      align-items: center;
+      margin-left: auto;
+      margin-right: 16px;
+    }
+
+    .nav-links a {
+      color: #b8b8c5;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover { color: #ffffff; }
+
+    .nav .button {
+      min-height: 36px;
+      padding: 8px 13px;
+      font-size: 11.5px;
+      letter-spacing: -0.01em;
+    }
+
+    .button {
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: white;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      cursor: pointer;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,255,255,.24);
+      background: rgba(255,255,255,.09);
+    }
+
+    .button.primary {
+      background: linear-gradient(135deg, rgba(155,124,255,.96), rgba(88,182,255,.92));
+      border-color: transparent;
+      box-shadow: 0 12px 36px rgba(117, 115, 255, .26);
+    }
+
+    .button.primary:hover {
+      box-shadow: 0 16px 44px rgba(117, 115, 255, .38);
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 860px;
+      display: grid;
+      place-items: center;
+      padding: 90px 0 130px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 900px;
+      height: 500px;
+      border-radius: 50%;
+      left: 50%;
+      top: 16%;
+      transform: translateX(-50%) rotate(-11deg);
+      background: radial-gradient(ellipse at center,
+        rgba(105, 72, 255, .26) 0%,
+        rgba(105, 72, 255, .12) 28%,
+        rgba(42, 129, 255, .08) 48%,
+        transparent 72%);
+      filter: blur(18px);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 1200px;
+      height: 420px;
+      bottom: -110px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: radial-gradient(ellipse at center, rgba(154,89,255,.14), transparent 65%);
+      filter: blur(30px);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #c6c6d4;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      box-shadow: 0 0 14px rgba(127, 131, 255, .8);
+    }
+
+    .hero h1 {
+      font-size: clamp(60px, 7.8vw, 118px);
+      font-weight: 700;
+      line-height: .91;
+      letter-spacing: -0.072em;
+      margin: 0;
+      max-width: 760px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #ffffff 10%, #c9c4ff 48%, #8dd7ff 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-copy {
+      color: #aaaabb;
+      max-width: 610px;
+      font-size: 19px;
+      line-height: 1.65;
+      margin: 26px 0 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 590px;
+      display: grid;
+      place-items: center;
+    }
+
+    .orbit {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 50%;
+      transform: rotate(-18deg) scaleY(.55);
+      box-shadow: 0 0 90px rgba(137, 112, 255, .10);
+      pointer-events: none;
+    }
+
+    .orbit::before,
+    .orbit::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: white;
+      box-shadow: 0 0 14px rgba(255,255,255,.8);
+    }
+
+    .orbit::before { width: 6px; height: 6px; left: 19%; top: 12%; }
+    .orbit::after { width: 4px; height: 4px; right: 11%; bottom: 27%; }
+
+    .discord-card {
+      width: min(100%, 540px);
+      border-radius: 28px;
+      border: 1px solid var(--line-strong);
+      background: linear-gradient(180deg, rgba(16,16,28,.94), rgba(9,9,17,.90));
+      box-shadow: 0 50px 100px rgba(0,0,0,.40), 0 0 80px rgba(115,93,255,.12);
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+      transform: perspective(1200px) rotateY(-7deg) rotateX(3deg);
+      transition: transform 0.45s cubic-bezier(.22,1,.36,1);
+    }
+
+    .discord-card:hover {
+      transform: perspective(1200px) rotateY(-3deg) rotateX(1.5deg);
+    }
+
+    .discord-top {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #b6b6c6;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .discord-dot-row { display: flex; gap: 6px; }
+    .discord-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.20); }
+
+    .discord-body { display: grid; grid-template-columns: 140px 1fr; min-height: 390px; }
+
+    .discord-sidebar {
+      border-right: 1px solid var(--line);
+      padding: 18px 14px;
+      background: rgba(255,255,255,.018);
+    }
+
+    .server-name { font-size: 12px; font-weight: 700; color: #e8e8f1; margin-bottom: 20px; }
+    .channel { color: #77778a; font-size: 11px; padding: 7px 8px; border-radius: 8px; margin-bottom: 4px; }
+    .channel.active { color: #e6e6f0; background: rgba(155,124,255,.12); font-weight: 600; }
+
+    .discord-main { padding: 18px; }
+    .channel-title { font-weight: 700; font-size: 13px; margin-bottom: 16px; }
+
+    .message {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, rgba(155,124,255,.8), rgba(88,182,255,.75));
+    }
+
+    .message-meta { font-size: 10px; color: #6f6f82; margin-bottom: 4px; }
+    .message-text { font-size: 11px; color: #cfcfdb; line-height: 1.5; }
+
+    .message-highlight {
+      border: 1px solid rgba(155,124,255,.25);
+      background: rgba(155,124,255,.07);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-top: 6px;
+    }
+
+    .floating-metric {
+      position: absolute;
+      z-index: 4;
+      padding: 13px 15px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(10,10,18,.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px rgba(0,0,0,.30);
+      font-size: 11px;
+    }
+
+    .metric-1 { top: 15%; right: -4%; }
+    .metric-2 { bottom: 15%; left: -3%; }
+    .metric-value { font-size: 19px; font-weight: 700; margin-top: 3px; }
+    .metric-label { color: #818196; }
+
+    /* Trust Bar */
+    .trust-bar {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 24px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .trust-inner {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+    }
+    .trust-inner::-webkit-scrollbar { display: none; }
+
+    .trust-label { color: #77778a; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; font-weight: 600; }
+    .trust-item { color: #9c9cad; font-size: 15px; font-weight: 500; }
+
+    /* Section Typography */
+    .section-header { max-width: 800px; margin-bottom: 56px; }
+    .section-kicker { color: #818195; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; margin-bottom: 16px; }
+    .section-title { font-size: clamp(40px, 5.2vw, 74px); font-weight: 700; line-height: .98; letter-spacing: -.058em; margin: 0 0 18px; }
+    .section-copy { color: var(--muted); font-size: 18px; line-height: 1.65; max-width: 680px; margin: 0; }
+
+    /* Grids & Cards */
+    .problem-grid,
+    .services-grid,
+    .audience-grid,
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .glass-card {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.035);
+      border-radius: var(--radius);
+      padding: 28px;
+      min-height: 210px;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255,255,255,.16);
+      background: rgba(255,255,255,.05);
+    }
+
+    .card-number { color: #77778a; font-size: 12px; font-weight: 500; margin-bottom: 48px; }
+    .glass-card h3 { margin: 0 0 10px; font-size: 20px; font-weight: 700; letter-spacing: -.02em; }
+    .glass-card p { margin: 0; color: #9292a5; line-height: 1.55; font-size: 14px; }
+
+    /* System Grid */
+    .system-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    .system-step {
+      min-height: 190px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px;
+      background: rgba(255,255,255,.025);
+      position: relative;
+      overflow: hidden;
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .system-step:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255,255,255,.16);
+    }
+
+    .system-step::after {
+      content: "";
+      position: absolute;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      top: -50px;
+      right: -30px;
+      background: radial-gradient(circle, rgba(142,112,255,.13), transparent 68%);
+      pointer-events: none;
+    }
+
+    .step-no { font-size: 11px; color: #77778a; font-weight: 500; margin-bottom: 38px; }
+    .system-step h3 { margin: 0 0 10px; font-size: 19px; font-weight: 700; }
+    .system-step p { margin: 0; color: #8c8c9e; line-height: 1.5; font-size: 13px; }
+
+    /* ======================================================================
+       FEATURE A: SCROLL-DRIVEN GALAXY FORMATION ("HOW WE WORK")
+       ====================================================================== */
+    .galaxy-scroll-track {
+      position: relative;
+      height: 410vh;
+      z-index: 2;
+    }
+
+    .galaxy-sticky-stage {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      min-height: 680px;
+      padding: 92px 0 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      overflow: hidden;
+    }
+
+    .galaxy-header-row {
+      width: min(var(--max-width), calc(100% - 40px));
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      gap: 20px;
+      flex-shrink: 0;
+    }
+
+    .galaxy-header-copy h2 {
+      font-size: clamp(30px, 3.8vw, 52px);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.052em;
+      margin: 6px 0 8px;
+    }
+
+    .galaxy-header-copy p {
+      color: var(--muted);
+      font-size: clamp(14px, 1.35vw, 16px);
+      line-height: 1.5;
+      max-width: 560px;
+      margin: 0;
+    }
+
+    /* Galaxy + readable, scroll-synchronised stage story */
+    .galaxy-content-row {
+      width: min(var(--max-width), calc(100% - 40px));
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 76px);
+      flex: 1;
+      min-height: 0;
+      max-height: 54vh;
+    }
+
+    .galaxy-centerpiece {
+      position: relative;
+      width: clamp(250px, min(37vw, 49vh), 440px);
+      height: clamp(250px, min(37vw, 49vh), 440px);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin: 0 auto;
+    }
+
+    .galaxy-stage-content {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      width: 100%;
+      max-width: 540px;
+      padding: clamp(28px, 3.2vw, 44px);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 28px;
+      background:
+        radial-gradient(ellipse at 100% 0%, rgba(133, 100, 255, 0.13), transparent 48%),
+        linear-gradient(145deg, rgba(18, 17, 32, 0.88), rgba(8, 9, 18, 0.82));
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .galaxy-stage-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .galaxy-stage-index {
+      color: #c3b2ff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .galaxy-stage-phase {
+      color: #91cfff;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding-left: 12px;
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .galaxy-stage-title {
+      color: #ffffff;
+      font-size: clamp(42px, 5.2vw, 68px);
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.065em;
+      margin: 0 0 20px;
+    }
+
+    .galaxy-stage-description {
+      max-width: 470px;
+      color: #b1b1c3;
+      font-size: clamp(15px, 1.45vw, 18px);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .galaxy-stage-content.is-changing {
+      animation: galaxyStageReveal 0.55s cubic-bezier(0.2, 0.75, 0.25, 1) both;
+    }
+
+    @keyframes galaxyStageReveal {
+      from { opacity: 0.45; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .galaxy-ambient-halo {
+      position: absolute;
+      inset: -14%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(132, 96, 255, 0.14) 0%, rgba(72, 164, 255, 0.05) 45%, transparent 72%);
+      filter: blur(18px);
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .galaxy-orbit-guide {
+      position: absolute;
+      inset: 4%;
+      border-radius: 50%;
+      border: 1px dashed rgba(255, 255, 255, 0.06);
+      transform: rotateX(58deg) rotateZ(-14deg);
+      pointer-events: none;
+    }
+
+    #galaxyCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      position: relative;
+      z-index: 2;
+      mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 56%, rgba(0,0,0,0.82) 72%, rgba(0,0,0,0) 98%);
+      -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 56%, rgba(0,0,0,0.82) 72%, rgba(0,0,0,0) 98%);
+    }
+
+    /* Interactive 5-Step Strip Below Galaxy */
+    .galaxy-steps-wrap {
+      width: min(var(--max-width), calc(100% - 40px));
+      flex-shrink: 0;
+    }
+
+    .galaxy-progress-rail {
+      width: 100%;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .galaxy-progress-fill {
+      height: 100%;
+      width: 20%;
+      background: linear-gradient(90deg, #9b7cff 0%, #58b6ff 55%, #ffd2b8 100%);
+      box-shadow: 0 0 16px rgba(155, 124, 255, 0.75);
+      border-radius: 999px;
+      transition: width 0.08s linear;
+    }
+
+    .galaxy-steps-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      background: rgba(9, 9, 18, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .galaxy-step-card {
+      padding: 14px 16px;
+      border-right: 1px solid var(--line);
+      cursor: pointer;
+      text-align: left;
+      background: transparent;
+      color: inherit;
+      position: relative;
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .galaxy-step-card:last-child { border-right: 0; }
+
+    .galaxy-step-card:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .galaxy-step-card.active {
+      background: linear-gradient(180deg, rgba(155, 124, 255, 0.13), rgba(88, 182, 255, 0.04));
+    }
+
+    .galaxy-step-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .galaxy-step-card.active::before {
+      opacity: 1;
+    }
+
+    .galaxy-step-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .galaxy-step-num {
+      font-size: 11px;
+      font-weight: 600;
+      color: #6e6e84;
+      letter-spacing: 0.06em;
+      transition: color 0.3s ease;
+    }
+
+    .galaxy-step-phase {
+      font-size: 10px;
+      color: rgba(168, 168, 195, 0.55);
+      letter-spacing: 0.04em;
+    }
+
+    .galaxy-step-card.active .galaxy-step-num {
+      color: #c2b0ff;
+    }
+
+    .galaxy-step-card.active .galaxy-step-phase {
+      color: #96d1ff;
+    }
+
+    .galaxy-step-card h3 {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0;
+      color: #c8c8d8;
+      transition: color 0.3s ease;
+    }
+
+    .galaxy-step-card.active h3 {
+      color: #ffffff;
+    }
+
+    /* Case Studies */
+    .case-card {
+      min-height: 340px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 28px;
+      background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.018));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .case-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255,255,255,.18);
+    }
+
+    .case-tag { color:#858598; font-size:11px; font-weight: 600; text-transform:uppercase; letter-spacing:.12em; }
+    .case-card h3 { font-size:30px; font-weight: 700; letter-spacing:-.04em; line-height: 1.08; margin:18px 0 10px; }
+    .case-card p { color:#89899b; font-size:14px; line-height:1.55; max-width: 420px; margin: 0; }
+    .case-metrics { display:flex; gap:24px; padding-top:22px; border-top:1px solid var(--line); }
+    .case-metric strong { display:block; font-size:22px; font-weight: 700; }
+    .case-metric span { color:#77778a; font-size:10px; font-weight: 600; letter-spacing: 0.06em; }
+
+    /* Audience */
+    .audience-card {
+      min-height: 180px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255,255,255,.024);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .audience-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255,255,255,.15);
+    }
+
+    .audience-card h3 { margin:0 0 10px; font-size:21px; font-weight: 700; }
+    .audience-card p { margin:0; color:#858598; line-height:1.55; font-size:13px; }
+
+    /* Final CTA */
+    .cta {
+      text-align: center;
+      padding: 135px 0 40px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .cta::before {
+      content: "";
+      position: absolute;
+      width: 960px;
+      height: 420px;
+      left: 50%;
+      top: 18%;
+      transform: translateX(-50%);
+      background: radial-gradient(ellipse at center, rgba(125,91,255,.17), rgba(64,145,255,.05) 44%, transparent 70%);
+      filter: blur(26px);
+      pointer-events: none;
+    }
+
+    .cta h2 {
+      font-size: clamp(48px, 6.8vw, 92px);
+      font-weight: 700;
+      line-height: .93;
+      letter-spacing: -.068em;
+      margin: 0 auto 24px;
+      max-width: 1000px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta p {
+      color: #9999aa;
+      max-width: 650px;
+      margin: 0 auto 32px;
+      font-size: 18px;
+      line-height: 1.6;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta .hero-actions {
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ======================================================================
+       FEATURE B: QUADRILLION-STYLE SCROLL-INVERTING COSMIC HORIZON + FOOTER
+       ====================================================================== */
+    .cosmic-ending-zone {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(180deg, transparent 0%, #030306 28%, #030306 100%);
+      overflow: hidden;
+    }
+
+    .horizon-stage {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    #horizonCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Quadrillion-Inspired Clean Multi-Column Dark Space Footer */
+    .cosmic-footer {
+      position: relative;
+      z-index: 3;
+      background: #090910;
+      padding: 20px 0 78px;
+    }
+
+    .footer-columns {
+      width: min(880px, calc(100% - 40px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 36px;
+    }
+
+    .footer-col-heading {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: #7c7c8e;
+      margin: 0 0 18px;
+    }
+
+    .footer-col-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .footer-col-list a {
+      font-size: 13.5px;
+      color: #d2d2df;
+      transition: color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .footer-col-list a:hover {
+      color: #ffffff;
+    }
+
+    .footer-arrow {
+      font-size: 11px;
+      color: #6d6d82;
+    }
+
+    .footer-bottom {
+      width: min(880px, calc(100% - 40px));
+      margin: 68px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-copy {
+      font-size: 12.5px;
+      color: #8c8c9e;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: #8c8c9e;
+    }
+
+    .footer-socials a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #8c8c9e;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .footer-socials a:hover {
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* Engraved Footer Brand Lockup */
+    .footer-engrave-wrap {
+      padding: 56px 0 48px;
+      margin: 40px 0 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    .engraved-lockup {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(18px, 3vw, 44px);
+      /* Applies the carved effect to BOTH the SVG logo and NEST text */
+      filter: url(#nest-engrave);
+    }
+
+    .engraved-logo {
+      height: clamp(64px, 13vw, 175px);
+      width: auto;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .engraved-word {
+      font-size: clamp(72px, 15.5vw, 215px);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 0.88;
+      text-transform: uppercase;
+      color: #000; /* Base alpha mask for the SVG filter */
+    }
+
+    /* Strategy Call Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 3, 8, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-panel {
+      width: min(480px, 100%);
+      border-radius: 26px;
+      border: 1px solid var(--line-strong);
+      background: linear-gradient(180deg, rgba(16, 16, 28, 0.97), rgba(8, 8, 15, 0.97));
+      padding: 30px;
+      box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 60px rgba(135,105,255,0.16);
+      transform: translateY(12px) scale(0.98);
+      transition: transform 0.25s ease;
+    }
+
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1000px) {
+      .nav-links { display: none; }
+      .nav-wrap > .container-nest { width: min(1500px, calc(100% - 40px)); }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero { min-height: auto; padding-top: 80px; }
+      .hero-visual { min-height: 500px; }
+      .system-grid { grid-template-columns: repeat(2, 1fr); }
+      .problem-grid,
+      .services-grid,
+      .audience-grid,
+      .case-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .galaxy-content-row {
+        grid-template-columns: minmax(0, 0.9fr) minmax(330px, 1fr);
+        gap: 22px;
+        max-height: 55vh;
+      }
+      .galaxy-centerpiece {
+        width: clamp(230px, min(34vw, 42vh), 360px);
+        height: clamp(230px, min(34vw, 42vh), 360px);
+      }
+      .galaxy-stage-content { padding: 24px; }
+      .galaxy-stage-title { font-size: clamp(36px, 4.4vw, 52px); }
+      .galaxy-stage-description { font-size: 14px; }
+      .galaxy-steps-strip {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+      .galaxy-step-card { padding: 12px 10px; }
+    }
+
+    @media (max-width: 760px) {
+      .galaxy-sticky-stage {
+        min-height: 660px;
+        padding: 76px 0 16px;
+        gap: 8px;
+      }
+      .galaxy-content-row {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        width: min(var(--max-width), calc(100% - 32px));
+        max-height: none;
+        gap: 0;
+        align-content: center;
+      }
+      .galaxy-centerpiece {
+        width: clamp(170px, min(28vh, 230px), 230px);
+        height: clamp(170px, min(28vh, 230px), 230px);
+        margin: 0 auto -8px;
+      }
+      .galaxy-stage-content {
+        width: 100%;
+        max-width: 620px;
+        padding: 18px 20px;
+        margin: 0 auto;
+        border-radius: 22px;
+      }
+      .galaxy-stage-meta { margin-bottom: 10px; gap: 9px; }
+      .galaxy-stage-title {
+        font-size: clamp(30px, 7vw, 42px);
+        margin-bottom: 9px;
+      }
+      .galaxy-stage-description { font-size: 13px; line-height: 1.5; }
+      .galaxy-step-card { padding: 10px 7px; }
+    }
+
+    @media (max-width: 640px) {
+      .container-nest,
+      .galaxy-header-row,
+      .galaxy-content-row,
+      .galaxy-steps-wrap { width: min(var(--max-width), calc(100% - 24px)); }
+      .section { padding: 85px 0; }
+      .nav-wrap > .container-nest { width: calc(100% - 28px); }
+      .nav { min-height: 60px; height: 60px; }
+      .brand-logo-lockup { width: 108px; max-width: 108px; max-height: 44px; }
+      .nav .button { min-height: 34px; padding: 7px 11px; font-size: 10.5px; }
+      .hero h1 { font-size: 54px; }
+      .hero-copy { font-size: 16px; }
+      .discord-card { transform: none; }
+      .discord-body { grid-template-columns: 106px 1fr; }
+      .problem-grid,
+      .services-grid,
+      .audience-grid,
+      .case-grid,
+      .system-grid { grid-template-columns: 1fr; }
+      .floating-metric { display: none; }
+
+      .galaxy-sticky-stage {
+        min-height: 640px;
+        padding: 68px 0 14px;
+        gap: 6px;
+      }
+      .galaxy-header-row { width: min(var(--max-width), calc(100% - 24px)); }
+      .galaxy-header-copy h2 { font-size: clamp(27px, 7vw, 36px); }
+      .galaxy-header-copy p { font-size: 12.5px; }
+      .galaxy-content-row {
+        width: min(var(--max-width), calc(100% - 24px));
+        gap: 0;
+      }
+      .galaxy-centerpiece {
+        width: clamp(160px, min(25vh, 205px), 205px);
+        height: clamp(160px, min(25vh, 205px), 205px);
+      }
+      .galaxy-stage-content { padding: 15px 16px; }
+      .galaxy-stage-meta { margin-bottom: 8px; }
+      .galaxy-stage-index { font-size: 9px; }
+      .galaxy-stage-phase { font-size: 9px; }
+      .galaxy-stage-title { font-size: 30px; margin-bottom: 7px; }
+      .galaxy-stage-description { font-size: 12px; line-height: 1.45; }
+      .galaxy-step-phase { display: none; }
+      .galaxy-step-card {
+        padding: 9px 4px;
+        text-align: center;
+      }
+      .galaxy-step-top {
+        justify-content: center;
+        margin-bottom: 4px;
+      }
+      .galaxy-step-card h3 {
+        font-size: 11px;
+        line-height: 1.15;
+        margin: 0;
+      }
+      .galaxy-steps-wrap { width: min(var(--max-width), calc(100% - 24px)); }
+      .galaxy-progress-rail { margin-bottom: 8px; }
+
+      .horizon-stage { height: 380px; }
+      .footer-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 48px;
+      }
+    }
+
+    /* ======================================================================
+       NEST COLOUR RESTORE + IMMERSIVE STICKY NAVIGATION
+       Keep the smoky full-width navigation from this version, while restoring
+       Nest's original violet / blue atmosphere and brand accents.
+       ====================================================================== */
+    :root {
+      --bg: #05050a;
+      --bg-soft: #080812;
+      --bg-deep: #030306;
+      --text: #f7f7fb;
+      --muted: #a8a8bb;
+      --line: rgba(255, 255, 255, 0.10);
+      --line-strong: rgba(255, 255, 255, 0.16);
+      --accent-1: #9b7cff;
+      --accent-2: #58b6ff;
+      --accent-3: #d98bff;
+      --radius: 24px;
+    }
+
+    /* Restore the original deep-space background and subtle starfield. */
+    body {
+      background:
+        radial-gradient(circle at 13% 8%, rgba(120, 74, 255, 0.18), transparent 30%),
+        radial-gradient(circle at 84% 12%, rgba(50, 158, 255, 0.13), transparent 27%),
+        radial-gradient(circle at 50% 38%, rgba(211, 111, 255, 0.07), transparent 34%),
+        linear-gradient(180deg, #05050a 0%, #05050b 45%, #040408 88%, #030306 100%);
+      color: var(--text);
+    }
+    body::before { opacity: 0.55; }
+
+    /* Retain the immersive top fade, but tint it to Nest's original night palette. */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      isolation: isolate;
+      width: 100%;
+      padding: 0 0 36px;
+      margin-bottom: -36px;
+      border: 0;
+      border-radius: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(5, 5, 10, 0.96) 0%,
+        rgba(6, 5, 15, 0.84) 42%,
+        rgba(8, 7, 22, 0.42) 74%,
+        rgba(5, 5, 10, 0) 100%
+      );
+      backdrop-filter: blur(10px) saturate(1.08);
+      -webkit-backdrop-filter: blur(10px) saturate(1.08);
+      pointer-events: none;
+    }
+    .nav-wrap::after { display: none; }
+    .nav-wrap > .container-nest { width: min(1500px, calc(100% - 64px)); }
+    .nav-wrap .nav { pointer-events: auto; }
+    .nav {
+      min-height: 68px;
+      height: 68px;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+      padding: 0;
+    }
+
+    /* Explicit width wins over the SVG's intrinsic 1000px width and mobile rules. */
+    .brand-logo-lockup {
+      width: clamp(104px, 8.8vw, 124px) !important;
+      max-width: 124px !important;
+      height: auto !important;
+      max-height: 46px;
+      object-fit: contain;
+      display: block;
+      overflow: visible;
+      filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.035));
+    }
+
+    .footer-logo-lockup {
+      display: block;
+      width: min(520px, 82vw);
+      height: auto;
+      object-fit: contain;
+    }
+
+    .footer-status-dot {
+      width: 7px;
+      height: 7px;
+      flex: 0 0 7px;
+      display: inline-block;
+      border-radius: 50%;
+      background: #e4e4e8;
+    }
+
+    .footer-bottom {
+      justify-content: flex-start;
+    }
+
+    @media (max-width: 640px) {
+      .brand-logo-lockup {
+        width: 108px !important;
+        max-width: 108px !important;
+        max-height: 44px;
+      }
+      .footer-logo-lockup {
+        width: min(420px, 84vw);
+        max-height: 120px;
+      }
+    }
+
+    /* Keep navigation refined and compact. */
+    .nav-links {
+      gap: clamp(18px, 1.7vw, 26px);
+      margin-left: auto;
+      margin-right: 16px;
+    }
+    .nav-links a {
+      color: #c4c4d1;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: #ffffff; }
+    .nav .button {
+      min-height: 36px;
+      padding: 8px 13px;
+      font-size: 11.5px;
+      letter-spacing: -0.01em;
+    }
+
+    /* Restore the violet-to-cyan Nest calls to action. */
+    .button {
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: #ffffff;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,255,255,.24);
+      background: rgba(255,255,255,.09);
+    }
+    .button.primary {
+      background: linear-gradient(135deg, rgba(155,124,255,.96), rgba(88,182,255,.92));
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 12px 36px rgba(117, 115, 255, .26);
+    }
+    .button.primary:hover {
+      background: linear-gradient(135deg, rgba(155,124,255,1), rgba(88,182,255,1));
+      box-shadow: 0 16px 44px rgba(117, 115, 255, .38);
+    }
+
+    /* Bring back Nest's original gradient headline and ambient glow. */
+    .hero h1, .cta h2 {
+      font-weight: 500;
+      letter-spacing: -0.045em;
+      color: var(--text);
+    }
+    .hero h1 .gradient-text, .cta h2 .gradient-text {
+      background: linear-gradient(135deg, #ffffff 10%, #c9c4ff 48%, #8dd7ff 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+    }
+    .section-title, .galaxy-header-copy h2 {
+      font-weight: 500;
+      letter-spacing: -0.045em;
+    }
+    .galaxy-stage-title { font-weight: 500; letter-spacing: -0.05em; }
+    .hero::before {
+      background: radial-gradient(ellipse at center,
+        rgba(105, 72, 255, .26) 0%,
+        rgba(105, 72, 255, .12) 28%,
+        rgba(42, 129, 255, .08) 48%,
+        transparent 72%);
+    }
+    .hero::after, .cta::before { display: block; }
+    .orbit {
+      box-shadow: 0 0 90px rgba(137, 112, 255, .10);
+      border-color: rgba(255,255,255,.08);
+    }
+    .discord-card {
+      box-shadow: 0 50px 100px rgba(0,0,0,.40), 0 0 80px rgba(115,93,255,.12);
+      background: linear-gradient(180deg, rgba(16,16,28,.94), rgba(9,9,17,.90));
+    }
+    .eyebrow-dot {
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      box-shadow: 0 0 14px rgba(127, 131, 255, .8);
+    }
+    .avatar { background: linear-gradient(135deg, rgba(155,124,255,.8), rgba(88,182,255,.75)); }
+    .channel.active {
+      color: #e6e6f0;
+      background: rgba(155,124,255,.12);
+      font-weight: 600;
+    }
+    .message-highlight {
+      border: 1px solid rgba(155,124,255,.25);
+      background: rgba(155,124,255,.07);
+    }
+
+    /* Restore colour to the galaxy progression and active story state. */
+    .galaxy-progress-fill {
+      background: linear-gradient(90deg, #9b7cff 0%, #58b6ff 55%, #ffd2b8 100%);
+      box-shadow: 0 0 16px rgba(155, 124, 255, 0.75);
+    }
+    .galaxy-step-card.active {
+      background: linear-gradient(180deg, rgba(155, 124, 255, 0.13), rgba(88, 182, 255, 0.04));
+    }
+    .galaxy-step-card.active .galaxy-step-num { color: #c2b0ff; }
+    .galaxy-step-card.active .galaxy-step-phase { color: #96d1ff; }
+    .galaxy-stage-index { color: #c3b2ff; }
+    .galaxy-stage-phase { color: #91cfff; }
+    .galaxy-stage-content {
+      background:
+        radial-gradient(ellipse at 100% 0%, rgba(133, 100, 255, 0.13), transparent 48%),
+        linear-gradient(145deg, rgba(18, 17, 32, 0.88), rgba(8, 9, 18, 0.82));
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+    }
+    .galaxy-ambient-halo { opacity: 1; }
+    .system-step::after { display: block; }
+    .cosmic-footer { background: #090910; }
+    .modal-panel {
+      background: linear-gradient(180deg, rgba(16, 16, 28, 0.97), rgba(8, 8, 15, 0.97));
+      box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 60px rgba(135,105,255,0.16);
+    }
+
+    /* Keep the subtle contained frame from this version. */
+    main { position: relative; }
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: min(1500px, calc(100% - 64px));
+      transform: translateX(-50%);
+      border-left: 1px solid rgba(255,255,255,0.06);
+      border-right: 1px solid rgba(255,255,255,0.06);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @media (max-width: 1000px) {
+      .nav-wrap > .container-nest { width: min(1500px, calc(100% - 40px)); }
+    }
+    @media (max-width: 640px) {
+      .nav-wrap > .container-nest { width: calc(100% - 28px); }
+      .brand-logo-svg {
+        width: 60px !important;
+        max-width: 60px !important;
+        max-height: 25px;
+      }
+      .nav { min-height: 60px; height: 60px; }
+      .nav .button { min-height: 34px; padding: 7px 11px; font-size: 10.5px; }
+    }
+    @media (max-width: 1000px) {
+      main::before { display: none; }
+    }
+  
+    /* ======================================================================
+       IMMERSIVE TOP FADE (nav only, colours untouched)
+       - removes the hard-edged blur band
+       - content dissolves into the page background as it scrolls under the nav
+       ====================================================================== */
+    .nav-wrap {
+      padding: 0 0 64px;
+      margin-bottom: -64px;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      /* same night tint as before, eased over more stops so there is no visible line */
+      background: linear-gradient(
+        to bottom,
+        rgba(5, 5, 10, 0.96) 0%,
+        rgba(5, 5, 10, 0.92) 30%,
+        rgba(5, 5, 11, 0.78) 48%,
+        rgba(5, 5, 11, 0.55) 62%,
+        rgba(5, 5, 11, 0.30) 76%,
+        rgba(5, 5, 11, 0.12) 88%,
+        rgba(5, 5, 10, 0) 100%
+      );
+    }
+    /* Progressive blur: strong behind the nav, fading to none, masked so it has no edge */
+    .nav-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 35%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 0%, #000 35%, transparent 100%);
+    }
+
+
+    /* Visible keyboard focus for every interactive element. */
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid #b6a4ff;
+      outline-offset: 4px;
+    }
+
+    /* ======================================================================
+       NEST HOMEPAGE UPDATE: TRANSFORMATION, FOUR PILLARS, FAQ + DEMO CONTROLS
+       ====================================================================== */
+    .hero h1 { max-width: 820px; }
+    .discord-card { width: min(100%, 570px); }
+    .floating-metric { pointer-events: none; }
+    .discord-top-title { color: #dedeea; font-size: 11px; font-weight: 700; letter-spacing: .08em; }
+    .discord-demo-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid rgba(155,124,255,.34); border-radius: 999px;
+      padding: 5px 8px; color: #c7b8ff; background: rgba(155,124,255,.10);
+      font-size: 8px; font-weight: 700; letter-spacing: .1em; white-space: nowrap;
+    }
+    .discord-body { grid-template-columns: 142px minmax(0, 1fr); min-height: 430px; }
+    .discord-sidebar { display: flex; flex-direction: column; }
+    .demo-channel-list { display: grid; gap: 4px; }
+    .demo-channel-list .channel {
+      width: 100%; border: 0; font: inherit; text-align: left; cursor: pointer;
+      background: transparent; color: #85859a; padding: 9px 8px;
+      transition: color .2s ease, background .2s ease;
+    }
+    .demo-channel-list .channel:hover { color: #e4e2f1; background: rgba(255,255,255,.045); }
+    .demo-channel-list .channel.active { color: #eeebff; background: rgba(155,124,255,.16); }
+    .demo-channel-list .channel:focus-visible,
+    .discord-view-button:focus-visible,
+    .demo-reaction:focus-visible,
+    .message-insight-link:focus-visible,
+    .event-interest-button:focus-visible,
+    .insight-close:focus-visible,
+    .faq-item summary:focus-visible,
+    .button:focus-visible,
+    .nav-links a:focus-visible,
+    .brand:focus-visible,
+    .footer-col-list a:focus-visible {
+      outline: 2px solid #b6a4ff; outline-offset: 3px;
+    }
+    .discord-sidebar-foot { margin-top: auto; padding: 18px 4px 0; color: #656579; font-size: 9px; line-height: 1.45; }
+    .discord-auto-note {
+      display: block;
+      margin-top: 7px;
+      color: #9c8de0;
+      font-size: 7px;
+      font-weight: 750;
+      letter-spacing: .12em;
+      white-space: nowrap;
+    }
+    .discord-main { position: relative; min-width: 0; padding: 14px 14px 16px; }
+    .discord-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .discord-toolbar .channel-title { margin: 0; }
+    .discord-view-button {
+      border: 1px solid rgba(255,255,255,.11); border-radius: 999px;
+      background: rgba(255,255,255,.045); color: #bdb5e6; cursor: pointer;
+      padding: 6px 9px; font: inherit; font-size: 9px; white-space: nowrap;
+    }
+    .discord-view-button:hover { background: rgba(155,124,255,.13); border-color: rgba(155,124,255,.28); color: #fff; }
+    .demo-data-note {
+      border: 1px solid rgba(155,124,255,.15); border-radius: 8px;
+      background: rgba(155,124,255,.055); color: #9e9bb5;
+      font-size: 8px; line-height: 1.45; padding: 7px 9px; margin-bottom: 13px;
+    }
+    .discord-messages { display: grid; gap: 13px; max-height: 300px; overflow-y: auto; padding-right: 3px; scrollbar-width: thin; scrollbar-color: rgba(155,124,255,.28) transparent; }
+    .demo-message { grid-template-columns: 25px minmax(0,1fr); gap: 8px; margin: 0; }
+    .demo-message .avatar { width: 25px; height: 25px; border-radius: 8px; }
+    .avatar-nest { background: linear-gradient(135deg, #b69bff, #6f9cff); }
+    .message-content { min-width: 0; }
+    .demo-message .message-meta { font-size: 9px; color: #828297; overflow-wrap: anywhere; }
+    .demo-message .message-text { font-size: 10px; line-height: 1.55; color: #d0d0df; }
+    .demo-reactions { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+    .demo-reaction {
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+      border: 1px solid rgba(255,255,255,.10); border-radius: 7px;
+      background: rgba(255,255,255,.035); color: #b7b7c9;
+      padding: 3px 7px; font: inherit; font-size: 9px;
+    }
+    .demo-reaction:hover, .demo-reaction.reacted { border-color: rgba(155,124,255,.5); background: rgba(155,124,255,.16); color: #eee9ff; }
+    .message-insight-link { display: inline-flex; margin-top: 7px; border: 0; background: transparent; color: #b7a4ff; padding: 0; font: inherit; font-size: 9px; cursor: pointer; }
+    .message-insight-link:hover { color: #fff; }
+    .demo-clip-tag { display: inline-flex; margin: 0 0 6px; padding: 4px 7px; border-radius: 6px; color: #a8d7ff; background: rgba(88,182,255,.09); font-size: 8px; letter-spacing: .07em; }
+    .demo-event-card { margin-top: 5px; border: 1px solid rgba(155,124,255,.23); border-radius: 12px; padding: 11px; background: linear-gradient(145deg, rgba(155,124,255,.10), rgba(88,182,255,.045)); }
+    .demo-event-meta { color: #bbaaff; font-size: 8px; letter-spacing: .1em; font-weight: 700; margin-bottom: 6px; }
+    .demo-event-card strong { color: #f2efff; display: block; font-size: 12px; }
+    .demo-event-card p { color: #a3a3b7; font-size: 9px; line-height: 1.5; margin: 6px 0 9px; }
+    .event-interest-button { border: 1px solid rgba(155,124,255,.32); background: rgba(155,124,255,.12); color: #ded5ff; border-radius: 999px; padding: 6px 9px; cursor: pointer; font: inherit; font-size: 9px; }
+    .event-interest-button:hover, .event-interest-button.is-interested { background: rgba(155,124,255,.24); border-color: rgba(179,158,255,.6); color: #fff; }
+    .event-interest-count { margin-left: 4px; opacity: .78; }
+    .discord-insight-drawer {
+      position: absolute; z-index: 8; inset: 9px; overflow-y: auto;
+      border: 1px solid rgba(174,151,255,.28); border-radius: 15px;
+      padding: 15px; background: linear-gradient(155deg, rgba(19,17,36,.985), rgba(7,9,19,.985));
+      box-shadow: 0 18px 55px rgba(0,0,0,.62), 0 0 35px rgba(123,99,255,.12);
+    }
+    .discord-insight-drawer[hidden], .discord-pulse-view[hidden], .discord-main[hidden] { display: none; }
+    .insight-drawer-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .insight-eyebrow { color: #b9a8ff; font-size: 8px; font-weight: 700; letter-spacing: .1em; }
+    .insight-drawer-head h3 { color: #f3f0ff; font-size: 17px; letter-spacing: -.035em; line-height: 1.12; margin: 7px 0 0; }
+    .insight-close { flex: 0 0 auto; width: 27px; height: 27px; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; color: #d8d5e8; background: rgba(255,255,255,.06); cursor: pointer; font-size: 17px; }
+    .insight-source-label { color: #79798f; font-size: 8px; font-weight: 700; letter-spacing: .09em; margin-top: 17px; }
+    .discord-insight-drawer blockquote { margin: 6px 0 12px; padding: 10px 11px; border-left: 2px solid #a28cff; border-radius: 0 9px 9px 0; background: rgba(255,255,255,.04); color: #d2d0df; font-size: 10px; line-height: 1.5; }
+    .insight-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .insight-grid > div { border: 1px solid rgba(255,255,255,.08); border-radius: 9px; padding: 8px; background: rgba(255,255,255,.025); }
+    .insight-grid span { display: block; color: #77778d; font-size: 8px; margin-bottom: 4px; }
+    .insight-grid strong { display: block; color: #d7d4e7; font-size: 9px; line-height: 1.4; font-weight: 600; }
+    .insight-grid .sentiment-negative { color: #ffbdc3; }
+    .insight-takeaway { color: #a2a2b6; font-size: 9px; line-height: 1.5; margin: 11px 0 0; }
+    .discord-pulse-view { min-width: 0; padding: 14px; }
+    .pulse-stat-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
+    .pulse-stat { min-width: 0; border: 1px solid rgba(255,255,255,.09); border-radius: 10px; padding: 9px 7px; background: rgba(255,255,255,.035); }
+    .pulse-stat span, .pulse-stat small { display: block; color: #85859b; font-size: 8px; line-height: 1.35; }
+    .pulse-stat strong { display: block; color: #eeeaff; font-size: 17px; margin: 5px 0 2px; }
+    .pulse-breakdown { margin-top: 17px; }
+    .pulse-breakdown-head { display: flex; justify-content: space-between; color: #c9c6d9; font-size: 9px; margin-bottom: 12px; }
+    .pulse-breakdown-head span + span { color: #77778e; }
+    .pulse-row { display: grid; grid-template-columns: 65px minmax(0,1fr) 28px; align-items: center; gap: 8px; margin: 10px 0; color: #9e9eb2; font-size: 8px; }
+    .pulse-row b { color: #c7c2db; font-size: 8px; text-align: right; }
+    .pulse-track { height: 5px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.08); }
+    .pulse-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#9b7cff,#58b6ff); }
+    .pulse-footnote { color: #818197; font-size: 9px; line-height: 1.5; margin-top: 17px; }
+
+    .transformation-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+    .transformation-card { border: 1px solid var(--line); border-radius: 26px; padding: clamp(24px,3vw,36px); background: rgba(255,255,255,.025); min-height: 370px; }
+    .transformation-card.with-nest { border-color: rgba(155,124,255,.28); background: radial-gradient(ellipse at 100% 0%,rgba(126,101,255,.12),transparent 55%),rgba(255,255,255,.035); box-shadow: 0 18px 60px rgba(64,57,130,.10); }
+    .transformation-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 38px; }
+    .transformation-mark { width: 27px; height: 27px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; color: #aaaabb; font-size: 17px; }
+    .with-nest .transformation-mark { border-color: rgba(155,124,255,.38); color: #c8b8ff; background: rgba(155,124,255,.12); }
+    .transformation-label { color: #85859a; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
+    .with-nest .transformation-label { color: #b6a4ff; }
+    .transformation-card h3 { color: #f1effb; font-size: clamp(24px,3vw,34px); letter-spacing: -.045em; margin: 0 0 22px; }
+    .transformation-card ul { display: grid; gap: 15px; list-style: none; margin: 0; padding: 0; }
+    .transformation-card li { display: grid; grid-template-columns: 24px minmax(0,1fr); gap: 10px; color: #9999ac; font-size: 13px; line-height: 1.55; }
+    .transformation-card li span { color: #626276; font-size: 10px; padding-top: 2px; }
+    .with-nest li { color: #c2c0d1; }
+    .with-nest li span { color: #b19eff; }
+    .transformation-footnote { display: flex; align-items: center; justify-content: center; gap: 10px; color: #85859a; text-align: center; margin-top: 26px; font-size: 12px; }
+
+    .services-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+    .service-pillar-card { min-height: 270px; display: flex; flex-direction: column; }
+    .service-card-top { min-height: 18px; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 32px; }
+    .service-pillar-card .card-number { margin: 0; font-size: 9px; letter-spacing: .09em; }
+    .service-indicator { width: 7px; height: 7px; border-radius: 50%; background: #83d7ba; box-shadow: 0 0 12px rgba(131,215,186,.48); }
+    .service-status { border: 1px solid rgba(255,203,151,.22); border-radius: 999px; padding: 5px 8px; color: #e6c59e; background: rgba(255,203,151,.07); font-size: 8px; font-weight: 700; letter-spacing: .08em; }
+    .service-pillar-card h3 { font-size: clamp(21px,2.3vw,27px); }
+    .service-pillar-card p { color: #aaaabb; font-size: 14px; max-width: 560px; }
+    .service-detail { border-top: 1px solid rgba(255,255,255,.08); color: #85859b; font-size: 10px; line-height: 1.6; padding-top: 14px; margin-top: auto; }
+    .service-lab-card { background: linear-gradient(145deg,rgba(255,203,151,.045),rgba(255,255,255,.025)); border-color: rgba(255,203,151,.16); }
+
+    .proof-framework { display: grid; grid-template-columns: minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr); align-items: stretch; gap: 10px; }
+    .proof-step { border: 1px solid var(--line); border-radius: 22px; padding: 25px; min-height: 245px; background: rgba(255,255,255,.028); }
+    .proof-step-number { color: #b9a7ff; font-size: 11px; font-weight: 700; letter-spacing: .1em; }
+    .proof-step-label { color: #7f7f94; font-size: 9px; font-weight: 700; letter-spacing: .12em; margin-top: 28px; }
+    .proof-step h3 { color: #eeedf7; font-size: 21px; letter-spacing: -.035em; line-height: 1.15; margin: 9px 0 10px; }
+    .proof-step p { color: #9292a6; font-size: 12px; line-height: 1.6; margin: 0; }
+    .proof-connector { display: grid; place-items: center; color: #8d83b8; font-size: 21px; }
+    .proof-actions { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 24px; }
+    .proof-actions > span { color: #77778d; font-size: 11px; }
+
+    .faq-layout { display: grid; grid-template-columns: .82fr 1.18fr; gap: clamp(35px,7vw,100px); align-items: start; }
+    .faq-intro { position: sticky; top: 120px; margin-bottom: 0; }
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 21px 0; color: #e8e7f2; cursor: pointer; list-style: none; font-size: 15px; font-weight: 600; letter-spacing: -.015em; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary > span:first-child { flex: 1 1 auto; min-width: 0; }
+    .faq-item summary i {
+      position: relative;
+      display: block;
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      color: #aaa0d7;
+      font-size: 0;
+      font-style: normal;
+      line-height: 0;
+      transition: border-color .2s ease, color .2s ease, background .2s ease;
+    }
+    .faq-item summary i::before,
+    .faq-item summary i::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: block;
+      border-radius: 999px;
+      background: currentColor;
+      transform: translate(-50%, -50%);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .faq-item summary i::before { width: 10px; height: 1.5px; }
+    .faq-item summary i::after { width: 1.5px; height: 10px; }
+    .faq-item[open] summary i {
+      color: #d4c8ff;
+      border-color: rgba(155,124,255,.35);
+      background: rgba(155,124,255,.07);
+    }
+    .faq-item[open] summary i::after { opacity: 0; transform: translate(-50%, -50%) scaleY(.2); }
+    .faq-answer { color: #9999ad; font-size: 13px; line-height: 1.7; padding: 0 44px 21px 0; max-width: 690px; }
+
+    @media (max-width: 1000px) {
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: 10px; }
+      .proof-framework { grid-template-columns: 1fr; }
+      .proof-connector { transform: rotate(90deg); min-height: 20px; }
+      .proof-step { min-height: 0; }
+      .proof-step-label { margin-top: 18px; }
+    }
+    @media (max-width: 760px) {
+      .discord-card { width: min(100%, 570px); }
+      .discord-body { grid-template-columns: 105px minmax(0,1fr); min-height: 420px; }
+      .discord-sidebar { padding: 14px 9px; }
+      .discord-main { padding: 12px 10px; }
+      .discord-demo-badge { font-size: 7px; padding: 4px 6px; }
+      .transformation-grid, .services-grid, .faq-layout { grid-template-columns: 1fr; }
+      .transformation-card { min-height: 0; }
+      .faq-intro { position: static; }
+      .proof-actions { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: clamp(46px,13vw,60px); }
+      .discord-top { padding: 12px 10px; gap: 6px; }
+      .discord-dot-row { gap: 4px; }
+      .discord-demo-badge { letter-spacing: .04em; }
+      .discord-body { grid-template-columns: 94px minmax(0,1fr); min-height: 430px; }
+      .server-name { font-size: 9px; line-height: 1.35; }
+      .demo-channel-list .channel { font-size: 9px; padding: 8px 5px; }
+      .discord-sidebar-foot { font-size: 8px; }
+      .discord-toolbar .channel-title { font-size: 11px; }
+      .discord-view-button { font-size: 8px; padding: 5px 7px; }
+      .demo-data-note { font-size: 7px; }
+      .discord-messages { max-height: 300px; }
+      .pulse-stat-grid { gap: 4px; }
+      .pulse-stat { padding: 8px 5px; }
+      .pulse-stat strong { font-size: 14px; }
+      .insight-grid { grid-template-columns: 1fr 1fr; }
+      .transformation-card { padding: 22px; }
+      .faq-item summary { font-size: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+      .discord-card, .glass-card:hover, .case-card:hover, .audience-card:hover, .system-step:hover { transform: none !important; }
+    }
+
+  
+
+    /* ======================================================================
+       NEST POLISH: RESPONSIVE DISCORD DEMO + COMMUNITY SIGNAL MATCH GAME
+       ====================================================================== */
+    .hero-grid,
+    .hero-grid > *,
+    .hero-visual,
+    .discord-card,
+    .discord-body,
+    .discord-sidebar,
+    .discord-main,
+    .discord-pulse-view {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .hero-visual { width: 100%; }
+    .discord-card { width: min(100%, 570px); overflow: hidden; }
+    .discord-top { min-width: 0; gap: 8px; }
+    .discord-top-title { min-width: 0; flex: 1 1 90px; overflow-wrap: anywhere; }
+    .discord-demo-badge { flex: 0 0 auto; }
+    .discord-body { grid-template-columns: minmax(92px, 27%) minmax(0, 1fr); }
+    .discord-sidebar { overflow: hidden; }
+    .server-name { max-width: 100%; overflow-wrap: anywhere; line-height: 1.35; }
+    .demo-channel-list { min-width: 0; width: 100%; }
+    .demo-channel-list .channel {
+      display: block;
+      box-sizing: border-box;
+      min-width: 0;
+      max-width: 100%;
+      width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: normal;
+      line-height: 1.25;
+      font-size: clamp(8px, .78vw, 10px);
+    }
+    .discord-main { overflow: hidden; }
+    .discord-toolbar { min-width: 0; flex-wrap: wrap; }
+    .discord-toolbar .channel-title { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+    .discord-messages { min-width: 0; overflow-x: hidden; }
+    .demo-message { min-width: 0; grid-template-columns: 25px minmax(0, 1fr); }
+    .message-content { min-width: 0; overflow-wrap: anywhere; }
+    .demo-message .message-text { overflow-wrap: anywhere; word-break: normal; }
+    .demo-reactions { min-width: 0; }
+    .demo-reaction { max-width: 100%; }
+    .discord-insight-drawer { min-width: 0; overflow-wrap: anywhere; }
+    .pulse-stat-grid, .pulse-row { min-width: 0; }
+
+    /* NEST PROBLEM CARDS — clear, editorial and easy to scan */
+    .problem-section-header { max-width: 860px; }
+    .problem-grid.problem-grid-visual {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .problem-card {
+      --problem-accent: #a995ff;
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 248px;
+      padding: 22px 21px 20px;
+      overflow: hidden;
+      border-radius: 21px;
+      border-color: rgba(255,255,255,.085);
+      background:
+        radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--problem-accent) 11%, transparent), transparent 48%),
+        linear-gradient(145deg, rgba(255,255,255,.042), rgba(255,255,255,.018));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.025);
+      transition: transform .28s ease, border-color .28s ease, background .28s ease, box-shadow .28s ease;
+    }
+    .problem-card::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      left: 20px;
+      right: 20px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--problem-accent) 75%, transparent), transparent);
+      opacity: .7;
+    }
+    .problem-card::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 125px;
+      height: 125px;
+      right: -62px;
+      bottom: -70px;
+      border: 1px solid color-mix(in srgb, var(--problem-accent) 22%, transparent);
+      border-radius: 50%;
+      box-shadow: 0 0 0 16px color-mix(in srgb, var(--problem-accent) 3%, transparent), 0 0 0 34px color-mix(in srgb, var(--problem-accent) 2%, transparent);
+      pointer-events: none;
+    }
+    .problem-card:hover {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--problem-accent) 34%, rgba(255,255,255,.12));
+      background:
+        radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--problem-accent) 15%, transparent), transparent 52%),
+        linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.022));
+      box-shadow: 0 18px 42px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.035);
+    }
+    .problem-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 12px;
+    }
+    .problem-card-index {
+      color: #77778d;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      font-variant-numeric: tabular-nums;
+    }
+    .problem-card-copy { margin-top: auto; padding-top: 29px; }
+    .problem-card h3 {
+      color: #f0eff8;
+      font-size: clamp(17px, 1.55vw, 20px);
+      font-weight: 650;
+      letter-spacing: -.035em;
+      line-height: 1.16;
+      margin: 0 0 9px;
+    }
+    .problem-card p {
+      color: #9696aa;
+      font-size: 11.5px;
+      line-height: 1.62;
+      margin: 0;
+      max-width: 32ch;
+    }
+    .problem-card-foot {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 17px;
+      color: #77778d;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .105em;
+      text-transform: uppercase;
+    }
+    .problem-card-foot i {
+      display: block;
+      width: 5px;
+      height: 5px;
+      flex: 0 0 5px;
+      border-radius: 50%;
+      background: var(--problem-accent);
+      box-shadow: 0 0 10px color-mix(in srgb, var(--problem-accent) 45%, transparent);
+    }
+
+    /* TRANSFORMATION — a visual before/after, not just two text lists */
+    .transformation-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+      align-items: stretch;
+      position: relative;
+    }
+    .transformation-card {
+      --panel-accent: #9b9bad;
+      position: relative;
+      isolation: isolate;
+      min-width: 0;
+      min-height: 0;
+      overflow: hidden;
+      padding: clamp(23px, 2.7vw, 34px);
+      border: 1px solid rgba(255,255,255,.095);
+      border-radius: 27px;
+      background: linear-gradient(155deg, rgba(255,255,255,.038), rgba(255,255,255,.014));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.025);
+    }
+    .transformation-card.without-nest { --panel-accent: #85859a; }
+    .transformation-card.with-nest {
+      --panel-accent: #b7a4ff;
+      border-color: rgba(155,124,255,.25);
+      background:
+        radial-gradient(ellipse at 88% 0%, rgba(132,104,255,.14), transparent 46%),
+        radial-gradient(ellipse at 12% 100%, rgba(88,182,255,.07), transparent 48%),
+        linear-gradient(155deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+      box-shadow: 0 20px 65px rgba(61,51,124,.11), inset 0 1px 0 rgba(255,255,255,.035);
+    }
+    .transformation-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .transformation-head-label { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .transformation-mark {
+      display: grid;
+      place-items: center;
+      width: 27px;
+      height: 27px;
+      flex: 0 0 27px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 50%;
+      color: #aaaabb;
+      font-size: 16px;
+      line-height: 1;
+    }
+    .with-nest .transformation-mark {
+      border-color: rgba(155,124,255,.4);
+      color: #d0c4ff;
+      background: rgba(155,124,255,.12);
+    }
+    .transformation-label {
+      color: #9292a5;
+      font-size: 9px;
+      font-weight: 750;
+      letter-spacing: .14em;
+    }
+    .with-nest .transformation-label { color: #b9a8ff; }
+    .transformation-state {
+      flex: 0 0 auto;
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 999px;
+      padding: 5px 8px;
+      color: #77778c;
+      font-size: 7px;
+      font-weight: 750;
+      letter-spacing: .1em;
+    }
+    .with-nest .transformation-state {
+      color: #bcaeff;
+      border-color: rgba(155,124,255,.24);
+      background: rgba(155,124,255,.07);
+    }
+    .transform-visual {
+      position: relative;
+      height: 178px;
+      margin: 23px 0 27px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.085);
+      border-radius: 17px;
+      background: rgba(3,4,11,.42);
+    }
+    .transform-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(255,255,255,.025), transparent 35%, rgba(0,0,0,.12));
+    }
+    .transform-visual-caption {
+      position: absolute;
+      z-index: 2;
+      top: 12px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      color: #77778c;
+      font-size: 7px;
+      font-weight: 750;
+      letter-spacing: .13em;
+    }
+    .transform-visual-caption span:last-child { color: #626276; }
+    .with-nest .transform-visual {
+      border-color: rgba(155,124,255,.18);
+      background:
+        radial-gradient(ellipse at 50% 50%, rgba(119,96,255,.13), transparent 58%),
+        linear-gradient(145deg, rgba(12,12,27,.92), rgba(5,7,17,.96));
+    }
+    .with-nest .transform-visual-caption span:last-child { color: #a99aff; }
+
+    /* The passive side: isolated channels with no shared thread. */
+    .loose-signals {
+      position: absolute;
+      inset: 40px 18px 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px 11px;
+      align-content: center;
+    }
+    .loose-signal {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      min-height: 43px;
+      padding: 7px 9px;
+      border: 1px solid rgba(255,255,255,.075);
+      border-radius: 9px;
+      background: rgba(255,255,255,.027);
+      color: #8d8d9e;
+    }
+    .loose-signal:nth-child(2) { transform: translateY(7px); }
+    .loose-signal:nth-child(3) { transform: translateY(-5px); }
+    .loose-signal:nth-child(4) { transform: translateY(5px); }
+    .loose-signal-icon {
+      display: grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      flex: 0 0 22px;
+      border-radius: 7px;
+      background: rgba(255,255,255,.055);
+      color: #9c9cae;
+      font-size: 10px;
+    }
+    .loose-signal b, .loose-signal small { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .loose-signal b { color: #b6b6c5; font-size: 8px; font-weight: 600; }
+    .loose-signal small { margin-top: 3px; color: #68687d; font-size: 7px; }
+    .loose-signal-trail {
+      position: absolute;
+      z-index: -1;
+      left: 50%;
+      top: 47%;
+      width: 2px;
+      height: 2px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.16);
+      box-shadow: -48px -34px 0 1px rgba(255,255,255,.10), 52px -23px 0 1px rgba(255,255,255,.08), -56px 39px 0 1px rgba(255,255,255,.07), 58px 37px 0 1px rgba(255,255,255,.06);
+    }
+
+    /* The operated side: the same signals connected into one useful view. */
+    .network-lines {
+      position: absolute;
+      inset: 34px 8% 12px;
+      width: 84%;
+      height: calc(100% - 46px);
+      overflow: visible;
+    }
+    .network-lines path {
+      fill: none;
+      stroke: rgba(158,139,255,.48);
+      stroke-width: 1.35;
+      stroke-dasharray: 3 4;
+    }
+    .network-lines circle { fill: #b9a8ff; filter: drop-shadow(0 0 4px rgba(185,168,255,.8)); }
+    .network-core {
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 56%;
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      transform: translate(-50%,-50%);
+      border: 1px solid rgba(180,160,255,.47);
+      border-radius: 50%;
+      color: #f1edff;
+      background: radial-gradient(circle at 35% 25%, rgba(175,154,255,.27), rgba(37,31,72,.96) 68%);
+      box-shadow: 0 0 0 7px rgba(155,124,255,.055), 0 0 30px rgba(137,112,255,.22);
+      font-size: 14px;
+      font-weight: 750;
+      letter-spacing: -.05em;
+    }
+     .network-core-logo {
+      display: block;
+      width: 38px;
+      height: 34px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 5px rgba(194,179,255,.68));
+    }
+    .network-node {
+      position: absolute;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      max-width: 120px;
+      min-width: 0;
+      padding: 7px 9px;
+      border: 1px solid rgba(172,153,255,.2);
+      border-radius: 8px;
+      background: rgba(13,13,30,.94);
+      box-shadow: 0 6px 18px rgba(0,0,0,.2);
+    }
+    .network-node::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      flex: 0 0 5px;
+      border-radius: 50%;
+      background: #a997ff;
+      box-shadow: 0 0 8px rgba(169,151,255,.7);
+    }
+    .network-node b { color: #d2cafa; font-size: 7px; font-weight: 650; white-space: nowrap; }
+    .network-node small { display: none; }
+    .network-node-a { left: 8%; top: 43px; }
+    .network-node-b { right: 7%; top: 43px; }
+    .network-node-c { left: 8%; bottom: 28px; }
+    .network-node-d { right: 7%; bottom: 28px; }
+    .transform-visual-foot {
+      position: absolute;
+      z-index: 2;
+      left: 14px;
+      right: 14px;
+      bottom: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      color: #626276;
+      font-size: 6px;
+      font-weight: 750;
+      letter-spacing: .11em;
+    }
+    .with-nest .transform-visual-foot { color: #8580a8; }
+    .transformation-card h3 {
+      color: #f0eff8;
+      font-size: clamp(23px, 2.65vw, 33px);
+      font-weight: 600;
+      letter-spacing: -.05em;
+      line-height: 1.05;
+      margin: 0 0 11px;
+    }
+    .transformation-summary {
+      color: #a0a0b2;
+      font-size: 12px;
+      line-height: 1.65;
+      max-width: 49ch;
+      margin: 0 0 20px;
+    }
+    .transformation-card ul { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
+    .transformation-card li {
+      display: grid;
+      grid-template-columns: 17px minmax(0,1fr);
+      gap: 9px;
+      color: #9292a6;
+      font-size: 11px;
+      line-height: 1.52;
+    }
+    .transformation-card li span {
+      display: grid;
+      place-items: center;
+      width: 16px;
+      height: 16px;
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 50%;
+      color: #77778b;
+      font-size: 8px;
+      line-height: 1;
+      margin-top: 1px;
+    }
+    .with-nest li { color: #c2c0d2; }
+    .with-nest li span {
+      border-color: rgba(155,124,255,.25);
+      color: #c0b0ff;
+      background: rgba(155,124,255,.08);
+    }
+    .transformation-footnote {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #85859a;
+      text-align: center;
+      margin-top: 24px;
+      font-size: 11px;
+    }
+
+    @media (max-width: 1000px) {
+      .problem-grid.problem-grid-visual { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 760px) {
+      .discord-body { grid-template-columns: minmax(88px, 28%) minmax(0, 1fr); }
+      .discord-sidebar { padding: 12px 8px; }
+      .transformation-grid { grid-template-columns: 1fr; }
+      .transformation-card { padding: 24px; }
+    }
+    @media (max-width: 640px) {
+      .discord-body { grid-template-columns: minmax(82px, 27%) minmax(0, 1fr); min-height: 430px; }
+      .discord-sidebar { padding: 11px 6px; }
+      .demo-channel-list .channel { font-size: 8px; padding: 7px 4px; }
+      .discord-main { padding: 11px 9px; }
+      .discord-top-title { font-size: 9px; letter-spacing: .05em; }
+      .discord-demo-badge { font-size: 6.5px; padding: 4px 5px; }
+      .problem-grid.problem-grid-visual { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+      .problem-card { min-height: 225px; padding: 17px 15px 17px; border-radius: 17px; }
+      .problem-card-copy { padding-top: 22px; }
+      .problem-card h3 { font-size: 16px; }
+      .problem-card p { font-size: 10.5px; }
+      .problem-card-foot { font-size: 7px; margin-top: 13px; }
+      .transform-visual { height: 166px; }
+      .transformation-card { padding: 21px; }
+      .network-node { padding: 6px 7px; }
+      .network-node b { font-size: 6.5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .problem-card, .transformation-card { transition: none !important; }
+      .problem-card:hover { transform: none !important; }
+    }
+
+  
+    /* Official Nest logo system: use the supplied artwork without redrawing or recombining it. */
+    .brand { gap: 0; line-height: 0; }
+    .brand-logo-frame {
+      position: relative;
+      display: block;
+      width: clamp(67.2px, 5.28vw, 74.4px);
+      margin-left: 8px;
+      aspect-ratio: 2.526;
+      flex: 0 0 auto;
+      overflow: hidden;
+    }
+    .brand-logo-frame img {
+      position: absolute;
+      display: block;
+      width: 154.9%;
+      max-width: none;
+      height: auto;
+      left: -24.3%;
+      top: -145.5%;
+      object-fit: contain;
+    }
+    .footer-logo-frame {
+      width: clamp(230px, 28vw, 340px);
+      margin: 0 auto;
+    }
+    /* Engraved footer effect is intentionally retained from the original V7 treatment. */
+    @media (max-width: 640px) {
+      .brand-logo-frame { width: 67.2px; }
+      .footer-logo-frame { width: min(260px, 76vw); }
+    }
+
+  </style>
+
+<style id="nest-scroll-experience-v5">
+  :root { --nest-nav-height: 68px; }
+
+  /* A quiet orbital layer that drifts just enough to make long scrolling feel intentional. */
+  .nest-scroll-ambience {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+    opacity: .72;
+    transform: translate3d(0, var(--nest-ambient-shift, 0px), 0);
+    transition: transform .18s linear;
+  }
+
+  /* Section navigator inspired by the reference: one clean pill, quiet markers, moving active point. */
+  .nest-scroll-rail {
+    position: fixed;
+    z-index: 80;
+    top: 50%;
+    right: clamp(18px, 2vw, 30px);
+    width: 34px;
+    height: 292px;
+    padding: 17px 0;
+    transform: translateY(-50%);
+    display: grid;
+    grid-template-rows: repeat(8, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    border: 1px solid rgba(196, 183, 255, .16);
+    border-radius: 999px;
+    background: rgba(12, 11, 22, .62);
+    box-shadow: 0 10px 34px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.035);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+  .nest-scroll-rail-line {
+    position: absolute;
+    top: 25px;
+    bottom: 25px;
+    left: 50%;
+    width: 1px;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, transparent, rgba(185,173,230,.18) 12%, rgba(185,173,230,.18) 88%, transparent);
+    pointer-events: none;
+  }
+  .nest-scroll-rail-dot {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nest-scroll-rail-dot span {
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(220, 214, 239, .34);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.015);
+    transition: background .25s ease, transform .25s ease, opacity .25s ease;
+  }
+  .nest-scroll-rail-dot:hover span { background: rgba(230,224,255,.72); transform: scale(1.25); }
+  .nest-scroll-rail-dot:focus-visible { outline: 2px solid rgba(190,174,255,.85); outline-offset: -4px; }
+  .nest-scroll-rail-dot[aria-current="location"] span { background: rgba(245,243,255,.22); }
+  .nest-scroll-rail-indicator {
+    position: absolute;
+    z-index: 3;
+    top: 29px;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: #f0eef8;
+    box-shadow: 0 0 0 5px rgba(211,201,255,.075), 0 0 20px rgba(226,219,255,.16);
+    transition: top .48s cubic-bezier(.2,.75,.2,1);
+    pointer-events: none;
+  }
+
+  /* Give the native scrollbar a softer, darker finish behind the custom section rail. */
+  html { scrollbar-width: thin; scrollbar-color: rgba(169,157,214,.34) transparent; }
+  html::-webkit-scrollbar { width: 8px; }
+  html::-webkit-scrollbar-track { background: transparent; }
+  html::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(169,157,214,.32), rgba(105,148,190,.22)) padding-box;
+  }
+  html::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, rgba(190,178,235,.48), rgba(125,169,210,.36)) padding-box;
+  }
+
+  /* Scroll-stacked problems: one centered card is introduced at a time. */
+  .problem-stack-track {
+    position: relative;
+    height: 425vh;
+    margin: 5px 0 0;
+  }
+  .problem-stack-sticky {
+    position: sticky;
+    top: var(--nest-nav-height);
+    height: calc(100svh - var(--nest-nav-height));
+    min-height: 540px;
+    display: grid;
+    place-items: center;
+    padding: 34px 0 26px;
+  }
+  .problem-stack-inner {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    width: min(100%, 1020px);
+    margin: 0 auto;
+  }
+  .problem-stack-stage {
+    position: relative;
+    width: min(760px, calc(100vw - 120px));
+    height: clamp(330px, 45vh, 455px);
+    margin: 0 auto;
+    perspective: 1200px;
+    isolation: isolate;
+  }
+  .problem-stack-card {
+    position: absolute !important;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    min-height: 0 !important;
+    margin: 0;
+    padding: clamp(26px, 4.2vw, 46px) !important;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.105) !important;
+    border-radius: 25px !important;
+    background:
+      radial-gradient(ellipse at 90% 0%, color-mix(in srgb, var(--problem-accent) 9%, transparent), transparent 52%),
+      linear-gradient(145deg, rgba(18,18,31,.97), rgba(7,7,15,.985)) !important;
+    box-shadow: 0 28px 85px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.035) !important;
+    transform-origin: 50% 50%;
+    backface-visibility: hidden;
+    will-change: transform, opacity;
+    transition: border-color .25s ease, box-shadow .25s ease;
+    pointer-events: none;
+  }
+  .problem-stack-card::before,
+  .problem-stack-card::after { display: none !important; }
+  .problem-stack-card .problem-card-top { align-items: center; }
+  .problem-stack-card .problem-card-index {
+    color: #88889e;
+    font-size: 10px;
+    letter-spacing: .16em;
+  }
+  .problem-stack-card .problem-card-icon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+    border-radius: 50%;
+    border-color: color-mix(in srgb, var(--problem-accent) 25%, rgba(255,255,255,.07));
+    background: color-mix(in srgb, var(--problem-accent) 6%, rgba(255,255,255,.015));
+    box-shadow: none;
+    font-size: 20px;
+  }
+  .problem-stack-card .problem-card-copy {
+    width: 100%;
+    max-width: 610px;
+    margin-top: auto;
+    padding-top: 26px;
+    padding-bottom: 8px;
+  }
+  .problem-stack-card h3 {
+    max-width: 14ch;
+    margin-bottom: 15px;
+    font-size: clamp(30px, 4.1vw, 49px);
+    line-height: 1.04;
+    letter-spacing: -.055em;
+    font-weight: 600;
+  }
+  .problem-stack-card p {
+    max-width: 54ch;
+    color: #a2a2b4;
+    font-size: clamp(14px, 1.35vw, 16px);
+    line-height: 1.7;
+  }
+  .problem-stack-card .problem-card-foot {
+    margin-top: 18px;
+    color: #88889d;
+    font-size: 9px;
+    letter-spacing: .14em;
+  }
+  .problem-stack-card .problem-card-foot i { width: 5px; height: 5px; flex-basis: 5px; box-shadow: none; }
+  .problem-stack-meta {
+    display: grid;
+    grid-template-columns: auto minmax(60px, 1fr) auto;
+    align-items: center;
+    width: min(760px, calc(100vw - 120px));
+    gap: 18px;
+    margin: 22px auto 0;
+  }
+  .problem-stack-counter {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    color: #77778d;
+    font-size: 10px;
+    font-weight: 650;
+    letter-spacing: .1em;
+    font-variant-numeric: tabular-nums;
+  }
+  #problemStackCurrent { color: #e4e0f1; font-size: 12px; }
+  .problem-stack-counter-divider { color: #55556a; }
+  .problem-stack-progress {
+    position: relative;
+    height: 2px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(255,255,255,.09);
+  }
+  .problem-stack-progress span {
+    display: block;
+    width: 0%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #9b7cff, #58b6ff);
+    box-shadow: 0 0 10px rgba(155,124,255,.3);
+  }
+  .problem-stack-hint {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #77778d;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    white-space: nowrap;
+  }
+  .problem-stack-hint span { color: #bbb0ed; font-size: 12px; }
+  .problem-stack-sr-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (max-width: 760px) {
+    :root { --nest-nav-height: 60px; }
+    .nest-scroll-rail {
+      right: 42px;
+      width: 30px;
+      height: 248px;
+      padding: 13px 0;
+    }
+    .nest-scroll-rail-line { top: 20px; bottom: 20px; }
+    .nest-scroll-rail-indicator { width: 12px; height: 12px; }
+    .problem-stack-track { height: 440vh; }
+    .problem-stack-sticky { min-height: 0; padding: 24px 0 18px; }
+    .problem-stack-stage { width: calc(100vw - 150px); height: clamp(320px, 43vh, 430px); }
+    .problem-stack-card { padding: 24px 23px !important; border-radius: 21px !important; }
+    .problem-stack-card h3 { font-size: clamp(26px, 6vw, 36px); }
+    .problem-stack-card p { font-size: 13px; line-height: 1.6; }
+    .problem-stack-meta { width: calc(100vw - 150px); gap: 10px; margin-top: 18px; }
+    .problem-stack-hint { font-size: 7px; letter-spacing: .08em; }
+  }
+  @media (max-width: 420px) {
+    .nest-scroll-rail { display: none; }
+    .problem-stack-stage { width: calc(100vw - 48px); height: clamp(330px, 48vh, 420px); }
+    .problem-stack-meta { width: calc(100vw - 48px); }
+    .problem-stack-card { padding: 22px 20px !important; }
+  }
+  @media (max-height: 680px) and (min-width: 761px) {
+    .problem-stack-sticky { min-height: 0; padding-top: 14px; padding-bottom: 14px; }
+    .problem-stack-stage { height: min(390px, 48vh); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nest-scroll-ambience { transition: none; }
+    .nest-scroll-rail-indicator { transition: none; }
+    .problem-stack-card { transition: none !important; }
+  }
+
+  /* Reduced-motion users get the same content as a calm, readable static list. */
+  .problem-stack-track.is-reduced-motion { height: auto !important; }
+  .problem-stack-track.is-reduced-motion .problem-stack-sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 0;
+    display: block;
+    padding: 12px 0 0;
+  }
+  .problem-stack-track.is-reduced-motion .problem-stack-stage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    width: 100%;
+    height: auto;
+    gap: 14px;
+  }
+  .problem-stack-track.is-reduced-motion .problem-stack-card {
+    position: relative !important;
+    inset: auto;
+    height: auto;
+    min-height: 250px !important;
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto;
+  }
+  .problem-stack-track.is-reduced-motion .problem-stack-meta { display: none; }
+  @media (max-width: 640px) {
+    .problem-stack-track.is-reduced-motion .problem-stack-stage { grid-template-columns: 1fr; }
+  }
+</style>
+
+
+  <style id="pl-style">
+    /* ===== Scroll-driven planets: What we do ===== */
+    .pl-track { position: relative; height: 380vh; z-index: 2; }
+    .pl-stage {
+      position: sticky; top: 0; height: 100vh; min-height: 640px;
+      padding: 96px 0 28px; display: flex; flex-direction: column; align-items: center; gap: 10px; overflow: hidden;
+    }
+    .pl-header { position: relative; z-index: 2; width: min(var(--max-width), calc(100% - 40px)); flex-shrink: 0; }
+    .pl-row {
+      position: relative; z-index: 2; width: min(var(--max-width), calc(100% - 40px)); flex: 1; min-height: 0;
+      display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center;
+      gap: clamp(24px, 5vw, 72px);
+    }
+    .pl-copy { display: grid; }
+    .pl-panel { grid-area: 1 / 1; align-self: center; opacity: 0; will-change: opacity, transform; }
+    .pl-panel:first-child { opacity: 1; }
+    .pl-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .pl-index { color: #8f8fa4; font-size: 12px; font-weight: 600; letter-spacing: .14em; }
+    .pl-panel h3 { font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -.05em; line-height: 1; margin: 0 0 22px; color: #f7f7fb; }
+    .pl-panel p { color: #c3c3d2; font-size: clamp(15px, 1.5vw, 18px); line-height: 1.65; max-width: 540px; margin: 0 0 24px; }
+    .pl-detail { border-top: 1px solid rgba(255,255,255,.1); padding-top: 14px; color: #8f8fa5; font-size: 12px; line-height: 1.7; max-width: 540px; }
+    .pl-visual { position: relative; align-self: stretch; min-height: 240px; }
+    .pl-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; display: block; }
+    .pl-orbit { position: absolute; z-index: 0; border: 1px solid rgba(255,255,255,.09); border-radius: 50%; pointer-events: none; }
+    .pl-nogl .pl-visual::before {
+      content: ""; position: absolute; inset: 14% 20%; border-radius: 50%;
+      background: radial-gradient(circle at 68% 30%, #b7a9e8, #4b3aa8 55%, #140f3a);
+    }
+    @media (max-width: 860px) {
+      .pl-row { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(150px, 34%) 1fr; gap: 0; }
+      .pl-visual { order: -1; min-height: 0; }
+      .pl-panel { align-self: start; }
+    }
+    @media (max-width: 760px) {
+      .pl-stage { min-height: 600px; padding: 78px 0 20px; }
+      .pl-header p { display: none; }
+      .pl-row, .pl-header { width: min(var(--max-width), calc(100% - 32px)); }
+    }
+
+    /* Final CTA typewriter: fixed word width prevents the heading from shifting as words change. */
+    .typewriter-word {
+      display: inline-block;
+      white-space: nowrap;
+      position: relative;
+      background: linear-gradient(135deg, #ffffff 10%, #c9c4ff 48%, #8dd7ff 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+    }
+    .typewriter-word::after {
+      content: "";
+      display: inline-block;
+      width: 2px;
+      height: .72em;
+      margin-left: .07em;
+      vertical-align: -.02em;
+      background: #a9d8ff;
+      -webkit-text-fill-color: #a9d8ff;
+      animation: nestTypewriterCaret 1s steps(1, end) infinite;
+    }
+    @keyframes nestTypewriterCaret { 50% { opacity: 0; } }
+    .typewriter-sr-only {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .typewriter-word::after { animation: none; opacity: 0; }
+    }
+
+    /* Optical alignment: keep the brand lockup centred on the same nav axis as links and CTA. */
+    .nav > .brand {
+      height: 100%;
+      min-height: 0;
+      align-self: stretch;
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      line-height: 0;
+      margin: 0;
+      padding: 0;
+    }
+    .nav > .brand .brand-logo-svg {
+      display: block;
+      align-self: center;
+      margin: 0;
+      vertical-align: middle;
+      transform: translateY(1px);
+    }
+
+    /* Shared accessible mobile navigation */
+    .menu-toggle { display: none; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; background: rgba(255,255,255,.045); cursor: pointer; pointer-events: auto; }
+    .menu-toggle span, .menu-toggle::before, .menu-toggle::after { content: ""; display: block; width: 15px; height: 1px; background: #fff; margin: 4px auto; }
+    .mobile-menu { display: none; position: absolute; top: 64px; right: 0; z-index: 80; width: min(310px, calc(100vw - 32px)); padding: 12px; border: 1px solid rgba(255,255,255,.12); border-radius: 17px; background: rgba(9,9,17,.97); box-shadow: 0 22px 55px rgba(0,0,0,.42); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); pointer-events: auto; }
+    .mobile-menu.open { display: grid; }
+    .mobile-menu a { display: block; padding: 12px; border-radius: 9px; color: #c8c8d8; font-size: 12px; }
+    .mobile-menu a:hover { background: rgba(255,255,255,.055); color: #fff; }
+    @media (max-width: 1000px) { .nav-links { display: none; } .menu-toggle { display: block; } .nav-wrap > .container-nest { position: relative; } }
+    @media (prefers-reduced-motion: reduce) { .mobile-menu, .menu-toggle span, .menu-toggle::before, .menu-toggle::after { transition: none !important; } }
+  </style>
+
+  <style id="nest-footer-engrave-size-control">
+  /* Engraved footer size: 1.18 matches the restored reference; try 1.0, 0.8 or 0.6 to reduce it. */
+  .footer-engrave-wrap { --footer-lockup-scale: 1.18; padding: 82px 0 72px; }
+  .footer-engrave-wrap .engraved-lockup {
+    transform: scale(var(--footer-lockup-scale));
+    transform-origin: center;
+    filter: url(#nest-engrave) !important;
+  }
+</style>
+<style id="nest-official-logo-standard">
+
+/* NEST official logo system — source artwork is used as supplied. */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  line-height: 0;
+}
+.brand-logo-frame {
+  position: relative;
+  display: block;
+  width: clamp(66px, 5.28vw, 74.4px);
+  margin-left: 8px;
+  aspect-ratio: 2.6416;
+  flex: 0 0 auto;
+  overflow: hidden;
+  line-height: 0;
+}
+.brand-logo-frame img {
+  position: absolute;
+  display: block;
+  width: 167.5%;
+  max-width: none;
+  height: auto;
+  left: -34.3%;
+  top: -172.4%;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 640px) {
+  .brand-logo-frame { width: 64.8px; }
+}
+
+</style>
+
+
+<style id="nest-footer-engrave-responsive">
+  .footer-engrave-wrap { overflow: hidden; }
+  .engraved-logo { max-width: 24vw; }
+  @media (max-width: 640px) {
+    .footer-engrave-wrap { --footer-lockup-scale: .92; padding: 56px 0 48px; }
+    .engraved-lockup { gap: 14px; }
+    .engraved-logo { max-width: 22vw; }
+  }
+</style>
+</head>
+<body>
+
+  <svg class="nest-scroll-ambience" id="nestScrollAmbience" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="nestOrbitStroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#a995ff" stop-opacity=".02" />
+        <stop offset=".48" stop-color="#aaa0df" stop-opacity=".20" />
+        <stop offset="1" stop-color="#58b6ff" stop-opacity=".035" />
+      </linearGradient>
+      <radialGradient id="nestStarGlow">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".68" />
+        <stop offset="1" stop-color="#b9acff" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <g fill="none" stroke="url(#nestOrbitStroke)" stroke-width="1.15">
+      <path d="M-170 235 C-68 82 68 -36 258 -78 C354 -99 438 -83 520 -35" />
+      <path d="M-180 786 C-62 948 74 1080 268 1154 C344 1183 415 1204 500 1207" />
+      <path d="M-125 340 C-38 190 68 108 210 75" stroke-opacity=".42" />
+      <path d="M-122 700 C-14 850 100 959 244 1016" stroke-opacity=".38" />
+      <ellipse cx="-45" cy="500" rx="290" ry="565" transform="rotate(-23 -45 500)" stroke-opacity=".30" />
+    </g>
+    <g fill="#d8d0ff">
+      <circle cx="235" cy="375" r="1.5" opacity=".43" />
+      <circle cx="172" cy="758" r="1.8" opacity=".54" />
+      <circle cx="620" cy="145" r="1.1" opacity=".26" />
+      <circle cx="116" cy="880" r="1.1" opacity=".32" />
+      <circle cx="970" cy="690" r="1.3" opacity=".20" />
+      <circle cx="1310" cy="280" r="1.1" opacity=".18" />
+    </g>
+    <g fill="url(#nestStarGlow)">
+      <circle cx="235" cy="375" r="8" opacity=".23" />
+      <circle cx="172" cy="758" r="9" opacity=".22" />
+    </g>
+  </svg>
+
+  <!-- STICKY NAVIGATION -->
+  <div class="nav-wrap">
+    <div class="container-nest">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Nest home"><span class="brand-logo-frame"><img src="assets/logos/nest-lockup-white.webp" alt="" width="2000" height="2000" decoding="async" /></span></a>
+
+        <div class="nav-links">
+          <a href="#top">Home</a>
+          <a href="pages/why-nest.html">Why Nest</a>
+          <a href="#services">What We Do</a>
+          <a href="#how">How We Work</a>
+          <a href="pages/insights.html">Insights</a>
+          <a href="pages/team.html">Meet the Team</a>
+        </div>
+
+        <a class="button primary" href="pages/book.html">Book a Call</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="homeMobileMenu"><span></span></button>
+      </nav>
+      <div class="mobile-menu" id="homeMobileMenu">
+        <a href="#top">Home</a>
+        <a href="#services">What We Do</a>
+        <a href="#how">How We Work</a>
+        <a href="pages/why-nest.html">Why Nest</a>
+        <a href="pages/insights.html">Insights</a>
+        <a href="pages/team.html">Meet the Team</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container-nest hero-grid">
+        <div>
+          <h1>Your game has a community. <span class="gradient-text">We make it matter.</span></h1>
+          <p class="hero-copy">
+            We operate gaming communities, keep players engaged and turn conversations into intelligence — so your team can focus on building brilliant games.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="pages/book.html">Build My Community →</a>
+            <a class="button" href="#services">Explore What We Do</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Interactive illustrative Discord community demo">
+          <div class="orbit" aria-hidden="true"></div>
+
+          <div class="floating-metric metric-1" aria-label="Illustrative demo data">
+            <div class="metric-label">Demo · weekly activity</div>
+            <div class="metric-value">+32%</div>
+          </div>
+
+          <div class="floating-metric metric-2" aria-label="Illustrative demo data">
+            <div class="metric-label">Demo · community members</div>
+            <div class="metric-value">1,284</div>
+          </div>
+
+          <div class="discord-card" id="discordDemo">
+            <div class="discord-top">
+              <div class="discord-dot-row" aria-hidden="true">
+                <span class="discord-dot"></span>
+                <span class="discord-dot"></span>
+                <span class="discord-dot"></span>
+              </div>
+              <div class="discord-top-title">NOVA//COMMUNITY</div>
+              <span class="discord-demo-badge">ILLUSTRATIVE DEMO</span>
+            </div>
+
+            <div class="discord-body">
+              <aside class="discord-sidebar" aria-label="Demo server channels">
+                <div class="server-name">COMMUNITY CHANNELS</div>
+                <div class="demo-channel-list" role="group" aria-label="Choose a channel">
+                  <button type="button" class="channel active" data-channel="general" aria-pressed="true"># general</button>
+                  <button type="button" class="channel" data-channel="announcements" aria-pressed="false"># announcements</button>
+                  <button type="button" class="channel" data-channel="feedback" aria-pressed="false"># feedback</button>
+                  <button type="button" class="channel" data-channel="events" aria-pressed="false"># events</button>
+                  <button type="button" class="channel" data-channel="clips" aria-pressed="false"># clips</button>
+                </div>
+                <div class="discord-sidebar-foot">A simulated community space<span class="discord-auto-note">AUTO · 3S</span></div>
+              </aside>
+
+              <div class="discord-main" id="discordChannelsView">
+                <div class="discord-toolbar">
+                  <div class="channel-title" id="discordChannelTitle"># general</div>
+                  <button type="button" class="discord-view-button" id="openPulseView" aria-pressed="false">View pulse ↗</button>
+                </div>
+                <div class="demo-data-note" role="note">Illustrative demo data · All messages, users, reactions, counts and metrics are simulated.</div>
+                <div class="discord-messages" id="discordMessages" aria-live="off"></div>
+
+                <div class="discord-insight-drawer" id="discordInsightDrawer" hidden role="dialog" aria-modal="false" aria-labelledby="insightTitle">
+                  <div class="insight-drawer-head">
+                    <div>
+                      <div class="insight-eyebrow">NEST PLAYER INTELLIGENCE · DEMO</div>
+                      <h3 id="insightTitle">From player message to studio signal</h3>
+                    </div>
+                    <button type="button" class="insight-close" id="closeInsightDrawer" aria-label="Close player intelligence panel">×</button>
+                  </div>
+                  <div class="insight-source-label">SOURCE MESSAGE · ILLUSTRATIVE</div>
+                  <blockquote id="insightQuote">“Matchmaking takes forever, and the teams never feel balanced.”</blockquote>
+                  <div class="insight-grid">
+                    <div><span>Theme</span><strong>Matchmaking</strong></div>
+                    <div><span>Sentiment</span><strong class="sentiment-negative">Frustrated</strong></div>
+                    <div><span>Signal type</span><strong>Recurring friction</strong></div>
+                    <div><span>Suggested follow-up</span><strong>Review queue time and match balance feedback</strong></div>
+                  </div>
+                  <p class="insight-takeaway">Nest groups individual conversations into a clear theme the studio can investigate — without treating one message as a complete conclusion.</p>
+                </div>
+              </div>
+
+              <div class="discord-pulse-view" id="discordPulseView" hidden>
+                <div class="discord-toolbar">
+                  <div class="channel-title">Community pulse</div>
+                  <button type="button" class="discord-view-button" id="backToChannels">← Channels</button>
+                </div>
+                <div class="demo-data-note" role="note">Illustrative demo data · Not live analytics or client results.</div>
+                <div class="pulse-stat-grid">
+                  <div class="pulse-stat"><span>Members</span><strong>1,284</strong><small>Illustrative</small></div>
+                  <div class="pulse-stat"><span>Active this week</span><strong>386</strong><small>Illustrative</small></div>
+                  <div class="pulse-stat"><span>Feedback themes</span><strong>24</strong><small>Illustrative</small></div>
+                </div>
+                <div class="pulse-breakdown">
+                  <div class="pulse-breakdown-head"><span>Conversation mix</span><span>Demo view</span></div>
+                  <div class="pulse-row"><span>Gameplay</span><div class="pulse-track"><i style="width:72%"></i></div><b>72%</b></div>
+                  <div class="pulse-row"><span>Social</span><div class="pulse-track"><i style="width:58%"></i></div><b>58%</b></div>
+                  <div class="pulse-row"><span>Feedback</span><div class="pulse-track"><i style="width:44%"></i></div><b>44%</b></div>
+                  <div class="pulse-row"><span>Events</span><div class="pulse-track"><i style="width:66%"></i></div><b>66%</b></div>
+                </div>
+                <p class="pulse-footnote">A pulse view helps a studio see where attention is gathering and what deserves a closer look.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section problem-section" id="problem">
+  <div class="container-nest">
+    <div class="section-header problem-section-header">
+      <div class="section-kicker">The problem</div>
+      <h2 class="section-title">Your Discord is more valuable than an announcement board.</h2>
+      <p class="section-copy">Most studios already have the audience. The missing piece is a system that turns that audience into an active, useful community.</p>
+    </div>
+
+    <div class="problem-grid problem-grid-visual">
+      <article class="glass-card problem-card" style="--problem-accent:#a995ff">
+        <div class="problem-card-top"><span class="problem-card-index">01 / ENGAGEMENT</span></div>
+        <div class="problem-card-copy"><h3>Low engagement</h3><p>Players join, look around, and disappear because there is no recurring reason to participate.</p></div>
+        <div class="problem-card-foot"><i></i>Attention fades</div>
+      </article>
+
+      <article class="glass-card problem-card" style="--problem-accent:#83caff">
+        <div class="problem-card-top"><span class="problem-card-index">02 / FEEDBACK</span></div>
+        <div class="problem-card-copy"><h3>Lost feedback</h3><p>Important player conversations get buried and never reach the people developing the game.</p></div>
+        <div class="problem-card-foot"><i></i>Signals get lost</div>
+      </article>
+
+      <article class="glass-card problem-card" style="--problem-accent:#d5a4ff">
+        <div class="problem-card-top"><span class="problem-card-index">03 / LAUNCHES</span></div>
+        <div class="problem-card-copy"><h3>Weak launches</h3><p>Updates get announced instead of becoming moments that the community talks about.</p></div>
+        <div class="problem-card-foot"><i></i>Momentum is missed</div>
+      </article>
+
+      <article class="glass-card problem-card" style="--problem-accent:#8bd8c4">
+        <div class="problem-card-top"><span class="problem-card-index">04 / RETENTION</span></div>
+        <div class="problem-card-copy"><h3>Player churn</h3><p>When nothing is happening between updates, even interested players gradually drift away.</p></div>
+        <div class="problem-card-foot"><i></i>Players drift away</div>
+      </article>
+
+      <article class="glass-card problem-card" style="--problem-accent:#f0c18e">
+        <div class="problem-card-top"><span class="problem-card-index">05 / OWNERSHIP</span></div>
+        <div class="problem-card-copy"><h3>No dedicated owner</h3><p>Community management becomes everyone's side task and nobody is accountable for its growth.</p></div>
+        <div class="problem-card-foot"><i></i>No one owns the rhythm</div>
+      </article>
+
+      <article class="glass-card problem-card" style="--problem-accent:#aeb5ff">
+        <div class="problem-card-top"><span class="problem-card-index">06 / STRATEGY</span></div>
+        <div class="problem-card-copy"><h3>No connected strategy</h3><p>Channels and bots exist, but there is no larger system connecting community activity to the game's goals.</p></div>
+        <div class="problem-card-foot"><i></i>Tools without direction</div>
+      </article>
+</div>
+  </div>
+</section>
+
+
+
+    <!-- 5. THE SYSTEM -->
+    <section class="pl-track" id="services" aria-label="What we do — our four pillars as planets">
+      <div class="pl-stage" id="plStage">
+        <div class="pl-header galaxy-header-copy">
+          <div class="section-kicker" style="margin-bottom: 6px;">What we do</div>
+          <h2>Four pillars. One connected community system.</h2>
+          <p>Nest operates alongside your studio across everyday community work, player intelligence, launches and retention — with an evolving lab for what comes next.</p>
+        </div>
+        <div class="pl-orbit" id="plOrbit" aria-hidden="true"></div>
+        <canvas class="pl-canvas" id="plCanvas" aria-hidden="true"></canvas>
+        <div class="pl-row">
+          <div class="pl-copy" id="plCopy">
+            <article class="pl-panel" data-planet="0">
+              <div class="pl-meta"><span class="pl-index">01 / CORE SERVICE</span><span class="service-indicator"></span></div>
+              <h3>Community Operations</h3>
+              <p>Become the community team behind the game: maintain activity and create weekly reasons to participate.</p>
+              <div class="pl-detail">Discord management · Moderation · Weekly campaigns · Competitions · Events · Community calendars</div>
+            </article>
+            <article class="pl-panel" data-planet="1" aria-hidden="true">
+              <div class="pl-meta"><span class="pl-index">02 / CORE SERVICE</span><span class="service-indicator"></span></div>
+              <h3>Player Intelligence</h3>
+              <p>Monitor accessible community conversations and player reviews, spot recurring patterns, and turn them into useful insights.</p>
+              <div class="pl-detail">Sentiment analysis · Complaint themes · Player segments · Structured reports</div>
+            </article>
+            <article class="pl-panel" data-planet="2" aria-hidden="true">
+              <div class="pl-meta"><span class="pl-index">03 / CORE SERVICE</span><span class="service-indicator"></span></div>
+              <h3>Launch &amp; Retention</h3>
+              <p>Plan and execute campaigns around features, patches, seasons, and releases — so updates feel like community experiences rather than plain announcements.</p>
+              <div class="pl-detail">Launch campaigns · Post-update engagement · Feedback loops</div>
+            </article>
+            <article class="pl-panel" data-planet="3" aria-hidden="true">
+              <div class="pl-meta"><span class="pl-index">04 / EVOLVING</span><span class="service-status">FUTURE / EXPERIMENTAL</span></div>
+              <h3>Nest Growth Lab</h3>
+              <p>Nest Growth Lab explores new ways to improve game discoverability and understand player behaviour.</p>
+              <div class="pl-detail">GEO · Community discoverability · Organic Discord and Reddit growth · AI-assisted player research · Predictive feature-intelligence experiments</div>
+            </article>
+          </div>
+          <div class="pl-visual" id="plVisual" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW WE WORK — SCROLL-DRIVEN GALAXY FORMATION -->
+    <section class="galaxy-scroll-track" id="how" aria-label="How we work — community galaxy formation">
+      <div class="galaxy-sticky-stage">
+        <!-- Section introduction -->
+        <div class="galaxy-header-row">
+          <div class="galaxy-header-copy">
+            <div class="section-kicker" style="margin-bottom: 6px;">How we work</div>
+            <h2>A community team, not another strategy deck.</h2>
+            <p>We don't hand over a presentation and disappear. We operate alongside your studio, execute the work and continuously improve the player experience.</p>
+          </div>
+        </div>
+
+        <!-- Galaxy visual and one readable, scroll-synchronised stage description -->
+        <div class="galaxy-content-row">
+          <div class="galaxy-centerpiece" id="galaxyCenterpiece">
+            <div class="galaxy-ambient-halo" id="galaxyAmbientHalo" aria-hidden="true"></div>
+            <div class="galaxy-orbit-guide" aria-hidden="true"></div>
+            <canvas id="galaxyCanvas" aria-label="Decorative galaxy visual representing the five stages of Nest's process"></canvas>
+          </div>
+
+          <article class="galaxy-stage-content" id="galaxyStageContent" role="tabpanel" aria-live="polite" aria-labelledby="galaxyStageTitle">
+            <div class="galaxy-stage-meta">
+              <span class="galaxy-stage-index" id="galaxyStageIndex">STEP 01 / 05</span>
+              <span class="galaxy-stage-phase" id="galaxyStagePhase">NASCENT NEBULA</span>
+            </div>
+            <h3 class="galaxy-stage-title" id="galaxyStageTitle">Understand.</h3>
+            <p class="galaxy-stage-description" id="galaxyStageDescription">We learn your game, audience, goals and current community.</p>
+          </article>
+        </div>
+
+        <!-- Five compact navigation steps remain visible throughout the journey -->
+        <div class="galaxy-steps-wrap">
+          <div class="galaxy-progress-rail" aria-hidden="true">
+            <div class="galaxy-progress-fill" id="galaxyProgressFill"></div>
+          </div>
+
+          <div class="galaxy-steps-strip" role="tablist" aria-label="How Nest works: five selectable stages">
+            <button type="button" class="galaxy-step-card active" data-step="0" role="tab" aria-selected="true" aria-controls="galaxyStageContent" aria-label="Stage 1: Understand">
+              <div class="galaxy-step-top">
+                <span class="galaxy-step-num">01</span>
+                <span class="galaxy-step-phase">Nebula</span>
+              </div>
+              <h3>Understand</h3>
+            </button>
+
+            <button type="button" class="galaxy-step-card" data-step="1" role="tab" aria-selected="false" aria-controls="galaxyStageContent" aria-label="Stage 2: Build">
+              <div class="galaxy-step-top">
+                <span class="galaxy-step-num">02</span>
+                <span class="galaxy-step-phase">Accretion</span>
+              </div>
+              <h3>Build</h3>
+            </button>
+
+            <button type="button" class="galaxy-step-card" data-step="2" role="tab" aria-selected="false" aria-controls="galaxyStageContent" aria-label="Stage 3: Operate">
+              <div class="galaxy-step-top">
+                <span class="galaxy-step-num">03</span>
+                <span class="galaxy-step-phase">Spiral Arms</span>
+              </div>
+              <h3>Operate</h3>
+            </button>
+
+            <button type="button" class="galaxy-step-card" data-step="3" role="tab" aria-selected="false" aria-controls="galaxyStageContent" aria-label="Stage 4: Measure">
+              <div class="galaxy-step-top">
+                <span class="galaxy-step-num">04</span>
+                <span class="galaxy-step-phase">Core Ignition</span>
+              </div>
+              <h3>Measure</h3>
+            </button>
+
+            <button type="button" class="galaxy-step-card" data-step="4" role="tab" aria-selected="false" aria-controls="galaxyStageContent" aria-label="Stage 5: Optimize">
+              <div class="galaxy-step-top">
+                <span class="galaxy-step-num">05</span>
+                <span class="galaxy-step-phase">Full Galaxy</span>
+              </div>
+              <h3>Optimize</h3>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CASE STUDIES -->
+    <section class="section" id="cases">
+      <div class="container-nest">
+        <div class="section-header">
+          <div class="section-kicker">Proof</div>
+          <h2 class="section-title">We make community progress visible.</h2>
+          <p class="section-copy">Every Nest engagement starts with a clear baseline, a defined strategy and evidence of what changed.</p>
+        </div>
+
+        <div class="proof-framework">
+          <article class="proof-step">
+            <span class="proof-step-number">01</span>
+            <div class="proof-step-label">STARTING POINT</div>
+            <h3>Understand the baseline.</h3>
+            <p>Establish what the community looks like today: activity, participation, feedback patterns and the studio's priorities.</p>
+          </article>
+          <div class="proof-connector" aria-hidden="true">→</div>
+          <article class="proof-step">
+            <span class="proof-step-number">02</span>
+            <div class="proof-step-label">INTERVENTION</div>
+            <h3>Show what Nest changed.</h3>
+            <p>Document the operating plan, campaigns, events, feedback processes and work carried out with the studio.</p>
+          </article>
+          <div class="proof-connector" aria-hidden="true">→</div>
+          <article class="proof-step">
+            <span class="proof-step-number">03</span>
+            <div class="proof-step-label">EVIDENCE</div>
+            <h3>Make the outcome visible.</h3>
+            <p>Present the observed results, supporting evidence and lessons — without invented lifts or placeholder statistics.</p>
+          </article>
+        </div>
+        <div class="proof-actions">
+          <span>Real case studies will appear here when they are ready to publish.</span>
+          <a class="button" href="pages/insights.html">Explore Insights →</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container-nest faq-layout">
+        <div class="section-header faq-intro">
+          <div class="section-kicker">FAQ</div>
+          <h2 class="section-title">A few things worth knowing.</h2>
+          <p class="section-copy">Practical answers about how Nest works with your game, your community and your team.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary><span>What does Nest manage day to day?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Nest can handle day-to-day Discord operations, moderation, community conversations, weekly campaigns, competitions, events and community calendars. The exact operating rhythm is shaped around your game and goals.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Can Nest manage an existing Discord server?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Yes. Nest can work with an existing community, understand its current structure and engagement gaps, and build an operating system around what is already there.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Can Nest help build a community from scratch?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Yes. The build phase can shape server structure, channels, onboarding, roles, calendars and the operating foundations for a new community.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>How does Nest collect and analyse player feedback?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Nest monitors accessible community conversations and player reviews, then looks for recurring themes, sentiment and complaint patterns. Those observations are organised into structured insights and reports for the studio.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Can Nest support feature launches, updates, and seasons?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Yes. Launch &amp; Retention supports campaigns around features, patches, seasons and releases, including coordinated community moments, post-update engagement and feedback loops.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Does Nest work with indie studios and smaller teams?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">Nest's operating model is designed to work alongside a studio rather than require it to build a full community function internally. The right scope and cadence can be shaped around the team's needs.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Does Nest replace the studio's internal developers or community lead?</span><i aria-hidden="true">+</i></summary>
+            <div class="faq-answer">No. Nest operates alongside your studio. We take on agreed community operations and player-intelligence work, while product decisions and game development remain with your internal team. We can also work alongside an existing community lead.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container-nest">
+        <h2>Your players are already there. <span class="gradient-text">Let's make the community <span class="typewriter-word" aria-hidden="true">matter</span><span class="typewriter-sr-only">matter, grow, or thrive</span>.</span></h2>
+        <p>Build a community that does more than host announcements — make it part of how your game grows.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="pages/book.html">Book a Strategy Call →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. QUADRILLION-INSPIRED SCROLL-INVERTING COSMIC HORIZON + DARK FOOTER -->
+  <div class="cosmic-ending-zone" id="cosmicEndingZone">
+    <div class="horizon-stage" id="horizonStage" aria-hidden="true">
+      <canvas id="horizonCanvas"></canvas>
+    </div>
+
+  <!-- Hidden SVG Filter for Engraved Footer Brand -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+    <defs>
+      <filter id="nest-engrave" x="-10%" y="-25%" width="120%" height="150%" color-interpolation-filters="sRGB">
+        <!-- 1. Subtle light catching the bottom rim -->
+        <feFlood flood-color="#ffffff" flood-opacity="0.08" result="rimColor" />
+        <feComposite in="rimColor" in2="SourceAlpha" operator="in" result="rimMask" />
+        <feOffset in="rimMask" dx="0" dy="2" result="rimOffset" />
+        <feGaussianBlur in="rimOffset" stdDeviation="0.6" result="bottomRim" />
+
+        <!-- 2. Crisp dark upper lip -->
+        <feFlood flood-color="#000000" flood-opacity="0.9" result="lipColor" />
+        <feComposite in="lipColor" in2="SourceAlpha" operator="in" result="lipMask" />
+        <feOffset in="lipMask" dx="0" dy="-1.5" result="topLip" />
+
+        <!-- 3. Recessed matte dark interior -->
+        <feFlood flood-color="#040408" flood-opacity="1" result="baseColor" />
+        <feComposite in="baseColor" in2="SourceAlpha" operator="in" result="recessedBase" />
+
+        <!-- 4. Deep carved inner shadow inside the top edge -->
+        <feFlood flood-color="#000000" flood-opacity="0.95" result="shadowColor" />
+        <feComposite in="shadowColor" in2="SourceAlpha" operator="out" result="inverseAlpha" />
+        <feOffset in="inverseAlpha" dx="0" dy="6" result="shiftedShadow" />
+        <feGaussianBlur in="shiftedShadow" stdDeviation="5" result="blurredShadow" />
+        <feComposite in="blurredShadow" in2="SourceAlpha" operator="in" result="innerShadow" />
+
+        <feMerge>
+          <feMergeNode in="bottomRim" />
+          <feMergeNode in="topLip" />
+          <feMergeNode in="recessedBase" />
+          <feMergeNode in="innerShadow" />
+        </feMerge>
+      </filter>
+    </defs>
+  </svg>
+
+    <footer class="cosmic-footer" aria-label="Site footer">
+      <div class="footer-columns">
+        <div>
+          <h4 class="footer-col-heading">Services</h4>
+          <ul class="footer-col-list">
+            <li><a href="#services">Community Operations</a></li>
+            <li><a href="#services">Player Intelligence</a></li>
+            <li><a href="#services">Launch &amp; Retention</a></li>
+            <li><a href="#services">Nest Growth Lab</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-heading">System</h4>
+          <ul class="footer-col-list">
+            <li><a href="#how">How We Work</a></li>
+            <li><a href="#cases">Proof Framework</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-heading">Studios</h4>
+          <ul class="footer-col-list">
+            <li><a href="pages/why-nest.html">Why Nest</a></li>
+            <li><a href="pages/insights.html">Insights</a></li>
+            <li><a href="pages/team.html">Meet the Team</a></li>
+            <li><a href="pages/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-heading">Company</h4>
+          <ul class="footer-col-list">
+            <li><a href="#top">Nest</a></li>
+            <li><a href="pages/book.html">Book a Call <span class="footer-arrow">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Original V7 engraved footer treatment: official standalone galaxy mark + recessed NEST wordmark -->
+      <div class="footer-engrave-wrap" aria-hidden="true">
+        <div class="engraved-lockup">
+          <img class="engraved-logo" src="assets/logos/galaxy-white.svg" alt="" width="420" height="420" loading="lazy" decoding="async" />
+          <span class="engraved-word">NEST</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span class="footer-status-dot" style="background: #e4e4e8;"></span>
+          <span>© <span data-current-year>2026</span> Nest. Make your game community matter.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <script>
+    'use strict';
+    (function () {
+      /* ====================================================================
+         INTERACTIVE DISCORD COMMUNITY DEMO
+         All messages, identities, reactions and figures below are illustrative.
+         ==================================================================== */
+      const discordDemo = document.getElementById('discordDemo');
+      if (discordDemo) {
+        const channelButtons = Array.from(discordDemo.querySelectorAll('[data-channel]'));
+        const messagesHost = document.getElementById('discordMessages');
+        const channelTitle = document.getElementById('discordChannelTitle');
+        const channelsView = document.getElementById('discordChannelsView');
+        const pulseView = document.getElementById('discordPulseView');
+        const openPulseButton = document.getElementById('openPulseView');
+        const backToChannelsButton = document.getElementById('backToChannels');
+        const insightDrawer = document.getElementById('discordInsightDrawer');
+        const closeInsightButton = document.getElementById('closeInsightDrawer');
+        const insightQuote = document.getElementById('insightQuote');
+        let activeInsightTrigger = null;
+
+        // The demo rotates channels every three seconds until a visitor interacts with it.
+        // Hover, keyboard focus, open panels, hidden tabs and reduced-motion settings pause rotation.
+        const DEMO_ROTATION_INTERVAL = 3000;
+        const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let demoRotationTimer = null;
+        let demoPointerInside = false;
+
+        function stopDemoRotation() {
+          if (demoRotationTimer !== null) {
+            window.clearTimeout(demoRotationTimer);
+            demoRotationTimer = null;
+          }
+        }
+
+        function canAutoRotateDemo() {
+          const activeElement = document.activeElement;
+          const keyboardFocusInside = discordDemo.contains(activeElement) &&
+            activeElement.matches && activeElement.matches(':focus-visible');
+          return !document.hidden &&
+            !demoPointerInside &&
+            !keyboardFocusInside &&
+            pulseView.hidden &&
+            insightDrawer.hidden &&
+            !reducedMotionQuery.matches &&
+            channelButtons.length > 1;
+        }
+
+        function scheduleDemoRotation() {
+          stopDemoRotation();
+          if (!canAutoRotateDemo()) return;
+
+          demoRotationTimer = window.setTimeout(() => {
+            demoRotationTimer = null;
+            if (!canAutoRotateDemo()) return;
+            const activeIndex = channelButtons.findIndex((button) => button.classList.contains('active'));
+            const nextIndex = (activeIndex + 1 + channelButtons.length) % channelButtons.length;
+            selectDemoChannel(channelButtons[nextIndex].dataset.channel);
+            scheduleDemoRotation();
+          }, DEMO_ROTATION_INTERVAL);
+        }
+
+        const channelContent = {
+          general: {
+            title: '# general',
+            messages: [
+              { user: 'PLAYER_47', time: '2m ago', text: 'The new update actually feels so much better 🔥', reactions: [['🔥', 12], ['💜', 8]] },
+              { user: 'NEST · COMMUNITY TEAM', time: '1m ago', text: 'What changed for you most? We’re collecting the things players are noticing.', nest: true },
+              { user: 'PLAYER_91', time: 'just now', text: 'The weapon balance finally feels fair in ranked 😭', reactions: [['🙌', 6], ['💯', 4]] }
+            ]
+          },
+          announcements: {
+            title: '# announcements',
+            messages: [
+              { user: 'NEST · COMMUNITY TEAM', time: 'Today · 10:00 AM', text: 'UPDATE 1.8 IS HERE — new ranked map, weapon tuning and a refreshed progression track. Jump in and tell us what you think.', nest: true },
+              { user: 'PLAYER_18', time: 'Today · 10:06 AM', text: 'Already downloading. That map looks clean 👀', reactions: [['🚀', 9], ['🔥', 5]] },
+              { user: 'NEST · COMMUNITY TEAM', time: 'Today · 10:12 AM', text: 'We’ll keep this thread open for first impressions and route recurring feedback to the team.', nest: true }
+            ]
+          },
+          feedback: {
+            title: '# feedback',
+            messages: [
+              { user: 'PLAYER_26', time: '4m ago', text: 'Matchmaking takes forever, and the teams never feel balanced. It makes ranked hard to enjoy.', reactions: [['👀', 7], ['💬', 3]], insight: true },
+              { user: 'PLAYER_63', time: '3m ago', text: 'I’ve had the same issue during late-night queues.', reactions: [['⬆️', 4]] },
+              { user: 'NEST · COMMUNITY TEAM', time: 'just now', text: 'Thanks for explaining. We’re grouping similar reports so the studio can review the pattern.', nest: true }
+            ]
+          },
+          events: {
+            title: '# events',
+            messages: [
+              { user: 'NEST · COMMUNITY TEAM', time: 'Community event · This Friday', text: 'FRIDAY COMMUNITY NIGHT', detail: 'Squad up for custom lobbies, community challenges and a little friendly competition. All skill levels welcome.', event: true, reactions: [['🎮', 18], ['⚡', 11]] },
+              { user: 'PLAYER_12', time: '1m ago', text: 'Custom lobbies are back. I’m in!', reactions: [['💜', 5]] }
+            ]
+          },
+          clips: {
+            title: '# clips',
+            messages: [
+              { user: 'PLAYER_88', time: '8m ago', text: 'When the last-second defuse actually works 😮‍💨', clip: 'COMMUNITY CLIP · 00:18', reactions: [['🔥', 23], ['😂', 10]] },
+              { user: 'PLAYER_34', time: '12m ago', text: 'Cleanest team wipe we’ve had all season.', clip: 'COMMUNITY CLIP · 00:24', reactions: [['🏆', 14], ['👏', 8]] },
+              { user: 'NEST · COMMUNITY TEAM', time: 'just now', text: 'Drop your best moments from this week. We’ll feature a community pick.', nest: true }
+            ]
+          }
+        };
+
+        function escapeDemoText(value) {
+          return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+        }
+
+        function renderDemoMessages(channelKey) {
+          const channel = channelContent[channelKey];
+          if (!channel) return;
+          channelTitle.textContent = channel.title;
+          messagesHost.innerHTML = channel.messages.map((message, index) => {
+            const avatarClass = message.nest ? 'avatar avatar-nest' : 'avatar';
+            const clip = message.clip ? `<div class="demo-clip-tag">${escapeDemoText(message.clip)}</div>` : '';
+            const event = message.event ? `<div class="demo-event-card"><div class="demo-event-meta">COMMUNITY EVENT · ILLUSTRATIVE</div><strong>${escapeDemoText(message.text)}</strong><p>${escapeDemoText(message.detail)}</p><button type="button" class="event-interest-button" data-event-interest aria-pressed="false">I'm interested <span class="event-interest-count">127</span></button></div>` : '';
+            const text = message.event ? '' : `<div class="message-text">${escapeDemoText(message.text)}</div>`;
+            const reactions = (message.reactions || []).map(([emoji, count], reactionIndex) => `<button type="button" class="demo-reaction" data-reaction data-base-count="${count}" aria-pressed="false" aria-label="React with ${emoji}; ${count} reactions"><span>${emoji}</span><span class="reaction-count">${count}</span></button>`).join('');
+            const insight = message.insight ? `<button type="button" class="message-insight-link" data-open-insight="${escapeDemoText(message.text)}">See how Nest reads this ↗</button>` : '';
+            return `<article class="message demo-message"><div class="${avatarClass}" aria-hidden="true"></div><div class="message-content"><div class="message-meta">${escapeDemoText(message.user)} · ${escapeDemoText(message.time)}</div>${clip}${text}${event}${insight}${reactions ? `<div class="demo-reactions">${reactions}</div>` : ''}</div></article>`;
+          }).join('');
+        }
+
+        function selectDemoChannel(channelKey) {
+          if (!pulseView.hidden) {
+            pulseView.hidden = true;
+            channelsView.hidden = false;
+            openPulseButton.setAttribute('aria-pressed', 'false');
+          }
+          channelButtons.forEach((button) => {
+            const selected = button.dataset.channel === channelKey;
+            button.classList.toggle('active', selected);
+            button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+          });
+          renderDemoMessages(channelKey);
+          closeInsightPanel(false);
+        }
+
+        function openInsightPanel(trigger) {
+          stopDemoRotation();
+          activeInsightTrigger = trigger;
+          insightQuote.textContent = `“${trigger.dataset.openInsight}”`;
+          insightDrawer.hidden = false;
+          closeInsightButton.focus({ preventScroll: true });
+        }
+
+        function closeInsightPanel(restoreFocus = true) {
+          insightDrawer.hidden = true;
+          if (restoreFocus && activeInsightTrigger) activeInsightTrigger.focus({ preventScroll: true });
+          activeInsightTrigger = null;
+        }
+
+        channelButtons.forEach((button) => button.addEventListener('click', () => {
+          selectDemoChannel(button.dataset.channel);
+          scheduleDemoRotation();
+        }));
+
+        discordDemo.addEventListener('pointerenter', () => {
+          demoPointerInside = true;
+          stopDemoRotation();
+        });
+        discordDemo.addEventListener('pointerleave', () => {
+          demoPointerInside = false;
+          scheduleDemoRotation();
+        });
+        discordDemo.addEventListener('focusin', () => stopDemoRotation());
+        discordDemo.addEventListener('focusout', () => {
+          window.setTimeout(() => scheduleDemoRotation(), 0);
+        });
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stopDemoRotation();
+          else scheduleDemoRotation();
+        });
+        const handleReducedMotionChange = () => {
+          if (reducedMotionQuery.matches) stopDemoRotation();
+          else scheduleDemoRotation();
+        };
+        if (typeof reducedMotionQuery.addEventListener === 'function') {
+          reducedMotionQuery.addEventListener('change', handleReducedMotionChange);
+        } else if (typeof reducedMotionQuery.addListener === 'function') {
+          reducedMotionQuery.addListener(handleReducedMotionChange);
+        }
+
+        messagesHost.addEventListener('click', (event) => {
+          const reaction = event.target.closest('[data-reaction]');
+          if (reaction) {
+            const countNode = reaction.querySelector('.reaction-count');
+            const baseCount = Number(reaction.dataset.baseCount || 0);
+            const alreadyReacted = reaction.getAttribute('aria-pressed') === 'true';
+            reaction.setAttribute('aria-pressed', alreadyReacted ? 'false' : 'true');
+            reaction.classList.toggle('reacted', !alreadyReacted);
+            const nextCount = baseCount + (alreadyReacted ? 0 : 1);
+            countNode.textContent = String(nextCount);
+            const emoji = reaction.querySelector('span').textContent;
+            reaction.setAttribute('aria-label', `React with ${emoji}; ${nextCount} reactions`);
+            return;
+          }
+
+          const insightButton = event.target.closest('[data-open-insight]');
+          if (insightButton) {
+            openInsightPanel(insightButton);
+            return;
+          }
+
+          const interestButton = event.target.closest('[data-event-interest]');
+          if (interestButton) {
+            const interested = interestButton.getAttribute('aria-pressed') === 'true';
+            interestButton.setAttribute('aria-pressed', interested ? 'false' : 'true');
+            interestButton.classList.toggle('is-interested', !interested);
+            interestButton.firstChild.textContent = interested ? "I'm interested " : "You're interested · ";
+            const count = interestButton.querySelector('.event-interest-count');
+            count.textContent = String(Number(count.textContent) + (interested ? -1 : 1));
+          }
+        });
+
+        closeInsightButton.addEventListener('click', () => { closeInsightPanel(); scheduleDemoRotation(); });
+        openPulseButton.addEventListener('click', () => {
+          stopDemoRotation();
+          channelsView.hidden = true;
+          pulseView.hidden = false;
+          openPulseButton.setAttribute('aria-pressed', 'true');
+        });
+        backToChannelsButton.addEventListener('click', () => {
+          pulseView.hidden = true;
+          channelsView.hidden = false;
+          openPulseButton.setAttribute('aria-pressed', 'false');
+          openPulseButton.focus();
+          scheduleDemoRotation();
+        });
+        selectDemoChannel('general');
+        scheduleDemoRotation();
+      }
+
+      const clamp = (val, min, max) => Math.min(max, Math.max(min, val));
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const smoothstep = (e0, e1, x) => {
+        const t = clamp((x - e0) / (e1 - e0), 0, 1);
+        return t * t * (3 - 2 * t);
+      };
+
+      /* ====================================================================
+         2. FEATURE A: SCROLL-DRIVEN 3D GALAXY FORMATION ("HOW WE WORK")
+         ==================================================================== */
+      const galaxyTrack = document.getElementById('how');
+      const galaxyCanvas = document.getElementById('galaxyCanvas');
+      const galaxyCtx = galaxyCanvas.getContext('2d', { alpha: true });
+      const galaxyCenterpiece = document.getElementById('galaxyCenterpiece');
+      const galaxyAmbientHalo = document.getElementById('galaxyAmbientHalo');
+      const galaxyProgressFill = document.getElementById('galaxyProgressFill');
+      const galaxyStageContent = document.getElementById('galaxyStageContent');
+      const galaxyStageIndex = document.getElementById('galaxyStageIndex');
+      const galaxyStagePhase = document.getElementById('galaxyStagePhase');
+      const galaxyStageTitle = document.getElementById('galaxyStageTitle');
+      const galaxyStageDescription = document.getElementById('galaxyStageDescription');
+      const stepButtons = Array.from(document.querySelectorAll('.galaxy-step-card'));
+
+      const STAGE_METADATA = [
+        {
+          phase: 'NASCENT NEBULA',
+          title: 'Understand.',
+          desc: 'Learn the game, audience, community, priorities and engagement gaps before shaping the work.'
+        },
+        {
+          phase: 'ACCRETION DISK',
+          title: 'Build.',
+          desc: 'Shape server structure, onboarding, roles, calendars and the operating systems the community needs.'
+        },
+        {
+          phase: 'SPIRAL ARMS',
+          title: 'Operate.',
+          desc: 'Handle daily community work, weekly campaigns, events and moderation alongside the studio.'
+        },
+        {
+          phase: 'CORE IGNITION',
+          title: 'Measure.',
+          desc: 'Evaluate participation, feedback, sentiment and campaign performance to understand what is working.'
+        },
+        {
+          phase: 'RADIANT GALAXY',
+          title: 'Optimize.',
+          desc: 'Refine the strategy, recommend improvements and inform upcoming community plans.'
+        }
+      ];
+
+      // Pre-render soft radial glow sprites onto tiny offscreen canvases for 60fps additive blending
+      function makeGlowSprite(size, stops) {
+        const c = document.createElement('canvas');
+        c.width = size;
+        c.height = size;
+        const ctx = c.getContext('2d');
+        const half = size / 2;
+        const g = ctx.createRadialGradient(half, half, 0, half, half, half);
+        for (const [offset, color] of stops) {
+          g.addColorStop(offset, color);
+        }
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, size, size);
+        return c;
+      }
+
+      const sprites = {
+        // Crisp stars
+        starWarm: makeGlowSprite(32, [
+          [0.0, 'rgba(255, 250, 240, 1)'],
+          [0.18, 'rgba(255, 214, 185, 0.85)'],
+          [0.48, 'rgba(235, 150, 185, 0.25)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        starViolet: makeGlowSprite(32, [
+          [0.0, 'rgba(250, 246, 255, 1)'],
+          [0.2, 'rgba(182, 148, 255, 0.85)'],
+          [0.52, 'rgba(130, 92, 255, 0.24)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        starCyan: makeGlowSprite(32, [
+          [0.0, 'rgba(244, 252, 255, 1)'],
+          [0.2, 'rgba(116, 200, 255, 0.85)'],
+          [0.52, 'rgba(65, 148, 255, 0.24)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        starDust: makeGlowSprite(28, [
+          [0.0, 'rgba(195, 190, 230, 0.8)'],
+          [0.35, 'rgba(125, 118, 185, 0.32)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        // Volumetric Nebula Puffs
+        nebulaPurple: makeGlowSprite(96, [
+          [0.0, 'rgba(155, 112, 255, 0.22)'],
+          [0.45, 'rgba(112, 74, 225, 0.09)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        nebulaBlue: makeGlowSprite(96, [
+          [0.0, 'rgba(84, 180, 255, 0.20)'],
+          [0.45, 'rgba(56, 122, 228, 0.08)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        nebulaRose: makeGlowSprite(96, [
+          [0.0, 'rgba(242, 152, 188, 0.22)'],
+          [0.45, 'rgba(195, 98, 175, 0.08)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ]),
+        coreBloom: makeGlowSprite(160, [
+          [0.0, 'rgba(255, 248, 236, 0.96)'],
+          [0.14, 'rgba(255, 214, 178, 0.72)'],
+          [0.34, 'rgba(226, 142, 198, 0.34)'],
+          [0.62, 'rgba(136, 94, 242, 0.12)'],
+          [1.0, 'rgba(0, 0, 0, 0)']
+        ])
+      };
+
+      // Deterministic pseudo-random generator for clean organic galaxy structure
+      let seed = 4219;
+      function rand() {
+        seed = (seed * 1664525 + 1013904223) % 4294967296;
+        return seed / 4294967296;
+      }
+      function gaussRand() {
+        const u = Math.max(1e-6, rand());
+        const v = Math.max(1e-6, rand());
+        return Math.sqrt(-2.0 * Math.log(u)) * Math.cos(2.0 * Math.PI * v);
+      }
+
+      const STAR_COUNT = 2500;
+      const NEBULA_COUNT = 46;
+      const ARM_COUNT = 4;
+      const particles = [];
+
+      // Create Star & Cluster Particles
+      for (let i = 0; i < STAR_COUNT; i++) {
+        const isHalo = i < 240;
+        const isBulge = !isHalo && i < 720;
+
+        // Primordial 3D nebula cloud position (Stage 1: loose clumpy 3D cloud)
+        const clumpIdx = i % 5;
+        const clumpAngle = clumpIdx * 1.256;
+        const clumpOffset = clumpIdx === 0 ? 0 : 0.22;
+        const cloudR = Math.pow(rand(), 0.58) * 0.92;
+        const cloudTheta = rand() * Math.PI * 2;
+        const cloudPhi = Math.acos(2 * rand() - 1);
+
+        const cloudX = Math.cos(clumpAngle) * clumpOffset + cloudR * Math.sin(cloudPhi) * Math.cos(cloudTheta);
+        const cloudY = (cloudR * Math.cos(cloudPhi)) * 0.78;
+        const cloudZ = Math.sin(clumpAngle) * clumpOffset + cloudR * Math.sin(cloudPhi) * Math.sin(cloudTheta);
+
+        // Final Galaxy coordinates (Stage 5: Spiral Arms + Bulge + Halo)
+        let galR, galAngle, galThickness, spriteType;
+
+        if (isHalo) {
+          galR = 0.22 + Math.pow(rand(), 0.7) * 0.85;
+          galAngle = rand() * Math.PI * 2;
+          galThickness = gaussRand() * 0.24;
+          spriteType = rand() > 0.5 ? 'starViolet' : 'starDust';
+        } else if (isBulge) {
+          galR = Math.pow(rand(), 1.65) * 0.27;
+          // Subtle galactic bar elongation
+          const barAxis = (i % 2 === 0 ? 0 : Math.PI) + gaussRand() * 0.55;
+          galAngle = lerp(rand() * Math.PI * 2, barAxis, 0.42);
+          galThickness = gaussRand() * (0.095 * (1 - galR * 1.8));
+          spriteType = 'starWarm';
+        } else {
+          // Logarithmic Spiral Arms (4 arms: 2 major, 2 secondary)
+          const arm = i % ARM_COUNT;
+          const isMajorArm = arm % 2 === 0;
+          galR = 0.09 + Math.pow(rand(), isMajorArm ? 0.86 : 1.05) * 0.84;
+          const baseArmAngle = (arm / ARM_COUNT) * Math.PI * 2;
+          const spiralWind = 3.45 * Math.log(1 + galR * 3.4);
+          const armSpread = (isMajorArm ? 0.16 : 0.24) * (0.45 + galR * 0.85);
+          galAngle = baseArmAngle + spiralWind + gaussRand() * armSpread;
+          galThickness = gaussRand() * (0.028 + galR * 0.032);
+
+          if (galR < 0.26) {
+            spriteType = rand() < 0.72 ? 'starWarm' : 'starViolet';
+          } else if (galR < 0.58) {
+            spriteType = rand() < 0.58 ? 'starViolet' : (rand() < 0.75 ? 'starCyan' : 'starWarm');
+          } else {
+            spriteType = rand() < 0.68 ? 'starCyan' : 'starViolet';
+          }
+        }
+
+        // Intermediate Accretion Ring angle (Stage 2)
+        const diskR = clamp(galR * 1.18 + 0.04, 0.05, 0.98);
+        const diskAngle = cloudTheta + diskR * 1.8;
+
+        particles.push({
+          isNebula: false,
+          isHalo,
+          isBulge,
+          cloudX,
+          cloudY,
+          cloudZ,
+          diskR,
+          diskAngle,
+          galR,
+          galAngle,
+          galThickness,
+          spriteType,
+          size: isHalo ? (0.7 + rand() * 1.1) : (isBulge ? (0.9 + rand() * 1.6) : (0.75 + Math.pow(rand(), 2.2) * 2.35)),
+          twinklePhase: rand() * Math.PI * 2,
+          twinkleSpeed: 1.2 + rand() * 2.6,
+          orbitFactor: 0.28 / (0.18 + galR * 0.85)
+        });
+      }
+
+      // Create Soft Volumetric Nebula Puffs along Spiral Arms
+      for (let i = 0; i < NEBULA_COUNT; i++) {
+        const arm = i % ARM_COUNT;
+        const galR = 0.10 + (i / NEBULA_COUNT) * 0.76 + (rand() - 0.5) * 0.06;
+        const baseArmAngle = (arm / ARM_COUNT) * Math.PI * 2;
+        const spiralWind = 3.45 * Math.log(1 + galR * 3.4);
+        const galAngle = baseArmAngle + spiralWind + (rand() - 0.5) * 0.22;
+
+        const cloudX = (rand() - 0.5) * 1.3;
+        const cloudY = (rand() - 0.5) * 0.9;
+        const cloudZ = (rand() - 0.5) * 1.3;
+
+        let nebSprite = 'nebulaPurple';
+        if (galR < 0.32) nebSprite = 'nebulaRose';
+        else if (galR > 0.55 && i % 2 === 0) nebSprite = 'nebulaBlue';
+
+        particles.push({
+          isNebula: true,
+          cloudX,
+          cloudY,
+          cloudZ,
+          diskR: galR * 1.12,
+          diskAngle: galAngle - 1.1,
+          galR,
+          galAngle,
+          galThickness: (rand() - 0.5) * 0.03,
+          spriteType: nebSprite,
+          size: 26 + rand() * 30,
+          twinklePhase: rand() * Math.PI * 2,
+          twinkleSpeed: 0.7,
+          orbitFactor: 0.28 / (0.18 + galR * 0.85)
+        });
+      }
+
+      let galaxyW = 320;
+      let galaxyH = 320;
+      let galaxyDpr = 1;
+
+      function resizeGalaxyCanvas() {
+        const rect = galaxyCenterpiece.getBoundingClientRect();
+        galaxyW = Math.max(200, rect.width);
+        galaxyH = Math.max(200, rect.height);
+        galaxyDpr = Math.min(window.devicePixelRatio || 1, 2);
+        galaxyCanvas.width = Math.round(galaxyW * galaxyDpr);
+        galaxyCanvas.height = Math.round(galaxyH * galaxyDpr);
+      }
+
+      // Mouse subtle parallax on galaxy centerpiece
+      let mouseTiltX = 0;
+      let mouseTiltY = 0;
+      let smoothTiltX = 0;
+      let smoothTiltY = 0;
+
+      window.addEventListener('mousemove', (e) => {
+        if (prefersReducedMotion.matches) return;
+        const nx = (e.clientX / window.innerWidth) * 2 - 1;
+        const ny = (e.clientY / window.innerHeight) * 2 - 1;
+        mouseTiltX = ny * 0.08;
+        mouseTiltY = nx * 0.08;
+      }, { passive: true });
+
+      // Selectable, keyboard-accessible process tabs remain synchronised with scroll progress.
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      function activateProcessTab(stepIdx, shouldScroll = true) {
+        const idx = clamp(stepIdx, 0, STAGE_METADATA.length - 1);
+        if (shouldScroll && !prefersReducedMotion.matches) {
+          const trackTop = galaxyTrack.offsetTop;
+          const scrollable = Math.max(1, galaxyTrack.offsetHeight - window.innerHeight);
+          const targetRatios = [0.05, 0.28, 0.52, 0.76, 0.97];
+          const targetY = trackTop + scrollable * targetRatios[idx];
+          window.scrollTo({ top: targetY, behavior: 'smooth' });
+        } else {
+          activeStageIndex = idx;
+          const meta = STAGE_METADATA[idx];
+          galaxyStageIndex.textContent = `STEP 0${idx + 1} / 05`;
+          galaxyStagePhase.textContent = meta.phase;
+          galaxyStageTitle.textContent = meta.title;
+          galaxyStageDescription.textContent = meta.desc;
+          galaxyProgressFill.style.width = `${(idx + 1) * 20}%`;
+          stepButtons.forEach((button, index) => {
+            const selected = index === idx;
+            button.classList.toggle('active', selected);
+            button.setAttribute('aria-selected', selected ? 'true' : 'false');
+          });
+        }
+      }
+
+      stepButtons.forEach((btn, index) => {
+        btn.addEventListener('click', () => activateProcessTab(index));
+        btn.addEventListener('keydown', (event) => {
+          let nextIndex = null;
+          if (event.key === 'ArrowRight' || event.key === 'ArrowDown') nextIndex = (index + 1) % stepButtons.length;
+          if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') nextIndex = (index - 1 + stepButtons.length) % stepButtons.length;
+          if (event.key === 'Home') nextIndex = 0;
+          if (event.key === 'End') nextIndex = stepButtons.length - 1;
+          if (nextIndex !== null) {
+            event.preventDefault();
+            stepButtons[nextIndex].focus();
+            activateProcessTab(nextIndex);
+          }
+        });
+      });
+
+      let targetGalaxyProgress = 0;
+      let currentGalaxyProgress = 0;
+      let activeStageIndex = -1;
+
+      function updateGalaxyScrollTarget() {
+        const rect = galaxyTrack.getBoundingClientRect();
+        const scrollable = Math.max(1, galaxyTrack.offsetHeight - window.innerHeight);
+        targetGalaxyProgress = clamp(-rect.top / scrollable, 0, 1);
+      }
+
+      function syncGalaxyUI(p) {
+        const pct = clamp(p * 100, 4, 100);
+        galaxyProgressFill.style.width = pct.toFixed(1) + '%';
+
+        let idx = 0;
+        if (p >= 0.84) idx = 4;
+        else if (p >= 0.64) idx = 3;
+        else if (p >= 0.42) idx = 2;
+        else if (p >= 0.20) idx = 1;
+
+        if (idx !== activeStageIndex) {
+          activeStageIndex = idx;
+          const meta = STAGE_METADATA[idx];
+          galaxyStageIndex.textContent = `STEP 0${idx + 1} / 05`;
+          galaxyStagePhase.textContent = meta.phase;
+          galaxyStageTitle.textContent = meta.title;
+          galaxyStageDescription.textContent = meta.desc;
+
+          // Replay a restrained reveal whenever the active story changes.
+          galaxyStageContent.classList.remove('is-changing');
+          void galaxyStageContent.offsetWidth;
+          galaxyStageContent.classList.add('is-changing');
+
+          stepButtons.forEach((btn, i) => {
+            const isActive = i === idx;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
+        }
+
+        galaxyAmbientHalo.style.opacity = (0.35 + p * 0.65).toFixed(2);
+      }
+
+      function renderGalaxy(timeSec) {
+        currentGalaxyProgress += (targetGalaxyProgress - currentGalaxyProgress) * 0.08;
+        const p = currentGalaxyProgress;
+        syncGalaxyUI(p);
+
+        smoothTiltX += (mouseTiltX - smoothTiltX) * 0.06;
+        smoothTiltY += (mouseTiltY - smoothTiltY) * 0.06;
+
+        const ctx = galaxyCtx;
+        ctx.save();
+        ctx.setTransform(galaxyDpr, 0, 0, galaxyDpr, 0, 0);
+        ctx.clearRect(0, 0, galaxyW, galaxyH);
+
+        const cx = galaxyW * 0.5;
+        const cy = galaxyH * 0.5;
+        const radiusScale = Math.min(galaxyW, galaxyH) * 0.44;
+
+        // Phase weights across p = 0..1
+        // wCollapse: 0 -> 1 during Stage 1->2 (cloud collapses into disk)
+        const wCollapse = smoothstep(0.04, 0.38, p);
+        // wSpiral: 0 -> 1 during Stage 2->3.5 (accretion disk winds into spiral arms)
+        const wSpiral = smoothstep(0.28, 0.68, p);
+        // wIgnite: 0 -> 1 during Stage 3.5->4.5 (core bulge + star clusters brighten)
+        const wIgnite = smoothstep(0.56, 0.88, p);
+        // wFull: 0 -> 1 during Stage 4->5 (full radiant equilibrium)
+        const wFull = smoothstep(0.76, 0.98, p);
+
+        // Camera inclination transitions smoothly from gentle 3D cloud view to iconic angled spiral perspective
+        const tiltX = lerp(0.52, 1.02, wCollapse) + smoothTiltX;
+        const tiltZ = lerp(-0.08, -0.24, wSpiral) + smoothTiltY;
+        const cosX = Math.cos(tiltX);
+        const sinX = Math.sin(tiltX);
+        const cosZ = Math.cos(tiltZ);
+        const sinZ = Math.sin(tiltZ);
+
+        // Global continuous orbital spin + scroll-driven rotational sweep
+        const baseSpin = timeSec * 0.16 + p * 2.35;
+
+        ctx.globalCompositeOperation = 'lighter';
+
+        // 1. Subtle background core glow (grows from tiny protostar seed to radiant galactic nucleus)
+        const seedPulse = 0.92 + Math.sin(timeSec * 2.6) * 0.08;
+        const coreSize = radiusScale * lerp(0.20, 0.92, smoothstep(0.08, 0.92, p)) * seedPulse;
+        ctx.globalAlpha = lerp(0.26, 0.92, smoothstep(0.05, 0.88, p));
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(tiltZ);
+        ctx.scale(1, lerp(0.88, 0.56, wCollapse));
+        ctx.drawImage(sprites.coreBloom, -coreSize * 0.5, -coreSize * 0.5, coreSize, coreSize);
+        ctx.restore();
+
+        // 2. Render all 3D particles & volumetric nebula puffs
+        const fov = 2.6;
+        for (let i = 0; i < particles.length; i++) {
+          const pt = particles[i];
+
+          // Stage B: Rotating flattened accretion disk coordinates
+          const spinAngleDisk = pt.diskAngle + baseSpin * lerp(0.35, pt.orbitFactor, 0.65);
+          const diskX = Math.cos(spinAngleDisk) * pt.diskR;
+          const diskZ = Math.sin(spinAngleDisk) * pt.diskR;
+          const diskY = pt.cloudY * 0.16;
+
+          // Stage C/D/E: Logarithmic spiral galaxy coordinates
+          const spinAngleGal = pt.galAngle + baseSpin * pt.orbitFactor;
+          const galX = Math.cos(spinAngleGal) * pt.galR;
+          const galZ = Math.sin(spinAngleGal) * pt.galR;
+          const galY = pt.galThickness;
+
+          // Cloud gentle drift
+          const driftAngle = timeSec * 0.09;
+          const cX = pt.cloudX * Math.cos(driftAngle) - pt.cloudZ * Math.sin(driftAngle);
+          const cZ = pt.cloudX * Math.sin(driftAngle) + pt.cloudZ * Math.cos(driftAngle);
+          const cY = pt.cloudY;
+
+          // Smooth 3-stage spatial interpolation: Cloud -> Disk -> Spiral Galaxy
+          const midX = lerp(cX, diskX, wCollapse);
+          const midY = lerp(cY, diskY, wCollapse);
+          const midZ = lerp(cZ, diskZ, wCollapse);
+
+          const x3 = lerp(midX, galX, wSpiral);
+          const y3 = lerp(midY, galY, wSpiral);
+          const z3 = lerp(midZ, galZ, wSpiral);
+
+          // 3D rotation (tiltX around X-axis, then tiltZ in screen plane)
+          const ry = y3 * cosX - z3 * sinX;
+          const rz = y3 * sinX + z3 * cosX;
+
+          const depth = fov / (fov + rz * 0.65);
+          const rx = (x3 * cosZ - ry * sinZ) * radiusScale * depth;
+          const sy = (x3 * sinZ + ry * cosZ) * radiusScale * depth;
+
+          const px = cx + rx;
+          const py = cy + sy;
+
+          if (pt.isNebula) {
+            const nebAlpha = lerp(0.14, 0.62, wSpiral) * lerp(0.75, 1.0, wFull);
+            const drawS = pt.size * (galaxyW / 320) * depth * lerp(1.25, 0.95, wCollapse);
+            ctx.globalAlpha = nebAlpha;
+            ctx.drawImage(sprites[pt.spriteType], px - drawS * 0.5, py - drawS * 0.5, drawS, drawS);
+          } else {
+            const twinkle = 0.82 + 0.18 * Math.sin(timeSec * pt.twinkleSpeed + pt.twinklePhase);
+            // In Stage 1 (Cloud), most particles look like muted cosmic dust; as galaxy forms, true stellar colors ignite
+            const starSprite = wSpiral < 0.25 && i % 3 !== 0 ? sprites.starDust : sprites[pt.spriteType];
+
+            let alpha = lerp(0.24, 0.72, wCollapse);
+            if (pt.isBulge) alpha = lerp(alpha, 0.95, wIgnite);
+            else if (pt.isHalo) alpha = lerp(0.18, 0.48, wFull);
+            else alpha = lerp(alpha, 0.92, wIgnite);
+
+            const sizeBoost = lerp(0.82, 1.18, wFull);
+            const drawR = pt.size * 3.1 * (galaxyW / 320) * depth * sizeBoost;
+
+            ctx.globalAlpha = clamp(alpha * twinkle, 0.04, 1);
+            ctx.drawImage(starSprite, px - drawR * 0.5, py - drawR * 0.5, drawR, drawR);
+          }
+        }
+
+        // 3. Pinpoint incandescent protostar / galactic center star
+        const pinSize = radiusScale * lerp(0.06, 0.16, wIgnite);
+        ctx.globalAlpha = lerp(0.55, 1.0, wCollapse);
+        ctx.drawImage(sprites.starWarm, cx - pinSize, cy - pinSize * 0.7, pinSize * 2, pinSize * 1.4);
+
+        ctx.restore();
+      }
+
+      /* ====================================================================
+         3. FEATURE B: QUADRILLION-INSPIRED SCROLL-INVERTING COSMIC HORIZON
+         ==================================================================== */
+      const horizonStage = document.getElementById('horizonStage');
+      const horizonCanvas = document.getElementById('horizonCanvas');
+      const horizonCtx = horizonCanvas.getContext('2d', { alpha: true });
+
+      let hWidth = window.innerWidth;
+      let hHeight = 500;
+      let hDpr = 1;
+
+      // Starfield above the horizon limb
+      const HORIZON_STARS = Array.from({ length: 85 }, (_, idx) => {
+        const r1 = Math.sin(idx * 91.7) * 43758.5453;
+        const r2 = Math.sin(idx * 47.3 + 11.2) * 29431.1287;
+        const r3 = Math.sin(idx * 17.9 + 5.4) * 18273.9182;
+        return {
+          u: r1 - Math.floor(r1),
+          v: (r2 - Math.floor(r2)) * 0.78,
+          size: 0.55 + (r3 - Math.floor(r3)) * 0.95,
+          alpha: 0.16 + ((idx * 19) % 10) * 0.055,
+          phase: idx * 1.7
+        };
+      });
+
+      /*
+       * Pre-compute two ultra-smooth, noise-dithered 1D vertical atmospheric strips:
+       * - stripConvex: when curved upward (/‾‾‾\ at t = 0, matching Screenshot 2)
+       * - stripConcave: when curved downward (\___/ at t = 1, matching Screenshot 1)
+       * Dithering (+/- 0.7/255) eliminates all 8-bit dark purple banding!
+       */
+      const STRIP_H = 720;
+      const RIM_Y = 440; // Rim anchor row inside the 720px vertical LUT strip
+
+      function evalColorStops(stops, pos) {
+        if (pos <= stops[0][0]) return stops[0][1];
+        const last = stops[stops.length - 1];
+        if (pos >= last[0]) return last[1];
+        for (let i = 0; i < stops.length - 1; i++) {
+          const [p0, c0] = stops[i];
+          const [p1, c1] = stops[i + 1];
+          if (pos >= p0 && pos <= p1) {
+            const f = smoothstep(p0, p1, pos);
+            return [
+              lerp(c0[0], c1[0], f),
+              lerp(c0[1], c1[1], f),
+              lerp(c0[2], c1[2], f),
+              lerp(c0[3], c1[3], f)
+            ];
+          }
+        }
+        return last[1];
+      }
+
+      function createDitheredAtmosStrip(stops) {
+        const w = 6;
+        const c = document.createElement('canvas');
+        c.width = w;
+        c.height = STRIP_H;
+        const ctx = c.getContext('2d');
+        const img = ctx.createImageData(w, STRIP_H);
+        const data = img.data;
+
+        for (let y = 0; y < STRIP_H; y++) {
+          const norm = y / STRIP_H;
+          const [r, g, b, a] = evalColorStops(stops, norm);
+
+          for (let x = 0; x < w; x++) {
+            const dither = (((x * 37 + y * 17) % 9) - 4) * 0.22;
+            const idx = (y * w + x) * 4;
+            data[idx]     = clamp(Math.round(r + dither), 0, 255);
+            data[idx + 1] = clamp(Math.round(g + dither), 0, 255);
+            data[idx + 2] = clamp(Math.round(b + dither), 0, 255);
+            data[idx + 3] = clamp(Math.round(a * 255), 0, 255);
+          }
+        }
+        ctx.putImageData(img, 0, 0);
+        return c;
+      }
+
+      const rimNorm = RIM_Y / STRIP_H; // ~0.6111
+
+      // Convex upward limb LUT (Screenshot 2: deep violet space above -> warm peach rim -> subtle lit planet edge -> #030306)
+      const stripConvex = createDitheredAtmosStrip([
+        [0.00, [4, 4, 9, 0.00]],
+        [0.24, [16, 10, 42, 0.05]],
+        [0.38, [44, 24, 118, 0.34]],
+        [0.49, [88, 52, 196, 0.68]],
+        [0.555, [154, 88, 198, 0.86]],
+        [0.592, [224, 152, 162, 0.95]],
+        [rimNorm, [255, 236, 220, 1.00]],
+        [rimNorm + 0.008, [118, 86, 86, 0.98]],
+        [rimNorm + 0.045, [34, 25, 29, 0.99]],
+        [rimNorm + 0.11, [7, 6, 10, 1.00]],
+        [1.00, [3, 3, 6, 1.00]]
+      ]);
+
+      // Concave downward limb LUT (Screenshot 1: wide royal violet -> magenta-rose -> radiant cream-peach rim -> soft outer rose bloom -> #030306)
+      const stripConcave = createDitheredAtmosStrip([
+        [0.00, [4, 4, 9, 0.00]],
+        [0.18, [18, 11, 48, 0.06]],
+        [0.33, [48, 28, 132, 0.40]],
+        [0.45, [96, 56, 206, 0.74]],
+        [0.535, [176, 96, 192, 0.90]],
+        [0.585, [238, 162, 158, 0.97]],
+        [rimNorm, [255, 244, 234, 1.00]],
+        [rimNorm + 0.012, [195, 124, 128, 0.95]],
+        [rimNorm + 0.036, [42, 24, 34, 0.98]],
+        [rimNorm + 0.085, [4, 4, 8, 1.00]],
+        [1.00, [3, 3, 6, 1.00]]
+      ]);
+
+      function resizeHorizonCanvas() {
+        const rect = horizonStage.getBoundingClientRect();
+        hWidth = Math.max(320, rect.width);
+        hHeight = Math.max(320, rect.height);
+        hDpr = Math.min(window.devicePixelRatio || 1, 2);
+        horizonCanvas.width = Math.round(hWidth * hDpr);
+        horizonCanvas.height = Math.round(hHeight * hDpr);
+      }
+
+      let targetHorizonT = 0;
+      let smoothHorizonT = 0;
+
+      function updateHorizonScrollTarget() {
+        const docHeight = document.documentElement.scrollHeight;
+        const winHeight = window.innerHeight;
+        const maxScroll = Math.max(1, docHeight - winHeight);
+        // Smoothly invert curve across the final ~580px of scroll into the footer
+        const travelRange = clamp(winHeight * 0.66, 420, 640);
+        const startScroll = Math.max(0, maxScroll - travelRange);
+        targetHorizonT = clamp((window.scrollY - startScroll) / Math.max(1, maxScroll - startScroll), 0, 1);
+      }
+
+      // Evaluate smooth symmetric arc Y at normalized horizontal coordinate u in [-1, 1]
+      function evalHorizonY(u, t, height) {
+        const isMobile = hWidth < 640;
+        const sagScale = isMobile ? 0.62 : 1.0;
+
+        // At t = 0 (scrolled higher up): curve arches UPWARD in center (/‾‾‾\)
+        //   edges low (~0.84 * height), center high (~0.52 * height) -> upward bow ~160px
+        // At t = 1 (scrolled down to footer): curve bends into OPPOSITE CURVE (\___/)
+        //   edges high (~0.40 * height), center low (~0.75 * height) -> downward bow ~175px
+        const centerY = lerp(height * 0.54, height * 0.76, t);
+        const bend = lerp(158 * sagScale, -176 * sagScale, t);
+
+        // True circular-like smooth sagitta profile: u^2 with gentle quartic softening
+        const profile = u * u * (0.92 + 0.08 * u * u);
+        return centerY + bend * profile;
+      }
+
+      function renderHorizon(timeSec) {
+        smoothHorizonT += (targetHorizonT - smoothHorizonT) * 0.085;
+        const t = smoothHorizonT;
+
+        const ctx = horizonCtx;
+        ctx.save();
+        ctx.setTransform(hDpr, 0, 0, hDpr, 0, 0);
+        ctx.clearRect(0, 0, hWidth, hHeight);
+
+        // 1. Subtle twinkling deep-space stars above the horizon curve
+        for (let i = 0; i < HORIZON_STARS.length; i++) {
+          const st = HORIZON_STARS[i];
+          const sx = st.u * hWidth;
+          const sy = st.v * hHeight;
+          const u = (st.u - 0.5) * 2;
+          const curveY = evalHorizonY(u, t, hHeight);
+
+          // Fade stars cleanly as they approach the bright atmospheric glow
+          const distAbove = curveY - sy;
+          if (distAbove > 35) {
+            const fade = clamp((distAbove - 35) / 150, 0, 1);
+            const tw = 0.75 + 0.25 * Math.sin(timeSec * 1.6 + st.phase);
+            ctx.fillStyle = `rgba(255, 255, 255, ${(st.alpha * fade * tw).toFixed(3)})`;
+            ctx.beginPath();
+            ctx.arc(sx, sy, st.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        // 2. Render curved atmospheric diffusion + solid dark ground below the curve
+        // Slice width of 3px gives silky sub-millisecond GPU blitting following yCurve(x)
+        const sliceW = 3;
+        for (let x = 0; x < hWidth; x += sliceW) {
+          const cx = x + sliceW * 0.5;
+          const u = (cx / hWidth - 0.5) * 2;
+          const yRim = evalHorizonY(u, t, hHeight);
+          const drawY = yRim - RIM_Y;
+          const w = sliceW + 0.6;
+
+          if (t < 0.99) {
+            ctx.globalAlpha = 1 - t;
+            ctx.drawImage(stripConvex, 0, 0, 6, STRIP_H, x, drawY, w, STRIP_H);
+          }
+          if (t > 0.01) {
+            ctx.globalAlpha = t;
+            ctx.drawImage(stripConcave, 0, 0, 6, STRIP_H, x, drawY, w, STRIP_H);
+          }
+        }
+        ctx.globalAlpha = 1;
+
+        // Guarantee pitch-black fill all the way to bottom of canvas below deep curves
+        ctx.beginPath();
+        const stepPath = 12;
+        ctx.moveTo(0, evalHorizonY(-1, t, hHeight) + 46);
+        for (let x = stepPath; x <= hWidth; x += stepPath) {
+          const u = (x / hWidth - 0.5) * 2;
+          ctx.lineTo(x, evalHorizonY(u, t, hHeight) + 46);
+        }
+        ctx.lineTo(hWidth, hHeight + 4);
+        ctx.lineTo(0, hHeight + 4);
+        ctx.closePath();
+        ctx.fillStyle = '#030306';
+        ctx.fill();
+
+        // 3. Vector-smooth luminous horizon rim strokes (zero stepping, true anti-aliased curve)
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+
+        // Build smooth vector path along the horizon limb
+        ctx.beginPath();
+        for (let x = 0; x <= hWidth; x += 8) {
+          const u = (x / hWidth - 0.5) * 2;
+          const y = evalHorizonY(u, t, hHeight);
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+
+        // Horizontal edge vignette gradient so the rim glows hottest across the center ~85%
+        const rimGrad = ctx.createLinearGradient(0, 0, hWidth, 0);
+        rimGrad.addColorStop(0.00, 'rgba(240, 168, 165, 0.55)');
+        rimGrad.addColorStop(0.18, 'rgba(255, 224, 206, 0.92)');
+        rimGrad.addColorStop(0.50, 'rgba(255, 248, 240, 1.00)');
+        rimGrad.addColorStop(0.82, 'rgba(255, 224, 206, 0.92)');
+        rimGrad.addColorStop(1.00, 'rgba(240, 168, 165, 0.55)');
+
+        // Soft peach-violet atmospheric bloom pass
+        ctx.strokeStyle = 'rgba(235, 148, 168, 0.28)';
+        ctx.lineWidth = 14;
+        ctx.lineCap = 'round';
+        ctx.stroke();
+
+        // Warm rose-amber inner halo pass
+        ctx.strokeStyle = 'rgba(255, 196, 176, 0.42)';
+        ctx.lineWidth = 5.5;
+        ctx.stroke();
+
+        // Razor-crisp incandescent rim core
+        ctx.strokeStyle = rimGrad;
+        ctx.lineWidth = 2.1;
+        ctx.stroke();
+
+        ctx.restore();
+        ctx.restore();
+      }
+
+      /* ====================================================================
+         4. UNIFIED RESIZE, SCROLL & 60FPS ANIMATION LOOP
+         ==================================================================== */
+      function handleResize() {
+        resizeGalaxyCanvas();
+        resizeHorizonCanvas();
+        updateGalaxyScrollTarget();
+        updateHorizonScrollTarget();
+      }
+
+      function handleScroll() {
+        updateGalaxyScrollTarget();
+        updateHorizonScrollTarget();
+      }
+
+      window.addEventListener('resize', handleResize, { passive: true });
+      window.addEventListener('scroll', handleScroll, { passive: true });
+
+      function animateLoop(nowMs) {
+        const timeSec = prefersReducedMotion.matches ? 0 : nowMs * 0.001;
+        renderGalaxy(timeSec);
+        renderHorizon(timeSec);
+        if (!prefersReducedMotion.matches) requestAnimationFrame(animateLoop);
+      }
+
+      // Re-render once if the visitor changes their system motion preference.
+      prefersReducedMotion.addEventListener?.('change', () => {
+        if (prefersReducedMotion.matches) {
+          mouseTiltX = mouseTiltY = smoothTiltX = smoothTiltY = 0;
+          renderGalaxy(0);
+          renderHorizon(0);
+        } else {
+          requestAnimationFrame(animateLoop);
+        }
+      });
+
+      window.onload = function () {
+        handleResize();
+        if (prefersReducedMotion.matches) {
+          renderGalaxy(0);
+          renderHorizon(0);
+        } else {
+          requestAnimationFrame(animateLoop);
+        }
+      };
+    })();
+  </script>
+
+  <nav class="nest-scroll-rail" id="nestScrollRail" aria-label="Page section navigation">
+    <span class="nest-scroll-rail-line" aria-hidden="true"></span>
+    <span class="nest-scroll-rail-indicator" id="nestScrollRailIndicator" aria-hidden="true"></span>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="hero" aria-label="Go to Home" aria-current="location"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="problem" aria-label="Go to The Problem"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="services" aria-label="Go to Services"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="how" aria-label="Go to How We Work"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="cases" aria-label="Go to Proof and Case Studies"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="faq" aria-label="Go to Frequently Asked Questions"><span></span></button>
+    <button class="nest-scroll-rail-dot" type="button" data-scroll-target="contact" aria-label="Go to Book a Call"><span></span></button>
+  </nav>
+
+
+<script id="nest-scroll-experience-v5-js">
+(function () {
+  'use strict';
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const rail = document.getElementById('nestScrollRail');
+  const railIndicator = document.getElementById('nestScrollRailIndicator');
+  const railButtons = rail ? Array.from(rail.querySelectorAll('[data-scroll-target]')) : [];
+  const railSections = railButtons.map((button) => document.getElementById(button.dataset.scrollTarget)).filter(Boolean);
+  const ambience = document.getElementById('nestScrollAmbience');
+  let frameRequested = false;
+
+  function updateRail() {
+    if (!rail || !railButtons.length || !railSections.length) return;
+    const probe = window.innerHeight * .43;
+    let activeIndex = 0;
+    railSections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= probe) activeIndex = index;
+    });
+
+    railButtons.forEach((button, index) => {
+      if (index === activeIndex) button.setAttribute('aria-current', 'location');
+      else button.removeAttribute('aria-current');
+    });
+
+    if (railIndicator && railButtons[activeIndex]) {
+      const railRect = rail.getBoundingClientRect();
+      const dotRect = railButtons[activeIndex].getBoundingClientRect();
+      const centerY = dotRect.top - railRect.top + (dotRect.height / 2);
+      railIndicator.style.top = `${centerY}px`;
+    }
+  }
+
+  function updateAmbientDrift() {
+    if (!ambience || reducedMotion.matches) return;
+    const drift = Math.min(34, window.scrollY * .018);
+    document.documentElement.style.setProperty('--nest-ambient-shift', `${drift.toFixed(2)}px`);
+  }
+
+  function updateAll() {
+    frameRequested = false;
+    updateRail();
+    updateAmbientDrift();
+  }
+
+  function requestUpdate() {
+    if (frameRequested) return;
+    frameRequested = true;
+    window.requestAnimationFrame(updateAll);
+  }
+
+  railButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const target = document.getElementById(button.dataset.scrollTarget);
+      if (!target) return;
+      target.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', requestUpdate, { passive: true });
+  window.addEventListener('load', requestUpdate, { once: true });
+  if (typeof reducedMotion.addEventListener === 'function') reducedMotion.addEventListener('change', requestUpdate);
+  else if (typeof reducedMotion.addListener === 'function') reducedMotion.addListener(requestUpdate);
+
+  requestUpdate();
+})();
+</script>
+
+
+<script id="pl-planets-js">
+(function () {
+  'use strict';
+  var track = document.getElementById('services');
+  var stage = document.getElementById('plStage');
+  var canvas = document.getElementById('plCanvas');
+  var visual = document.getElementById('plVisual');
+  var orbit = document.getElementById('plOrbit');
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.pl-panel'));
+  if (!track || !stage || !canvas || !panels.length) return;
+
+  var N = panels.length;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var CFG = [
+    { pal: ['#1c1a3a', '#3b3680', '#5e58a8'], glow: [0.45, 0.4, 0.8], tilt: 0.30, spin: 0.16, seed: 11 },
+    { pal: ['#0e2238', '#1f4f7c', '#3f7fae'], glow: [0.3, 0.55, 0.8], tilt: -0.22, spin: 0.19, seed: 23 },
+    { pal: ['#2e1828', '#6e3a58', '#9a5f78'], glow: [0.8, 0.45, 0.5], tilt: 0.18, spin: 0.14, seed: 37 },
+    { pal: ['#2e2112', '#6e5030', '#9a7a4e'], glow: [0.8, 0.6, 0.35], tilt: -0.30, spin: 0.12, seed: 51, ring: true }
+  ];
+
+  var renderer, scene, camera, planets = [], ready = false, visible = false, raf = 0, last = 0;
+  var cur = 0, target = 0, W = 0, H = 0, cx = 0, cy = 0, R = 0, ORB = 0;
+
+  function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function hex(h) { return [parseInt(h.substr(1, 2), 16), parseInt(h.substr(3, 2), 16), parseInt(h.substr(5, 2), 16)]; }
+
+  function makeTexture(cfg) {
+    var TW = 768, TH = 384, TAU = Math.PI * 2, rnd = mulberry(cfg.seed);
+    var c = document.createElement('canvas'); c.width = TW; c.height = TH;
+    var ctx = c.getContext('2d'), img = ctx.createImageData(TW, TH), d = img.data;
+    var pal = cfg.pal.map(hex), A = [], F = [], P = [], G = [], k;
+    for (k = 0; k < 5; k++) { A[k] = 0.4 + rnd() * 0.8; F[k] = k + 1; P[k] = rnd() * TAU; G[k] = (rnd() - 0.5) * 0.03; }
+    var b1 = 2 + rnd() * 1.5, b2 = 5 + rnd() * 2, b3 = 0, p1 = rnd() * TAU, p2 = rnd() * TAU, p3 = rnd() * TAU;
+    for (var y = 0; y < TH; y++) {
+      for (var x = 0; x < TW; x++) {
+        var u = x / TW * TAU, warp = 0;
+        for (k = 0; k < 5; k++) warp += A[k] * Math.sin(F[k] * u + P[k] + y * G[k]);
+        var v = y / TH + warp * 0.006;
+        var band = 0.5 + 0.3 * Math.sin(v * TAU * b1 + p1) + 0.08 * Math.sin(v * TAU * b2 + p2 + warp * 0.6);
+        band = band < 0 ? 0 : band > 1 ? 1 : band;
+        var pos = band * (pal.length - 1), i0 = Math.floor(pos), i1 = Math.min(pal.length - 1, i0 + 1), f = pos - i0;
+        var o = (y * TW + x) * 4;
+        d[o] = pal[i0][0] + (pal[i1][0] - pal[i0][0]) * f;
+        d[o + 1] = pal[i0][1] + (pal[i1][1] - pal[i0][1]) * f;
+        d[o + 2] = pal[i0][2] + (pal[i1][2] - pal[i0][2]) * f;
+        d[o + 3] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    var tex = new THREE.CanvasTexture(c);
+    tex.encoding = THREE.sRGBEncoding;
+    tex.anisotropy = 4;
+    return tex;
+  }
+
+  function buildPlanets() {
+    var glowVS = 'varying vec3 vN; void main(){ vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }';
+    var glowFS = 'uniform vec3 col; uniform float op; varying vec3 vN; void main(){ float i = pow(max(0.0, 0.72 - dot(vN, vec3(0.0,0.0,1.0))), 2.6); gl_FragColor = vec4(col, 1.0) * i * op * 0.4; }';
+    CFG.forEach(function (cfg) {
+      var group = new THREE.Group();
+      var mat = new THREE.MeshStandardMaterial({ map: makeTexture(cfg), roughness: 1, metalness: 0, transparent: true });
+      var mesh = new THREE.Mesh(new THREE.SphereGeometry(1, 64, 48), mat);
+      mesh.renderOrder = 1;
+      var gmat = new THREE.ShaderMaterial({
+        uniforms: { col: { value: new THREE.Vector3(cfg.glow[0], cfg.glow[1], cfg.glow[2]) }, op: { value: 1 } },
+        vertexShader: glowVS, fragmentShader: glowFS, side: THREE.BackSide, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false
+      });
+      var glow = new THREE.Mesh(new THREE.SphereGeometry(1.16, 48, 32), gmat);
+      glow.renderOrder = 0;
+      group.add(glow); group.add(mesh);
+      var ring = null;
+      if (cfg.ring) {
+        ring = new THREE.Mesh(
+          new THREE.RingGeometry(1.45, 2.05, 128),
+          new THREE.MeshBasicMaterial({ color: 0xe9c48a, transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false })
+        );
+        ring.rotation.x = 1.2; ring.renderOrder = 2;
+        group.add(ring);
+      }
+      group.rotation.z = cfg.tilt;
+      mesh.rotation.y = cfg.seed * 0.1;
+      scene.add(group);
+      planets.push({ group: group, mesh: mesh, mat: mat, gmat: gmat, ring: ring, cfg: cfg });
+    });
+  }
+
+  function layout() {
+    W = stage.clientWidth; H = stage.clientHeight;
+    if (renderer) {
+      renderer.setSize(W, H, false);
+      camera.right = W; camera.top = H; camera.updateProjectionMatrix();
+    }
+    var sr = stage.getBoundingClientRect(), vr = visual.getBoundingClientRect();
+    cx = vr.left - sr.left + vr.width / 2;
+    cy = vr.top - sr.top + vr.height / 2;
+    R = Math.max(30, Math.min(vr.width, vr.height, 440) * 0.5 * 0.44);
+    ORB = H * 0.75;
+    orbit.style.width = orbit.style.height = (ORB * 2) + 'px';
+    orbit.style.left = cx + 'px';
+    orbit.style.top = (cy - ORB) + 'px';
+  }
+
+  function computeTarget() {
+    var r = track.getBoundingClientRect();
+    var range = track.offsetHeight - stage.offsetHeight;
+    var raw = range > 0 ? -r.top / range : 0;
+    raw = raw < 0 ? 0 : raw > 1 ? 1 : raw;
+    var x = raw * (N - 1), i = Math.min(N - 2, Math.floor(x)), f = x - i;
+    var s = f * f * (3 - 2 * f);
+    target = i + (0.3 * f + 0.7 * s);
+  }
+
+  function apply() {
+    var i, d, ad, o;
+    for (i = 0; i < N; i++) {
+      d = i - cur; ad = Math.abs(d);
+      o = Math.max(0, Math.min(1, 1 - ad * 1.9));
+      panels[i].style.opacity = o.toFixed(3);
+      panels[i].style.transform = 'translate3d(0,' + (d * 46).toFixed(1) + 'px,0)';
+      panels[i].style.pointerEvents = ad < 0.4 ? 'auto' : 'none';
+      panels[i].setAttribute('aria-hidden', ad < 0.5 ? 'false' : 'true');
+    }
+    if (!ready) return;
+    for (i = 0; i < N; i++) {
+      var p = planets[i];
+      d = i - cur; ad = Math.abs(d);
+      var op = Math.max(0, Math.min(1, 1 - ad * 1.7));
+      p.group.visible = op > 0.004;
+      if (!p.group.visible) continue;
+      var th = d * 0.42;
+      var x = cx + ORB * (1 - Math.cos(th));
+      var y = cy + ORB * Math.sin(th);
+      var sc = R * (1 - 0.16 * Math.min(ad, 1));
+      p.group.position.set(x, H - y, 0);
+      p.group.scale.setScalar(sc);
+      p.mat.opacity = op;
+      p.gmat.uniforms.op.value = op;
+      if (p.ring) p.ring.material.opacity = 0.16 * op;
+    }
+  }
+
+  function frame(t) {
+    raf = 0;
+    if (!visible) return;
+    var dt = Math.min(0.05, (t - last) / 1000 || 0.016); last = t;
+    computeTarget();
+    cur = reduced ? target : cur + (target - cur) * (1 - Math.exp(-dt * 6));
+    if (Math.abs(target - cur) < 0.0005) cur = target;
+    if (ready) {
+      if (!reduced) for (var i = 0; i < planets.length; i++) planets[i].mesh.rotation.y += planets[i].cfg.spin * dt;
+      apply();
+      renderer.render(scene, camera);
+    } else apply();
+    raf = requestAnimationFrame(frame);
+  }
+  function start() { if (!raf && visible) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+
+  function initGL() {
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setClearColor(0x000000, 0);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      scene = new THREE.Scene();
+      camera = new THREE.OrthographicCamera(0, 1, 1, 0, 0.1, 5000);
+      camera.position.z = 2000;
+      var key = new THREE.DirectionalLight(0xffffff, 1.0); key.position.set(3, 2, 4); scene.add(key);
+      scene.add(new THREE.AmbientLight(0x8a7fb8, 0.35));
+      buildPlanets();
+      ready = true;
+      layout(); apply();
+    } catch (e) { stage.classList.add('pl-nogl'); }
+  }
+
+  function loadThree() {
+    if (window.THREE) return initGL();
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = initGL;
+    s.onerror = function () { stage.classList.add('pl-nogl'); };
+    document.head.appendChild(s);
+  }
+
+  var loaded = false;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      if (visible && !loaded) { loaded = true; loadThree(); }
+      if (visible) start();
+    }, { rootMargin: '150px 0px' }).observe(track);
+  } else { visible = true; loaded = true; loadThree(); start(); }
+
+  window.addEventListener('resize', layout, { passive: true });
+  if ('ResizeObserver' in window) new ResizeObserver(layout).observe(stage);
+  layout(); computeTarget(); cur = target; apply();
+})();
+</script>
+
+
+<script>
+(() => {
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('homeMobileMenu');
+  if (!toggle || !menu) return;
+  const closeMenu = () => { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-label', 'Open navigation menu'); };
+  toggle.addEventListener('click', () => { const open = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu'); });
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+})();
+</script>
+
+<script>document.querySelectorAll("[data-current-year]").forEach(function(node){node.textContent=String(new Date().getFullYear());});</script>
+
+<script id="nest-cta-typewriter-script">
+(() => {
+  const word = document.querySelector('.typewriter-word');
+  if (!word) return;
+
+  const words = ['matter', 'grow', 'thrive'];
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (reducedMotion.matches) return;
+
+  let wordIndex = 0;
+  let characterCount = words[0].length;
+  let deleting = true;
+  let timerId = 0;
+
+  const schedule = (delay) => {
+    window.clearTimeout(timerId);
+    timerId = window.setTimeout(tick, delay);
+  };
+
+  function tick() {
+    if (document.hidden) {
+      schedule(500);
+      return;
+    }
+
+    const currentWord = words[wordIndex];
+
+    if (deleting) {
+      characterCount -= 1;
+      word.textContent = currentWord.slice(0, characterCount);
+
+      if (characterCount <= 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        schedule(260);
+      } else {
+        schedule(58);
+      }
+      return;
+    }
+
+    const nextWord = words[wordIndex];
+    characterCount += 1;
+    word.textContent = nextWord.slice(0, characterCount);
+
+    if (characterCount >= nextWord.length) {
+      deleting = true;
+      schedule(1450);
+    } else {
+      schedule(105);
+    }
+  }
+
+  // Hold the opening word long enough to be read before the first deletion.
+  schedule(1650);
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) schedule(350);
+  });
+
+  reducedMotion.addEventListener?.('change', (event) => {
+    if (event.matches) {
+      window.clearTimeout(timerId);
+      word.textContent = 'matter';
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
