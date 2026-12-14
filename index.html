@@ -2888,6 +2888,48 @@
     .engraved-logo { max-width: 22vw; }
   }
 </style>
+
+<style id="nest-cleanup">
+  /* 1. Remove the left/right vertical frame lines */
+  main::before { display: none !important; }
+
+  /* 2. What We Do: remove the green dot and the horizontal line above the detail text */
+  .pl-panel .service-indicator { display: none !important; }
+  .pl-detail {
+    border-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  /* 3. How We Work: remove all boxes so the text floats */
+  .galaxy-stage-content {
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  .galaxy-steps-strip {
+    border: 0 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-radius: 0 !important;
+  }
+  .galaxy-step-card {
+    border: 0 !important;
+    background: transparent !important;
+  }
+  .galaxy-step-card:hover,
+  .galaxy-step-card.active {
+    background: transparent !important;
+  }
+  .galaxy-step-card::before { display: none !important; }
+</style>
+
 </head>
 <body>
 
