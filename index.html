@@ -311,8 +311,11 @@
       display: grid;
       place-items: center;
       padding: 90px 0 130px;
-      overflow: hidden;
+      /* Let the ambient light extend past the hero so the next section feels continuous. */
+      overflow: visible;
       position: relative;
+      isolation: isolate;
+      z-index: 1;
     }
 
     .hero::before {
@@ -336,17 +339,23 @@
     .hero::after {
       content: "";
       position: absolute;
-      width: 1200px;
-      height: 420px;
-      bottom: -110px;
+      z-index: 0;
       left: 50%;
+      bottom: -190px;
       transform: translateX(-50%);
-      background: radial-gradient(ellipse at center, rgba(154,89,255,.14), transparent 65%);
-      filter: blur(30px);
+      width: min(1600px, 130vw);
+      height: 430px;
       pointer-events: none;
+      /* A broad glow plus a long, soft fade removes the visible section edge. */
+      background:
+        radial-gradient(ellipse 62% 48% at 50% 12%, rgba(154,89,255,.15), transparent 76%),
+        linear-gradient(180deg, rgba(5,5,10,0) 0%, rgba(5,5,10,.10) 42%, rgba(5,5,10,.20) 68%, rgba(5,5,10,0) 100%);
+      filter: blur(34px);
     }
 
     .hero-grid {
+      position: relative;
+      z-index: 1;
       display: grid;
       grid-template-columns: 1.02fr .98fr;
       gap: 70px;
@@ -2930,6 +2939,116 @@
   .galaxy-step-card::before { display: none !important; }
 </style>
 
+
+<style id="nest-problem-story-styles">
+.problem-story {color-scheme:dark;--text:#f7f7fb;--muted:#a8a8bb;--line:rgba(255,255,255,.1);--a1:#9b7cff;--a2:#58b6ff;--warn:#f0a98e;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.problem-story * {box-sizing:border-box}
+.problem-story .wrap {width:min(1240px,calc(100% - 40px));margin:0 auto}
+.problem-story .shead {width:min(1240px,calc(100% - 40px));margin:0 auto 6px;flex:0 0 auto}
+.problem-story .shead .kicker {margin-bottom:8px}
+.problem-story .kicker {color:#818195;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;margin-bottom:16px}
+.problem-story .shead h2 {font-size:clamp(26px,3.6vw,46px);font-weight:500;letter-spacing:-.045em;line-height:1.02;margin:0;max-width:860px}
+.problem-story .shead p {color:var(--muted);font-size:clamp(15px,1.35vw,18px);font-weight:400;line-height:1.55;letter-spacing:-.01em;margin:clamp(10px,1.2vw,16px) 0 0;max-width:580px}
+.problem-story .track {position:relative;height:500vh}
+.problem-story .stage {position:sticky;top:68px;height:calc(100vh - 68px);height:calc(100svh - 68px);min-height:532px;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(36px,5vh,56px) 0 14px;overflow:hidden}
+.problem-story .row {width:min(1240px,calc(100% - 40px));margin:0 auto;flex:1;min-height:0;padding-top:1.5vh;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,4vw,60px);align-items:center}
+.problem-story .copy {display:grid;position:relative}
+.problem-story .panel {grid-area:1/1;align-self:center;opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
+.problem-story .panel.on {opacity:1;transform:none;pointer-events:auto}
+.problem-story .pidx {color:#8f8fa4;font-size:12px;font-weight:600;letter-spacing:.14em;margin-bottom:22px}
+.problem-story .panel h3 {font-size:clamp(32px,4vw,54px);font-weight:600;letter-spacing:-.05em;line-height:1;margin:0 0 20px}
+.problem-story .panel p {color:#c3c3d2;font-size:clamp(15px,1.4vw,18px);line-height:1.65;max-width:420px;margin:0 0 22px}
+.problem-story .tag {display:inline-flex;align-items:center;gap:8px;color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.problem-story .tag i {width:6px;height:6px;border-radius:50%;background:var(--warn);box-shadow:0 0 12px rgba(240,169,142,.6)}
+.problem-story .prog {position:absolute;left:0;right:0;bottom:-46px;display:flex;gap:6px;max-width:420px}
+.problem-story .prog span {flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.1);overflow:hidden}
+.problem-story .prog b {display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.problem-story .devwrap {width:100%;max-width:min(780px,max(380px,calc((100svh - 320px) * 1.333 + 34px)));justify-self:end}
+.problem-story .ipad {position:relative;border-radius:clamp(22px,3vw,40px);padding:clamp(9px,1.5vw,17px);background:linear-gradient(145deg,#1a1a24,#0b0b12);
+  border:1px solid rgba(255,255,255,.18);box-shadow:0 50px 100px rgba(0,0,0,.5),0 0 90px rgba(115,93,255,.14),inset 0 0 0 1px rgba(255,255,255,.04)}
+.problem-story .ipad::before {content:"";position:absolute;left:50%;top:clamp(3px,.6vw,7px);width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#2a2a38}
+.problem-story .ipad::after {content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.07),transparent 28%)}
+.problem-story .screen {position:relative;aspect-ratio:4/3;border-radius:clamp(12px,1.8vw,24px);overflow:hidden;background:#07070f}
+.problem-story .cap {margin-top:14px;text-align:center;font-size:10px;font-weight:700;letter-spacing:.12em;color:#77778d}
+.problem-story .env {position:absolute;inset:0;width:100%;height:100%;display:block}
+.problem-story .spill {position:absolute;left:35%;top:34%;width:30%;height:30%;clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);background:linear-gradient(180deg,rgba(120,210,255,.55),transparent);opacity:0}
+.problem-story .door {position:absolute;left:39%;top:14%;width:22%;height:20%}
+.problem-story .lamp {position:absolute;left:50%;top:-9%;width:7%;height:5%;min-width:6px;min-height:4px;transform:translateX(-50%);border-radius:999px;background:#ff6b6b;box-shadow:0 0 10px rgba(255,107,107,.7);transition:background .2s,box-shadow .2s}
+.problem-story .lamp.ok {background:#58e0a8;box-shadow:0 0 12px rgba(88,224,168,.8)}
+.problem-story .frame {position:absolute;inset:0;overflow:hidden;border-radius:6px 6px 0 0;border:2px solid rgba(150,185,255,.4);border-bottom:0;background:#0a0a1c}
+.problem-story .dbg {position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(140,225,255,.95),rgba(125,105,255,.55) 52%,#14142e 100%)}
+.problem-story .pan {position:absolute;top:0;bottom:0;width:50%;will-change:transform;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 14%),linear-gradient(90deg,#1c1b36,#2a2850)}
+.problem-story .pan.l {left:0;border-right:2px solid rgba(150,185,255,.5)}
+.problem-story .pan.r {right:0;border-left:2px solid rgba(150,185,255,.5);background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 14%),linear-gradient(270deg,#1c1b36,#2a2850)}
+.problem-story .pan::after {content:"";position:absolute;top:44%;height:12%;width:70%;background:rgba(88,182,255,.22);border-radius:2px;left:15%}
+.problem-story .dlabel {position:absolute;left:0;right:0;bottom:-18%;text-align:center;font-size:clamp(5px,.75vw,9px);letter-spacing:.2em;font-weight:700;color:#5d8aa8}
+.problem-story .hud {position:absolute;left:3%;top:3.5%;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(10,10,20,.8);border:1px solid rgba(255,255,255,.12);font-size:clamp(8px,1vw,11px);font-weight:700;letter-spacing:.1em;z-index:30}
+.problem-story .hud i {width:7px;height:7px;border-radius:50%;background:#58e0a8;box-shadow:0 0 10px rgba(88,224,168,.6);transition:background .4s}
+.problem-story .hud.low i {background:var(--warn);box-shadow:0 0 10px rgba(240,169,142,.6)}
+.problem-story .hud b {font-variant-numeric:tabular-nums}
+.problem-story .toast {position:absolute;left:50%;top:3.8%;transform:translateX(-50%);z-index:30;font-size:clamp(8px,1vw,11px);color:#b6b6c8;background:rgba(10,10,20,.8);border:1px solid var(--line);border-radius:999px;padding:5px 12px;opacity:0;transition:opacity .3s;white-space:nowrap}
+.problem-story .upd {position:absolute;right:12%;top:3.5%;z-index:30;font-size:clamp(7px,.9vw,10px);font-weight:700;letter-spacing:.08em;color:#c7b8ff;background:rgba(10,10,20,.8);border:1px solid rgba(155,124,255,.35);border-radius:999px;padding:6px 11px;opacity:0;transition:opacity .5s}
+.problem-story .cbtn {position:absolute;right:3%;top:3%;z-index:30;width:clamp(26px,4vw,38px);height:clamp(26px,4vw,38px);border-radius:50%;background:rgba(10,10,20,.85);border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;transition:opacity .2s}
+.problem-story .cbtn svg {width:48%;height:48%}
+.problem-story .cbtn em {position:absolute;right:-1px;top:-1px;width:9px;height:9px;border-radius:50%;background:#ff6b6b;opacity:0;box-shadow:0 0 0 0 rgba(255,107,107,.6)}
+.problem-story .cbtn.ping em {opacity:1;animation:ping 1.4s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 7px rgba(255,107,107,0)}100%{box-shadow:0 0 0 0 rgba(255,107,107,0)}}
+.problem-story .players {position:absolute;inset:0;z-index:10;pointer-events:none}
+.problem-story .pl {position:absolute;left:0;top:0;width:9.5%;transform-origin:50% 100%;will-change:transform,opacity;opacity:0}
+.problem-story .pl svg {display:block;width:100%;height:auto;overflow:visible}
+.problem-story .bub {position:absolute;bottom:108%;left:50%;transform:translate(-50%,6px);white-space:nowrap;font-size:clamp(7px,.95vw,11px);font-weight:600;color:#14122a;background:#f1eeff;border-radius:10px;padding:4px 8px;opacity:0;transition:opacity .3s,transform .3s}
+.problem-story .bub::after {content:"";position:absolute;left:50%;top:100%;margin-left:-4px;border:4px solid transparent;border-top-color:#f1eeff}
+.problem-story .bub.on {opacity:1;transform:translate(-50%,0)}
+.problem-story .dim {position:absolute;inset:0;background:#02020a;opacity:0;pointer-events:none;z-index:20}
+.problem-story .cdim {position:absolute;inset:0;background:#04040c;opacity:0;pointer-events:none;z-index:40}
+.problem-story .final {position:absolute;inset:0;display:grid;place-items:center;z-index:22;font-size:clamp(11px,1.6vw,18px);font-weight:600;letter-spacing:.06em;color:#8a8aa2;opacity:0;transition:opacity .6s;pointer-events:none}
+.problem-story .cwin {position:absolute;left:13%;top:9%;width:74%;height:82%;z-index:50;display:flex;flex-direction:column;border-radius:clamp(10px,1.6vw,18px);background:#0f0f1d;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 50px rgba(120,100,255,.15);opacity:0;transform-origin:114% -5%;pointer-events:none;overflow:hidden}
+.problem-story .chd {display:flex;align-items:center;gap:10px;padding:clamp(8px,1.3vw,14px) clamp(10px,1.5vw,16px);border-bottom:1px solid var(--line);background:rgba(255,255,255,.025)}
+.problem-story .chav {width:clamp(22px,3.2vw,34px);height:clamp(22px,3.2vw,34px);border-radius:50%;background:linear-gradient(135deg,#9b7cff,#58b6ff);flex:0 0 auto}
+.problem-story .chd b {display:block;font-size:clamp(9px,1.3vw,14px)}
+.problem-story .chd small {display:block;color:#7d7d92;font-size:clamp(7px,.9vw,10px);margin-top:2px}
+.problem-story .cthread {flex:1;padding:clamp(8px,1.4vw,16px);display:flex;flex-direction:column;gap:clamp(5px,.9vw,10px);overflow:hidden}
+.problem-story .cday {align-self:center;font-size:clamp(6px,.8vw,9px);letter-spacing:.14em;color:#5f5f76;font-weight:700}
+.problem-story .cb {align-self:flex-end;max-width:78%;font-size:clamp(8px,1.15vw,13px);line-height:1.45;color:#fff;background:linear-gradient(135deg,#7c5df0,#4f8ee8);padding:clamp(5px,.8vw,9px) clamp(8px,1.1vw,13px);border-radius:14px 14px 3px 14px;opacity:0;transform:translateY(8px) scale(.96);transition:opacity .3s,transform .3s}
+.problem-story .cb.on {opacity:1;transform:none}
+.problem-story .cst {align-self:flex-end;font-size:clamp(7px,.9vw,10px);color:var(--warn);opacity:0;transition:opacity .4s}
+.problem-story .cst.on {opacity:1}
+.problem-story .cempty {align-self:center;margin-top:auto;font-size:clamp(7px,.9vw,10px);color:#4f4f66;opacity:0;transition:opacity .5s}
+.problem-story .cempty.on {opacity:1}
+.problem-story .ccomp {display:flex;gap:8px;padding:clamp(7px,1.1vw,12px);border-top:1px solid var(--line)}
+.problem-story .cin {flex:1;min-height:clamp(22px,3.2vw,34px);display:flex;align-items:center;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:0 clamp(9px,1.3vw,14px);font-size:clamp(8px,1.15vw,13px);color:#e6e3f4;overflow:hidden;white-space:nowrap;position:relative}
+.problem-story .cin em {position:absolute;left:clamp(9px,1.3vw,14px);color:#5f5f76;font-style:normal;opacity:0}
+.problem-story .cin.empty em {opacity:1}
+.problem-story .cin i {display:none;width:1px;height:1.1em;background:#b7a4ff;margin-left:1px;animation:blink 1s steps(1) infinite}
+.problem-story .cin.typing i {display:inline-block}
+@keyframes blink{50%{opacity:0}}
+.problem-story .csend {width:clamp(22px,3.2vw,34px);height:clamp(22px,3.2vw,34px);border-radius:50%;background:linear-gradient(135deg,#9b7cff,#58b6ff);display:grid;place-items:center;font-size:clamp(9px,1.3vw,14px);font-weight:700;flex:0 0 auto}
+.problem-story .after {padding:60px 0 160px;text-align:center;color:var(--muted);font-size:18px}
+.problem-story .after b {line-height:1.08}
+.problem-story .gt {background:linear-gradient(135deg,#ffffff 10%,#c9c4ff 48%,#8dd7ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.problem-story .after b {display:block;color:var(--text);font-size:clamp(28px,4vw,52px);font-weight:500;letter-spacing:-.045em;margin-bottom:14px}
+@media (max-width:860px){.problem-story .row {grid-template-columns:1fr;gap:14px;align-content:center}
+.problem-story .devwrap {order:-1;justify-self:stretch}
+.problem-story .copy {min-height:215px}
+.problem-story .panel h3 {font-size:30px;margin-bottom:10px}
+.problem-story .panel p {font-size:14px;margin-bottom:12px}
+.problem-story .pidx {margin-bottom:10px}
+.problem-story .prog {bottom:-8px}
+.problem-story .stage {padding-top:36px}
+.problem-story .shead {margin-bottom:8px}
+.problem-story .shead h2 {font-size:25px}
+.problem-story .shead p {font-size:14px;margin-top:8px}
+.problem-story .devwrap {max-width:none}
+.problem-story .row {padding-top:0}
+.problem-story .track {height:540vh}
+.problem-story .cap {margin-top:8px}}
+@media (prefers-reduced-motion:reduce){.problem-story .panel, .problem-story .bub, .problem-story .cb {transition:none}
+.problem-story .cbtn.ping em {animation:none}
+.problem-story .cin i {animation:none}}
+</style>
 </head>
 <body>
 
@@ -3102,55 +3221,231 @@
     </section>
 
 
-    <section class="section problem-section" id="problem">
-  <div class="container-nest">
-    <div class="section-header problem-section-header">
-      <div class="section-kicker">The problem</div>
-      <h2 class="section-title">Your Discord is more valuable than an announcement board.</h2>
-      <p class="section-copy">Most studios already have the audience. The missing piece is a system that turns that audience into an active, useful community.</p>
+    <section class="problem-story" id="problem" aria-label="The problem">
+    <section class="track" id="problemTrack" aria-label="How a game lobby slowly empties out">
+  <div class="stage">
+    <header class="shead">
+      <div class="kicker">The problem</div>
+      <h2>Every studio has watched a lobby go empty.</h2>
+      <p>Most studios already have the audience. The missing piece is a system that turns that audience into an active, useful community.</p>
+    </header>
+    <div class="row">
+      <div class="copy">
+        <article class="panel on">
+          <div class="pidx">01 / ENGAGEMENT</div>
+          <h3>Players join. Look around. Leave.</h3>
+          <p>There is nothing to do and no reason to come back, so they wander off.</p>
+          <div class="tag"><i></i>Attention fades</div>
+        </article>
+        <article class="panel">
+          <div class="pidx">02 / FEEDBACK</div>
+          <h3>You ask. Nobody answers.</h3>
+          <p>The studio reaches out for feedback, but the community has stopped talking back.</p>
+          <div class="tag"><i></i>Signals get lost</div>
+        </article>
+        <article class="panel">
+          <div class="pidx">03 / LAUNCHES</div>
+          <h3>You shipped. They’re clueless.</h3>
+          <p>The update is out, but nobody feels it. Players are still asking when it lands.</p>
+          <div class="tag"><i></i>Momentum is missed</div>
+        </article>
+        <article class="panel">
+          <div class="pidx">04 / RETENTION</div>
+          <h3>Then the count keeps dropping.</h3>
+          <p>Nobody owns the community, so nobody notices until the lobby is empty.</p>
+          <div class="tag"><i></i>Players drift away</div>
+        </article>
+        <div class="prog" aria-hidden="true"><span><b></b></span><span><b></b></span><span><b></b></span><span><b></b></span></div>
+      </div>
+
+      <div class="devwrap">
+        <div class="ipad">
+          <div class="screen" id="screen" aria-label="Game lobby slowly emptying">
+            <svg class="env" id="env" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0c20"/><stop offset="1" stop-color="#1b1740"/></linearGradient>
+                <linearGradient id="gW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0d22"/><stop offset="1" stop-color="#17153a"/></linearGradient>
+                <linearGradient id="gS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#07070f"/><stop offset="1" stop-color="#121030"/></linearGradient>
+                <linearGradient id="gSr" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#07070f"/><stop offset="1" stop-color="#121030"/></linearGradient>
+              </defs>
+              <polygon points="0,0 100,0 70,8 30,8" fill="#0a0a18"/>
+              <polygon points="0,0 30,8 30,34 2,104 0,104" fill="url(#gS)"/>
+              <polygon points="100,0 70,8 70,34 98,104 100,104" fill="url(#gSr)"/>
+              <rect x="30" y="8" width="40" height="26" fill="url(#gW)"/>
+              <polygon points="30,34 70,34 98,104 2,104" fill="url(#gF)"/>
+              <g id="gridlines" stroke="rgba(155,124,255,.22)" stroke-width="1"></g>
+              <polyline points="0,22 30,21" fill="none" stroke="rgba(88,182,255,.25)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+              <polyline points="100,22 70,21" fill="none" stroke="rgba(88,182,255,.25)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+              <line x1="30" y1="34" x2="70" y2="34" stroke="rgba(150,185,255,.35)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <div class="spill" id="spill"></div>
+            <div class="door" aria-hidden="true">
+              <div class="lamp" id="lamp"></div>
+              <div class="frame"><div class="dbg"></div><div class="pan l" id="panL"></div><div class="pan r" id="panR"></div></div>
+              <div class="dlabel">EXIT</div>
+            </div>
+
+            <div class="hud" id="hud"><i></i>LOBBY · <b id="count">0</b>/10</div>
+            <div class="toast" id="toast"></div>
+            <div class="upd" id="upd">⬆ UPDATE 1.8 · LIVE</div>
+            <div class="cbtn" id="cbtn" aria-hidden="true"><em></em><svg viewBox="0 0 24 24" fill="none" stroke="#d8d2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+
+            <div id="players" class="players"></div>
+            <div class="dim" id="dim"></div>
+            <div class="final" id="final">The lobby is empty.</div>
+
+            <div class="cdim" id="cdim"></div>
+            <div class="cwin" id="cwin" aria-hidden="true">
+              <div class="chd"><div class="chav"></div><div><b># feedback</b><small id="conl">9 online · nobody typing</small></div></div>
+              <div class="cthread">
+                <div class="cday">TODAY</div>
+                <div class="cb" data-c=".30">Hey everyone! How does ranked feel after the update?</div>
+                <div class="cb" data-c=".345">We’d love your thoughts. Anything at all.</div>
+                <div class="cb" data-c=".39">Hello…?</div>
+                <div class="cst" data-c=".42">● Delivered · 0 replies</div>
+                <div class="cempty" data-c=".44">No one is typing</div>
+              </div>
+              <div class="ccomp"><div class="cin empty" id="cin"><em>Message #feedback</em><span id="ctext"></span><i></i></div><div class="csend">↑</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-
-    <div class="problem-grid problem-grid-visual">
-      <article class="glass-card problem-card" style="--problem-accent:#a995ff">
-        <div class="problem-card-top"><span class="problem-card-index">01 / ENGAGEMENT</span></div>
-        <div class="problem-card-copy"><h3>Low engagement</h3><p>Players join, look around, and disappear because there is no recurring reason to participate.</p></div>
-        <div class="problem-card-foot"><i></i>Attention fades</div>
-      </article>
-
-      <article class="glass-card problem-card" style="--problem-accent:#83caff">
-        <div class="problem-card-top"><span class="problem-card-index">02 / FEEDBACK</span></div>
-        <div class="problem-card-copy"><h3>Lost feedback</h3><p>Important player conversations get buried and never reach the people developing the game.</p></div>
-        <div class="problem-card-foot"><i></i>Signals get lost</div>
-      </article>
-
-      <article class="glass-card problem-card" style="--problem-accent:#d5a4ff">
-        <div class="problem-card-top"><span class="problem-card-index">03 / LAUNCHES</span></div>
-        <div class="problem-card-copy"><h3>Weak launches</h3><p>Updates get announced instead of becoming moments that the community talks about.</p></div>
-        <div class="problem-card-foot"><i></i>Momentum is missed</div>
-      </article>
-
-      <article class="glass-card problem-card" style="--problem-accent:#8bd8c4">
-        <div class="problem-card-top"><span class="problem-card-index">04 / RETENTION</span></div>
-        <div class="problem-card-copy"><h3>Player churn</h3><p>When nothing is happening between updates, even interested players gradually drift away.</p></div>
-        <div class="problem-card-foot"><i></i>Players drift away</div>
-      </article>
-
-      <article class="glass-card problem-card" style="--problem-accent:#f0c18e">
-        <div class="problem-card-top"><span class="problem-card-index">05 / OWNERSHIP</span></div>
-        <div class="problem-card-copy"><h3>No dedicated owner</h3><p>Community management becomes everyone's side task and nobody is accountable for its growth.</p></div>
-        <div class="problem-card-foot"><i></i>No one owns the rhythm</div>
-      </article>
-
-      <article class="glass-card problem-card" style="--problem-accent:#aeb5ff">
-        <div class="problem-card-top"><span class="problem-card-index">06 / STRATEGY</span></div>
-        <div class="problem-card-copy"><h3>No connected strategy</h3><p>Channels and bots exist, but there is no larger system connecting community activity to the game's goals.</p></div>
-        <div class="problem-card-foot"><i></i>Tools without direction</div>
-      </article>
-</div>
   </div>
 </section>
 
+<section class="after wrap">
+  <b>An empty lobby isn’t a dead game.<br><span class="gt">It’s completely fixable.</span></b>
+</section>
+  </section>
 
+  <script id="nest-problem-story-script">
+(function(){
+  'use strict';
+  var track=document.getElementById('problemTrack'),screen=document.getElementById('screen'),playersEl=document.getElementById('players');
+  var panels=[].slice.call(document.querySelectorAll('#problem .panel')),bars=[].slice.call(document.querySelectorAll('#problem .prog b'));
+  var dim=document.getElementById('dim'),fin=document.getElementById('final'),hud=document.getElementById('hud'),countEl=document.getElementById('count'),toast=document.getElementById('toast');
+  var upd=document.getElementById('upd'),cbtn=document.getElementById('cbtn'),cwin=document.getElementById('cwin'),cdim=document.getElementById('cdim');
+  var panL=document.getElementById('panL'),panR=document.getElementById('panR'),lamp=document.getElementById('lamp'),spill=document.getElementById('spill');
+  var cin=document.getElementById('cin'),ctext=document.getElementById('ctext'),conl=document.getElementById('conl');
+  var cItems=[].slice.call(cwin.querySelectorAll('[data-c]'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- faux-3D projection (one-point perspective, no 3D library) ---- */
+  var C=1.4,FW=96,Y0=34,Y1=104,S0=1/(1+C),W=800,H=600;
+  function sc(fz){return 1/(1+C*(1-fz));}
+  function py(fz){return Y0+(Y1-Y0)*((sc(fz)-S0)/(1-S0));}
+  function px(fx,fz){return 50+(fx-.5)*FW*sc(fz);}
+
+  var g='',k;
+  for(k=1;k<=9;k++){var yy=py(k/10);g+='<line x1="'+px(0,k/10)+'" y1="'+yy+'" x2="'+px(1,k/10)+'" y2="'+yy+'" vector-effect="non-scaling-stroke"/>';}
+  for(k=0;k<=8;k++){g+='<line x1="'+px(k/8,0)+'" y1="'+py(0)+'" x2="'+px(k/8,1)+'" y2="'+py(1)+'" vector-effect="non-scaling-stroke"/>';}
+  document.getElementById('gridlines').innerHTML=g;
+
+  function measure(){W=screen.clientWidth;H=screen.clientHeight;}
+  measure();
+
+  /* ---- data ---- */
+  var COLORS=['#ff8a7a','#ffd36e','#7be0b0','#6db8ff','#b69bff','#ff9ed2','#9be15d','#f0f0f8','#ffb26b'];
+  var NAMES=['PLAYER_14','PLAYER_47','PLAYER_08','PLAYER_91','PLAYER_26','PLAYER_63','PLAYER_18','PLAYER_35','PLAYER_72'];
+  var HOME=[[.2,.55],[.38,.8],[.52,.45],[.66,.85],[.28,.9],[.45,.66],[.8,.6],[.6,.92],[.74,.78]];
+  var JOIN=[-1,-1,-1,-1,-1,-1,-1,-1,-1];
+  var LEAVE=[.07,.12,.18,.46,.62,.70,.78,.85,.93];
+  var BUBBLES=[
+    {i:0,f:.015,t:.065,x:'anyone here?'},{i:1,f:.045,t:.115,x:'what do we do here?'},{i:2,f:.08,t:.175,x:'so… just wait?'},
+    {i:4,f:.52,t:.60,x:'when does it drop?'},{i:5,f:.54,t:.68,x:'what changed??'},{i:6,f:.56,t:.76,x:'is it out yet?'},
+    {i:7,f:.58,t:.75,x:'patch notes??'},{i:8,f:.60,t:.74,x:'wait, is it live?'},{i:8,f:.80,t:.91,x:'…hello?'}
+  ];
+  var MSG=[
+    {a:.268,c:.30,x:'Hey everyone! How does ranked feel after the update?'},
+    {a:.315,c:.345,x:'We’d love your thoughts. Anything at all.'},
+    {a:.375,c:.39,x:'Hello…?'}
+  ];
+  var N=9,pl=[],i;
+
+  function svg(c){return '<svg viewBox="0 0 40 52" style="--c:'+c+'"><ellipse cx="20" cy="49" rx="13" ry="3" fill="rgba(0,0,0,.4)"/><circle cx="20" cy="5" r="3.2" fill="var(--c)"/><rect x="2.5" y="19" width="8" height="19" rx="3.5" fill="var(--c)"/><rect x="2.5" y="19" width="8" height="19" rx="3.5" fill="rgba(0,0,0,.28)"/><rect x="6" y="8" width="28" height="37" rx="14" fill="var(--c)"/><rect x="10" y="10.5" width="9" height="3.5" rx="1.75" fill="rgba(255,255,255,.35)"/><rect x="10" y="42" width="8" height="7" rx="3" fill="var(--c)"/><rect x="22" y="42" width="8" height="7" rx="3" fill="var(--c)"/><rect x="8.5" y="16" width="23" height="13" rx="6.5" fill="#080815" stroke="rgba(190,210,255,.4)" stroke-width=".8"/><path d="M12 19.2 q3-2 7-1.6" stroke="rgba(255,255,255,.28)" stroke-width="1.3" fill="none" stroke-linecap="round"/><g class="pu"><rect x="14" y="21.5" width="7" height="2.6" rx="1.3" fill="rgba(110,225,255,.9)"/><rect x="23" y="21.5" width="3.4" height="2.6" rx="1.3" fill="rgba(110,225,255,.55)"/></g></svg>';}
+
+  for(i=0;i<N;i++){
+    var el=document.createElement('div');el.className='pl';el.innerHTML=svg(COLORS[i])+'<div class="bub"></div>';
+    playersEl.appendChild(el);
+    pl.push({el:el,pu:el.querySelector('.pu'),bub:el.querySelector('.bub'),ph:i*1.7,home:HOME[i],j:JOIN[i],l:LEAVE[i],last:''});
+  }
+  var EVENTS=[];
+  for(i=0;i<N;i++){EVENTS.push({t:JOIN[i],x:NAMES[i]+' joined'});EVENTS.push({t:LEAVE[i],x:NAMES[i]+' left the lobby'});}
+  EVENTS.sort(function(a,b){return a.t-b.t;});
+
+  function clamp(v,a,b){return Math.min(b,Math.max(a,v));}
+  function ease(t){return t*t*(3-2*t);}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function trap(p,a,b,c,d){return p<a?0:p<b?ease((p-a)/(b-a)):p<c?1:p<d?1-ease((p-c)/(d-c)):0;}
+
+  var target=0,cur=0,shown=-1;
+  function readScroll(){var r=track.getBoundingClientRect();target=clamp(-r.top/Math.max(1,track.offsetHeight-window.innerHeight),0,1);}
+
+  function frame(now){
+    cur+=(target-cur)*0.12;if(Math.abs(target-cur)<.0004)cur=target;
+    var p=cur,time=reduce?0:now/1000,present=0,open=0;
+
+    for(i=0;i<N;i++){
+      var q=pl[i],fx,fz,o,w=0,moving=false;
+      open=Math.max(open,trap(p,q.j-.012,q.j-.004,q.j+.022,q.j+.032),trap(p,q.l+.006,q.l+.016,q.l+.040,q.l+.052));
+      if(p<q.j){o=0;fx=.5;fz=0;}
+      else if(p<q.j+.035){var t=ease((p-q.j)/.035);fx=lerp(.5,q.home[0],t);fz=lerp(0,q.home[1],t);o=clamp(t*3,0,1);w=t;moving=t<1;}
+      else if(p<q.l){fx=q.home[0];fz=q.home[1];o=1;w=1;}
+      else{var u=clamp((p-q.l)/.045,0,1),e=ease(u);fx=lerp(q.home[0],.5,e);fz=lerp(q.home[1],0,e);o=1-clamp((u-.7)/.3,0,1);w=1-u;moving=u<1;}
+      if(p>=q.j&&p<q.l+.02)present++;
+      fx+=Math.sin(time*.6+q.ph)*.014*w;fz+=Math.cos(time*.5+q.ph*1.3)*.012*w;
+      fz=clamp(fz,0,.94);
+      var s=sc(fz),X=px(fx,fz)/100*W,Y=py(fz)/100*H;
+      if(moving&&!reduce)Y-=Math.abs(Math.sin(time*13+q.ph))*H*.012*s;
+      q.el.style.transform='translate('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px) translate(-50%,-100%) scale('+s.toFixed(3)+')';
+      q.el.style.opacity=o.toFixed(2);q.el.style.zIndex=Math.round(fz*100)+1;
+      q.pu.setAttribute('transform','translate('+(Math.sin(time*.8+q.ph)*3.2).toFixed(2)+',0)');
+      var txt='';
+      for(var b=0;b<BUBBLES.length;b++){var B=BUBBLES[b];if(B.i===i&&p>=B.f&&p<B.t){txt=B.x;break;}}
+      if(txt!==q.last){q.last=txt;if(txt){q.bub.textContent=txt;q.bub.classList.add('on');}else q.bub.classList.remove('on');}
+    }
+
+    /* door */
+    panL.style.transform='translateX('+(-open*96).toFixed(1)+'%)';
+    panR.style.transform='translateX('+(open*96).toFixed(1)+'%)';
+    lamp.classList.toggle('ok',open>.3);
+    spill.style.opacity=(open*.6).toFixed(2);
+
+    countEl.textContent=present;hud.classList.toggle('low',present<=3);
+    upd.style.opacity=(p>=.5&&p<.9)?1:0;
+
+    /* chat window */
+    var co=ease(clamp((p-.245)/.025,0,1))*(1-ease(clamp((p-.49)/.025,0,1)));
+    cwin.style.opacity=co.toFixed(3);
+    cwin.style.transform='scale('+(.25+.75*co).toFixed(3)+')';
+    cdim.style.opacity=(co*.78).toFixed(3);
+    cbtn.style.opacity=co>.05?0:1;
+    cbtn.classList.toggle('ping',p>=.22&&p<.25);
+    var typing='',isTyping=false;
+    for(var m=0;m<MSG.length;m++){var M=MSG[m];if(p>=M.a&&p<M.c){typing=M.x.slice(0,Math.floor((p-M.a)/(M.c-M.a)*M.x.length));isTyping=true;break;}}
+    ctext.textContent=typing;cin.classList.toggle('typing',isTyping);cin.classList.toggle('empty',!typing);
+    cItems.forEach(function(c){c.classList.toggle('on',p>=parseFloat(c.getAttribute('data-c'))&&p<.52);});
+    conl.textContent=present+' online · '+(isTyping?'studio typing…':'nobody typing');
+
+    var d=clamp((p-.72)/.25,0,1);dim.style.opacity=(d*.55).toFixed(3);
+    fin.style.opacity=p>.95?1:0;
+
+    var msg='';
+    for(var k2=EVENTS.length-1;k2>=0;k2--){if(EVENTS[k2].t<=p&&p-EVENTS[k2].t<.03){msg=EVENTS[k2].x;break;}}
+    if(msg&&co<.05){toast.textContent=msg;toast.style.opacity=1;}else toast.style.opacity=0;
+
+    var st=Math.min(3,Math.floor(p*4));
+    if(st!==shown){panels.forEach(function(e2,idx){e2.classList.toggle('on',idx===st);});shown=st;}
+    var seg=p*4;bars.forEach(function(e3,idx){e3.style.width=(clamp(seg-idx,0,1)*100)+'%';});
+    requestAnimationFrame(frame);
+  }
+
+  window.addEventListener('scroll',readScroll,{passive:true});
+  window.addEventListener('resize',function(){measure();readScroll();},{passive:true});
+  readScroll();cur=target;requestAnimationFrame(frame);
+})();
+  </script>
 
     <!-- 5. THE SYSTEM -->
     <section class="pl-track" id="services" aria-label="What we do — our four pillars as planets">
